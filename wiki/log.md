@@ -1200,3 +1200,8 @@ Con esto quedan cerrados todos los hallazgos de la pasada de LINT completa del 2
 - Conflictos solo en `index.md` y `log.md`: se conservaron todas las entradas. En `index.md` se ordenaron las notas de actualización y Correspondencia oficial quedó en 12/12. En este log, las entradas añadidas por las ramas se ordenaron por fecha (no se modificó su texto).
 - Conteo directo tras la fusión: 314 páginas de fuente (291 ingeridas + 23 incierto).
 - Nota: las entradas del 26-11 de este log que dicen "267 fuentes" o "265 fuentes" reflejan el conteo de cada rama antes de la fusión.
+
+## [2026-12-01] query | CI ANSV-031-2026: memorando de recomendación previa al acta de inicio (v2)
+- A pedido del usuario ("uno para el contrato 031 como el del 030") se revisó si había información nueva del CI 031 posterior al memorando del 18-11-2026. No la hay: la rama del contrato no tiene cargas después del 16-11-2026 y `main` no recibió documentos del CI 031 entre el 18-11 y el 01-12.
+- Se generó la v2 del memorando (fecha, "Revisó" a nombre del supervisor, días restantes del CDR 023-2026) y se guardó en `entregables/recomendacion-previa-acta-inicio-ci-031/`.
+- Página actualizada: `sintesis/contrato-interadministrativo-ansv-031-2026-gpc.md`.
