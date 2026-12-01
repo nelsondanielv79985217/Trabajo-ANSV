@@ -1200,3 +1200,9 @@ Con esto quedan cerrados todos los hallazgos de la pasada de LINT completa del 2
 - Conflictos solo en `index.md` y `log.md`: se conservaron todas las entradas. En `index.md` se ordenaron las notas de actualización y Correspondencia oficial quedó en 12/12. En este log, las entradas añadidas por las ramas se ordenaron por fecha (no se modificó su texto).
 - Conteo directo tras la fusión: 314 páginas de fuente (291 ingeridas + 23 incierto).
 - Nota: las entradas del 26-11 de este log que dicen "267 fuentes" o "265 fuentes" reflejan el conteo de cada rama antes de la fusión.
+
+## [2026-12-01] ingest | Oficio ANSV 20264000162801 — aceptación de la terminación anticipada del CI ANSV-030-2026
+- Fuente nueva en la raíz: `Aceptacion de terminacion anticipada ANSV-030-2026 rad 20264000162801.pdf` (2 pp., firma digital del supervisor, 25-11-2026). Subida por el usuario como "Aceptacion de terminacion anticipada.pdf"; renombrada para identificar contrato y radicado.
+- Página creada: `fuentes/ci-ansv-030-2026-aceptacion-terminacion-anticipada-20264000162801.md`.
+- Páginas actualizadas: `sintesis/contrato-interadministrativo-ansv-030-2026-ruta-victimas.md` (línea de tiempo, actualización del 01-12 y faltantes), `fuentes/ci-ansv-030-2026-solicitud-terminacion-anticipada-uts.md` (radicado de entrada ANSV20266600095412 y respuesta) e `index.md` (315 fuentes: 292 ingeridas + 23 incierto, conteo directo).
+- `[INCIERTO]` No están en el corpus: aprobación de la DG o delegación al supervisor para aceptar la terminación, certificación de la cl. 21.ª lit. B, documento de terminación y acta de liquidación.
