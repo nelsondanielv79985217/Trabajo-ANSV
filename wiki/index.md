@@ -528,6 +528,11 @@ Rama `contrato-PA-730-2025-Mantenimiento-Cinemometros` (precontractual y habilit
 - [Solicitud de liquidación del contrato PA-730-2025, radicado 20264000023083 (mayo de 2026)](fuentes/pa-730-2025-solicitud-liquidacion-20264000023083.md) (ingerido)
 - [Instrucción fiduciaria de liquidación del contrato PA-730-2025 (FO-29, 27-05-2026)](fuentes/pa-730-2025-instruccion-fiduciaria-liquidacion.md) (ingerido)
 
+### Carga del 1 de diciembre de 2026 — Supervisión de 20 contratos de prestación de servicios (2, 1 ingerida + 1 incierta)
+
+- [Designación de Nelson Vega como supervisor de 20 contratos (FO-10 del 12-11-2026, efecto 13-11-2026)](fuentes/designacion-supervision-20-contratistas-nelson-vega-13112026.md) — 16 contratos PA de 2025 y 4 de 2026, 17 del Grupo de Operaciones Especiales; sin plazos, fechas de terminación ni supervisor anterior; Nota 2 exige informe de empalme. (ingerido)
+- [Comunicación del cambio de supervisión a los 20 contratistas](fuentes/comunicacion-cambio-supervision-20-contratistas-nelson-vega.md) — apoyo de Silvia Arévalo, requisitos de cuentas y cierre; sin fecha, destinatarios ni firma. (incierto)
+
 ## Método (`fuentes/`, type: metodo)
 
 Ninguna todavía — se crea si el usuario carga una referencia metodológica transversal.
@@ -561,6 +566,7 @@ Otras candidatas visibles solo por nombre de archivo (a confirmar durante el ing
 
 ## Síntesis (`sintesis/`)
 
+- [Contratos supervisados por Nelson Daniel Vega Samacá — índice](sintesis/contratos-supervisados-nelson-vega.md) — PA-730-2025, CI 030, CI 031 y los 20 contratos designados con efecto 13-11-2026; fechas de terminación pendientes. (incierto)
 - [Contrato PA-730-2025 (Saravia Bravo, 26 cinemómetros LASERCAM 4) — expediente, línea de tiempo y alertas](sintesis/contrato-pa-730-2025-cinemometros-lasercam4.md) — Hub de los 83 documentos del contrato; 12 alertas (mantenimiento de 6 meses pagado sin evidencia, garantía de 3 frente a 6 meses, serial LE0588/LE2088, Acta 003 con fecha errada, liquidación sin acta en el corpus). (incierto)
 - [CI ANSV-030-2026 (UTS, Ruta de Atención Integral a Víctimas) — expediente, línea de tiempo y alertas para la supervisión](sintesis/contrato-interadministrativo-ansv-030-2026-ruta-victimas.md) — Hub de los 25 documentos del contrato; ficha, línea de tiempo, 11 alertas (acta de inicio condicionada sin base contractual, póliza RCE, estudio de mercado) y documentos faltantes. (incierto)
 - [CI ANSV-031-2026 (IUE, GPC) — expediente, línea de tiempo y alertas para la supervisión](sintesis/contrato-interadministrativo-ansv-031-2026-gpc.md) — Hub de los 18 documentos del contrato; nueve alertas para el supervisor entrante (acta de inicio, informe de empalme, pólizas, posible conflicto de interés en el EMR, obligación de vincular personas con discapacidad). (incierto)
