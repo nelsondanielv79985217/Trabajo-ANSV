@@ -528,6 +528,11 @@ Rama `contrato-PA-730-2025-Mantenimiento-Cinemometros` (precontractual y habilit
 - [Solicitud de liquidación del contrato PA-730-2025, radicado 20264000023083 (mayo de 2026)](fuentes/pa-730-2025-solicitud-liquidacion-20264000023083.md) (ingerido)
 - [Instrucción fiduciaria de liquidación del contrato PA-730-2025 (FO-29, 27-05-2026)](fuentes/pa-730-2025-instruccion-fiduciaria-liquidacion.md) (ingerido)
 
+### Carga del 2 de diciembre de 2026 — Petición de Las Lajas (Ipiales) y circular de fin de año (3, 3 ingeridas)
+- [Circular Externa 20261300000447 de 2026 — Temporada de fin de año (4-dic-2026 a 11-ene-2027)](fuentes/circular-externa-20261300000447-2026-temporada-fin-de-ano.md) — Circular MT-ANSV-Supertransporte-DITRA del 1-dic-2026: periodos, acciones priorizadas, gestión de velocidad, rol de la ANSV/DCI (num. 5.9), PMU y MAI (num. 6.1), reporte y verificación. Firmas escaneadas; rige desde su publicación. (ingerido)
+- [Oficio Personería de Ipiales PMI-2026-00000986-12.02 — Las Lajas (Rad. ANSV 20266600101992)](fuentes/oficio-personeria-ipiales-pmi-2026-00000986-las-lajas.md) — Control preventivo del 30-nov-2026 a Gobernación, Alcaldía, INVÍAS, ANI, MT, ANSV y UNGRD; incertidumbre sobre el titular de la vía; num. 6 (ANSV: acompañar medidas transitorias) y num. 7 (mesa técnica). (ingerido)
+- [Petición de Carlos Alfredo Pantoja Álvarez — vía de acceso al Santuario de Las Lajas](fuentes/peticion-pantoja-corredor-santuario-las-lajas-2026.md) — Petición del 30-nov-2026 dirigida a Gobernación y Alcaldía (no a la ANSV): barandas, senderos, señalización y reducción de velocidad. (ingerido)
+
 ## Método (`fuentes/`, type: metodo)
 
 Ninguna todavía — se crea si el usuario carga una referencia metodológica transversal.
@@ -561,6 +566,7 @@ Otras candidatas visibles solo por nombre de archivo (a confirmar durante el ing
 
 ## Síntesis (`sintesis/`)
 
+- [Aportes DCI a la petición de Las Lajas (Ipiales, Rad. 20266600101992)](sintesis/aportes-dci-peticion-las-lajas-ipiales-2026.md) — Borrador de insumo DCI (puntos 3 y 4): acompañamiento técnico remoto en el marco de la Circular 20261300000447, sin enlaces en territorio; participación en la mesa técnica (modalidad pendiente de la Directora); sin traslado. (ingerido)
 - [Contrato PA-730-2025 (Saravia Bravo, 26 cinemómetros LASERCAM 4) — expediente, línea de tiempo y alertas](sintesis/contrato-pa-730-2025-cinemometros-lasercam4.md) — Hub de los 83 documentos del contrato; 12 alertas (mantenimiento de 6 meses pagado sin evidencia, garantía de 3 frente a 6 meses, serial LE0588/LE2088, Acta 003 con fecha errada, liquidación sin acta en el corpus). (incierto)
 - [CI ANSV-030-2026 (UTS, Ruta de Atención Integral a Víctimas) — expediente, línea de tiempo y alertas para la supervisión](sintesis/contrato-interadministrativo-ansv-030-2026-ruta-victimas.md) — Hub de los 25 documentos del contrato; ficha, línea de tiempo, 11 alertas (acta de inicio condicionada sin base contractual, póliza RCE, estudio de mercado) y documentos faltantes. (incierto)
 - [CI ANSV-031-2026 (IUE, GPC) — expediente, línea de tiempo y alertas para la supervisión](sintesis/contrato-interadministrativo-ansv-031-2026-gpc.md) — Hub de los 18 documentos del contrato; nueve alertas para el supervisor entrante (acta de inicio, informe de empalme, pólizas, posible conflicto de interés en el EMR, obligación de vincular personas con discapacidad). (incierto)
