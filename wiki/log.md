@@ -1200,3 +1200,10 @@ Con esto quedan cerrados todos los hallazgos de la pasada de LINT completa del 2
 - Conflictos solo en `index.md` y `log.md`: se conservaron todas las entradas. En `index.md` se ordenaron las notas de actualización y Correspondencia oficial quedó en 12/12. En este log, las entradas añadidas por las ramas se ordenaron por fecha (no se modificó su texto).
 - Conteo directo tras la fusión: 314 páginas de fuente (291 ingeridas + 23 incierto).
 - Nota: las entradas del 26-11 de este log que dicen "267 fuentes" o "265 fuentes" reflejan el conteo de cada rama antes de la fusión.
+
+## [2026-12-07] ingest | Oficio DCI firmado 20264000166641 (Quibdó, traslado MT)
+- Fuente nueva en la raíz: `FINAL_firmado_Respuesta_Quibdo_traslado_MT_20263031801151_rad_20264000166641.pdf` (4 pp.), con firma digital de la Directora DCI (verificada con pdfsig), de Nelson Vega y de Mónica Marta.
+- Página creada: `fuentes/oficio-20264000166641-respuesta-quibdo-traslado-mt.md`, con la comparación frente al borrador v2 de `entregables/respuesta-quibdo/`.
+- `index.md`: Correspondencia oficial 13/13 en esta rama (conteo sobre `main`, sin los PR abiertos #24 a #29).
+- Hallazgos: sello de "Proyectó" superpuesto al texto de la p. 4; numeral 4 con texto DIV sin Revisó de la DIV; radicado de entrada 20266400006922.
+- `[INCIERTO]` La categoría de Quibdó (dato del usuario) y el título de la guía de la Escuela no se verificaron en el corpus.
