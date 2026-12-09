@@ -1200,3 +1200,10 @@ Con esto quedan cerrados todos los hallazgos de la pasada de LINT completa del 2
 - Conflictos solo en `index.md` y `log.md`: se conservaron todas las entradas. En `index.md` se ordenaron las notas de actualización y Correspondencia oficial quedó en 12/12. En este log, las entradas añadidas por las ramas se ordenaron por fecha (no se modificó su texto).
 - Conteo directo tras la fusión: 314 páginas de fuente (291 ingeridas + 23 incierto).
 - Nota: las entradas del 26-11 de este log que dicen "267 fuentes" o "265 fuentes" reflejan el conteo de cada rama antes de la fusión.
+
+## [2026-12-09] ingest | Oficio 20264000166101 — Respuesta al Consorcio STM (conexión AMVA–San Nicolás–JMC)
+- Fuente nueva en la raíz: `FINAL_firmado_Respuesta_Consorcio_STM_20266600099332_rad_20264000166101.pdf` (9 pp., PDF de imagen sin texto, leído visualmente). Tiene firmas digitales válidas de la Directora DCI y de la Directora de Comportamiento (pdfsig, 9-dic-2026).
+- Página creada: `fuentes/oficio-20264000166101-respuesta-consorcio-stm-conexion-jmc.md`, con la comparación frente a la v2 del 7-dic.
+- `index.md`: Correspondencia oficial pasa a 13/13.
+- Hallazgos: la numeración de las peticiones transcritas quedó corrida (el numeral 2 sin número, falta el 8). El oficio certifica a nombre del ONSV, la DIV, la OAJ y contratación sin su Revisó. La Dirección quitó el apartado de entidades competentes.
+- `[INCIERTO]` No están en el corpus: Circular 20261300000087 de 2026, Ley 1712 de 2014, Ley 2050 de 2020, Decreto 1252 de 2021 y Resolución 20223040040595 de 2022.
