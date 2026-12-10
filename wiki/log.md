@@ -1200,3 +1200,10 @@ Con esto quedan cerrados todos los hallazgos de la pasada de LINT completa del 2
 - Conflictos solo en `index.md` y `log.md`: se conservaron todas las entradas. En `index.md` se ordenaron las notas de actualización y Correspondencia oficial quedó en 12/12. En este log, las entradas añadidas por las ramas se ordenaron por fecha (no se modificó su texto).
 - Conteo directo tras la fusión: 314 páginas de fuente (291 ingeridas + 23 incierto).
 - Nota: las entradas del 26-11 de este log que dicen "267 fuentes" o "265 fuentes" reflejan el conteo de cada rama antes de la fusión.
+
+## [2026-12-10] ingest | Petición ANSV 20266600106112 — Carlos Esteban Luna Urrego (Turbaco)
+- Fuente nueva en la raíz: `Solicitud_20266600106112_Peticion_Turbaco_Luna_Urrego.pdf` (3 pp.).
+- Página creada: `fuentes/peticion-luna-urrego-turbaco-equipos-2026.md`. `index.md`: Correspondencia oficial 13/13.
+- Cruce: Turbaco no figura en el listado de entrega del Contrato 236/2021 (num. 2.2.4, pp. 10-12), pero la ANSV podía cambiar beneficiarios (p. 13).
+- `[INCIERTO]` No hay fuente sobre convenios, comodatos, señalización ni inventario de la ANSV en Turbaco.
+- Borrador de respuesta (salida 20264000167581) en la carpeta de entregables del proyecto, no en este repo.
