@@ -1200,3 +1200,25 @@ Con esto quedan cerrados todos los hallazgos de la pasada de LINT completa del 2
 - Conflictos solo en `index.md` y `log.md`: se conservaron todas las entradas. En `index.md` se ordenaron las notas de actualización y Correspondencia oficial quedó en 12/12. En este log, las entradas añadidas por las ramas se ordenaron por fecha (no se modificó su texto).
 - Conteo directo tras la fusión: 314 páginas de fuente (291 ingeridas + 23 incierto).
 - Nota: las entradas del 26-11 de este log que dicen "267 fuentes" o "265 fuentes" reflejan el conteo de cada rama antes de la fusión.
+
+## [2026-12-10] ingest | Petición ANSV 20266600106112 — Carlos Esteban Luna Urrego (Turbaco)
+- Fuente nueva en la raíz: `Solicitud_20266600106112_Peticion_Turbaco_Luna_Urrego.pdf` (3 pp.).
+- Página creada: `fuentes/peticion-luna-urrego-turbaco-equipos-2026.md`. `index.md`: Correspondencia oficial 13/13.
+- Cruce: Turbaco no figura en el listado de entrega del Contrato 236/2021 (num. 2.2.4, pp. 10-12), pero la ANSV podía cambiar beneficiarios (p. 13).
+- `[INCIERTO]` No hay fuente sobre convenios, comodatos, señalización ni inventario de la ANSV en Turbaco.
+- Borrador de respuesta (salida 20264000167581) en la carpeta de entregables del proyecto, no en este repo.
+
+## [2026-12-10] query | Soportes de entrega a Turbaco (Contrato 236/2021)
+- El usuario aportó actas, remisiones y documentos por serial de la entrega a Turbaco. Se corrigió la página `fuentes/peticion-luna-urrego-turbaco-equipos-2026.md`: Turbaco sí recibió 2 alcohosensores y 2 kits en nov-2022; la remisión 2565 corresponde al Departamento Administrativo de Tránsito y Transporte, no al municipio.
+- `index.md`: resumen de la fila actualizado.
+
+## [2026-12-10] ingest | INMLCF — Consulta de certificado de capacitación en alcohosensores
+- Fuente nueva en la raíz: `Consulta_certificado_alcohosensores_INMLCF_captura_10-12-2026.pdf` (3 pp., captura web aportada por el usuario).
+- Página creada: `fuentes/inmlcf-consulta-certificado-capacitacion-alcohosensores.md`; enlazada desde la petición de Turbaco. `index.md` actualizado.
+- `[INCIERTO]` Res. 1206 de 2016 no está en el corpus.
+
+## [2026-12-10] ingest | Resolución ANSV 094 de 2026 — Manual Específico de Funciones
+- Fuente nueva en la raíz: `Resolucion_094_de_2026.pdf.txt` (texto extraído, aportado por el usuario; sin PDF).
+- Página creada: `fuentes/resolucion-094-de-2026-manual-funciones-ansv.md`, centrada en la parte resolutiva y el Anexo 8 (DCI). Cita por anexo, ficha y numeral; la página del anexo se contó por encabezados `[INCIERTO]`.
+- Hallazgo: ninguna función de la DCI menciona el SOAT ni la evasión. La base posible es genérica (Director num. 8; Asesor 1020-16 num. 4 y 7).
+- `index.md` actualizado.
