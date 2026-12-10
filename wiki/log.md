@@ -1211,3 +1211,8 @@ Con esto quedan cerrados todos los hallazgos de la pasada de LINT completa del 2
 ## [2026-12-10] query | Soportes de entrega a Turbaco (Contrato 236/2021)
 - El usuario aportó actas, remisiones y documentos por serial de la entrega a Turbaco. Se corrigió la página `fuentes/peticion-luna-urrego-turbaco-equipos-2026.md`: Turbaco sí recibió 2 alcohosensores y 2 kits en nov-2022; la remisión 2565 corresponde al Departamento Administrativo de Tránsito y Transporte, no al municipio.
 - `index.md`: resumen de la fila actualizado.
+
+## [2026-12-10] ingest | INMLCF — Consulta de certificado de capacitación en alcohosensores
+- Fuente nueva en la raíz: `Consulta_certificado_alcohosensores_INMLCF_captura_10-12-2026.pdf` (3 pp., captura web aportada por el usuario).
+- Página creada: `fuentes/inmlcf-consulta-certificado-capacitacion-alcohosensores.md`; enlazada desde la petición de Turbaco. `index.md` actualizado.
+- `[INCIERTO]` Res. 1206 de 2016 no está en el corpus.
