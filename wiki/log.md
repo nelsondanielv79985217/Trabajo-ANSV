@@ -1216,3 +1216,9 @@ Con esto quedan cerrados todos los hallazgos de la pasada de LINT completa del 2
 - Fuente nueva en la raíz: `Consulta_certificado_alcohosensores_INMLCF_captura_10-12-2026.pdf` (3 pp., captura web aportada por el usuario).
 - Página creada: `fuentes/inmlcf-consulta-certificado-capacitacion-alcohosensores.md`; enlazada desde la petición de Turbaco. `index.md` actualizado.
 - `[INCIERTO]` Res. 1206 de 2016 no está en el corpus.
+
+## [2026-12-10] ingest | Resolución ANSV 094 de 2026 — Manual Específico de Funciones
+- Fuente nueva en la raíz: `Resolucion_094_de_2026.pdf.txt` (texto extraído, aportado por el usuario; sin PDF).
+- Página creada: `fuentes/resolucion-094-de-2026-manual-funciones-ansv.md`, centrada en la parte resolutiva y el Anexo 8 (DCI). Cita por anexo, ficha y numeral; la página del anexo se contó por encabezados `[INCIERTO]`.
+- Hallazgo: ninguna función de la DCI menciona el SOAT ni la evasión. La base posible es genérica (Director num. 8; Asesor 1020-16 num. 4 y 7).
+- `index.md` actualizado.
