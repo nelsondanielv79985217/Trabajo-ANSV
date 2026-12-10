@@ -104,7 +104,7 @@ Catálogo de todas las páginas. Ver `../CLAUDE.md` para el schema y los flujos 
 
 ### Correspondencia oficial / oficios (13, 13 ingeridas — completo)
 
-- [Petición de Carlos Esteban Luna Urrego (Turbaco, 9-dic-2026)](fuentes/peticion-luna-urrego-turbaco-equipos-2026.md) — Pide, con base en la Ley 1712/2014, certificar equipos, señalización y elementos entregados a Turbaco desde 2013, costos, conectividad, calibraciones y seguimiento. Turbaco no figura en el listado de entrega del Contrato 236/2021. (ingerido)
+- [Petición de Carlos Esteban Luna Urrego (Turbaco, 9-dic-2026)](fuentes/peticion-luna-urrego-turbaco-equipos-2026.md) — Pide, con base en la Ley 1712/2014, certificar equipos, señalización y elementos entregados a Turbaco desde 2013, costos, conectividad, calibraciones y seguimiento. Turbaco recibió por el Contrato 236/2021 2 alcohosensores (020575-76) y 2 kits en nov-2022, aunque no figuraba en el listado inicial. (ingerido)
 
 - [Oficio ANSV 20244000000911 de 2024 — Lineamientos para la inclusión de la seguridad vial en los Planes de Desarrollo Territoriales](fuentes/oficio-20244000000911-lineamientos-seguridad-vial-planes-desarrollo-territorial.md) — producto directo de la DCI (enero 2024) dirigido a alcaldes y gobernadores entrantes; PNSV como hoja de ruta, meta de reducción del 50% a 2031 (Declaración de Estocolmo), y requisito legal de idoneidad de directores de organismos de tránsito (Ley 769/2002 Art. 4°, Ley 1310/2009). Archivo que había quedado fuera del catálogo original — detectado y cerrado en verificación cruzada post-INGEST. (ingerido)
 

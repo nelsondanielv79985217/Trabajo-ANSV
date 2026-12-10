@@ -25,9 +25,15 @@ last_updated: 2026-12-10
 
 ## Cruce con el corpus
 
-- El listado de municipios de entrega de alcohosensores del Contrato de compraventa 236 de 2021 (numeral 2.2.4, pp. 10-12 del PDF `CONTRATO_236-2021_ANSV_comprimido`, en `/mnt/project-files/entregables/contrato-236-2021-comprimido/`, no en este repo) incluye para Bolívar a Arjona, Cartagena y el Departamento Administrativo de Tránsito y Transporte (entrega en Cartagena). **Turbaco no figura.**
-- El mismo contrato reserva a la ANSV el derecho de cambiar las entidades de entrega (p. 13). El listado no prueba por sí solo que no hubo entrega: falta cruzarlo con las órdenes y actas de entrega del supervisor.
-- No hay en el corpus fuente sobre convenios, comodatos, señalización ni inventario de bienes de la ANSV en Turbaco. `[INCIERTO: entregas a Turbaco fuera del Contrato 236/2021]`.
+- El listado inicial de municipios de entrega de alcohosensores del Contrato de compraventa 236 de 2021 (numeral 2.2.4, pp. 10-12 del PDF `CONTRATO_236-2021_ANSV_comprimido`, en `/mnt/project-files/entregables/contrato-236-2021-comprimido/`, no en este repo) incluye para Bolívar a Arjona, Cartagena y el Departamento Administrativo de Tránsito y Transporte (entrega en Cartagena). Turbaco no figura, pero el contrato reserva a la ANSV el derecho de cambiar las entidades de entrega (p. 13).
+- *Actualización 2026-12-10*: el usuario aportó los soportes de entrega (en `/mnt/project-files/entregables/respuesta-turbaco-equipos/soportes_originales/`, no en este repo). **Turbaco sí recibió**, por el Contrato 236/2021:
+  - 2 alcohosensores Intoximeters Alco-Sensor V XL, seriales 020575 y 020576, factura S-1656, $17.313.000 c/u, remisión CO-386 (16-11-2022), recibidos 23-11-2022 según el acta de entrega del 25-11-2022 (`Actas Turbaco.pdf`, pp. 1 y 3). La remisión registra recibido el 16-11-2022 (`CO-386 TURBACO.pdf`, p. 1).
+  - 2 kits de intervención en vía (36 conos, 8 resaltos, 4 vallas, 4 paletas, 4+4 flasher, 4 bastones, 2 carpas), $6.136.000 c/u, remisión 2657, recibidos 18-11-2022; acta del 25-11-2022 (`Actas Turbaco.pdf`, pp. 4 y 6). La remisión 2657 no está en los soportes.
+  - Capacitación: 7 agentes o guardas, certificación de Medicina Legal del 29-11-2021 en Cartagena; acta del 26-08-2022 (`Actas Turbaco.pdf`, p. 7).
+  - Certificados de calibración ONAC originales 0858-63022 (020575) y 0859-63022 (020576), calibración 9-11-2022, sin fecha de vencimiento; garantía de 4 años con 3 mantenimientos y 3 calibraciones gratuitas (`020575.pdf` y `020576.pdf`, pp. 5 y 7).
+  - La remisión 2565 (`REM 2565 TURBACO Bolivar.pdf`, p. 1) es 1 kit para el Departamento Administrativo de Tránsito y Transporte, con sede en la Carretera Cartagena–Turbaco km 3, recibido el 6-05-2022: **no** es el organismo de tránsito municipal.
+- No hay en el corpus fuente sobre otros bienes, convenios o señalización de la ANSV en Turbaco. `[INCIERTO: entregas a Turbaco fuera del Contrato 236/2021]`.
+- Periodicidad de verificación metrológica: cada 12 meses, a cargo del titular ([Res. SIC 35152 de 2023](resolucion-sic-35152-de-2023-reglamento-tecnico-alcoholimetros.md), num. 9.11.5.2, p. 32, y 9.13, p. 42).
 
 ## Observaciones
 
@@ -36,4 +42,4 @@ last_updated: 2026-12-10
 
 ## Uso en el proyecto
 
-Borrador de respuesta (10-dic-2026, salida 20264000167581) con transcripción por numerales y cuatro corchetes de verificación: `/mnt/project-files/entregables/respuesta-turbaco-equipos/`.
+Borrador de respuesta (10-dic-2026, salida 20264000167581; v2 con las entregas reales y 5 anexos con cédulas tachadas): `/mnt/project-files/entregables/respuesta-turbaco-equipos/`.

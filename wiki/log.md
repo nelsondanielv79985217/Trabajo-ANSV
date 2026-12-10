@@ -1207,3 +1207,7 @@ Con esto quedan cerrados todos los hallazgos de la pasada de LINT completa del 2
 - Cruce: Turbaco no figura en el listado de entrega del Contrato 236/2021 (num. 2.2.4, pp. 10-12), pero la ANSV podía cambiar beneficiarios (p. 13).
 - `[INCIERTO]` No hay fuente sobre convenios, comodatos, señalización ni inventario de la ANSV en Turbaco.
 - Borrador de respuesta (salida 20264000167581) en la carpeta de entregables del proyecto, no en este repo.
+
+## [2026-12-10] query | Soportes de entrega a Turbaco (Contrato 236/2021)
+- El usuario aportó actas, remisiones y documentos por serial de la entrega a Turbaco. Se corrigió la página `fuentes/peticion-luna-urrego-turbaco-equipos-2026.md`: Turbaco sí recibió 2 alcohosensores y 2 kits en nov-2022; la remisión 2565 corresponde al Departamento Administrativo de Tránsito y Transporte, no al municipio.
+- `index.md`: resumen de la fila actualizado.
