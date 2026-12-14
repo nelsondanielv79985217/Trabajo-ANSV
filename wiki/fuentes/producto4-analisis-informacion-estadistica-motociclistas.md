@@ -4,7 +4,7 @@ type: fuente
 tags: [motociclistas, siniestralidad, onsv, inmlcf, tramos-criticos, dci, consultoria, yopal, sistema-seguro]
 fuente_pdf: "56 Producto 4 Analisis de informacion V5 final.pdf"
 status: ingerido
-last_updated: 2026-09-25
+last_updated: 2026-12-14
 ---
 
 # Producto 4 — Análisis de información estadística de la siniestralidad vial que involucra a usuarios de motocicleta (2015-2024)
@@ -57,3 +57,9 @@ La matriz multicriterio permite priorizar con trazabilidad, evitando sesgos por 
 - `[INCIERTO]` No se ha verificado la discrepancia de fecha (2023 vs. 2024) en la cita de la Resolución de Planes de Gestión de la Velocidad entre este documento y el Producto 2 de la misma consultoría.
 - `[INCIERTO]` No se registran en esta página los totales exactos de tramos críticos de las regiones Sea Flower y Amazonía.
 - `[INCIERTO]` No se verifica si esta consultoría (Productos 2, 3 y 4, contrato IAP-009-2024) culminó en la producción formal de la "Guía nacional de medidas técnicas, legales y financieras" que los tres documentos declaran como su propósito final — no forma parte de este corpus.
+
+## Actualización (2026-12-14): expediente del contrato PA-219-2025
+
+- Los documentos contractuales cargados el 10-12-2026 identifican esta consultoría como el **contrato de prestación de servicios PA-219-2025** (Consorcio Prevención Motovial, $1.459.984.007, inicio 09-06-2025, terminación 08-05-2026), supervisado por Nelson Daniel Vega Samacá. Ver la [síntesis del contrato PA-219-2025](../sintesis/contrato-pa-219-2025-guia-motociclistas.md).
+- `[INCIERTO]` El "IAP-009-2024" que cita el Producto 3 no aparece en ninguno de los 15 documentos contractuales. (propio) Puede ser el número del proceso de selección; para citar el contrato en un producto de asesoría, usar "PA-219-2025".
+- La guía sí se produjo: Producto 5, aprobado con el oficio 20264000085221 del 08-05-2026 ([documento resumen](pa-219-2025-producto-5-guia-propuestas-resumen.md)).
