@@ -2,7 +2,7 @@
 
 Catálogo de todas las páginas. Ver `../CLAUDE.md` para el schema y los flujos de trabajo (INGEST/QUERY/LINT).
 
-*Actualización (2026-12-14)*: ingest de las cargas del 10 y 13-12-2026: 26 PDF del CI ANSV-036-2025 (Universidad Distrital; 14 en `main`, commit 678aa88, y 12 en la rama `contrato-ANSV-036-2025`) y 15 PDF del contrato PA-219-2025 (Consorcio Prevención Motovial; rama `contrato-PA-219-2025-guia-propuestas-siniestralidad-Motos`). Dieron 29 páginas de fuente nuevas, dos síntesis hub y la actualización de las páginas de los Productos 2, 3 y 4 (el contrato es el PA-219-2025, no el IAP-009-2024). **343 páginas de fuente en `wiki/fuentes/`** (316 ingeridas + 27 incierto, conteo directo en esta rama, sin los PR #24 a #33 abiertos).
+*Actualización (2026-12-14)*: ingest de las cargas del 10 y 13-12-2026: 26 PDF del CI ANSV-036-2025 (Universidad Distrital; 14 en `main`, commit 678aa88, y 12 en la rama `contrato-ANSV-036-2025`) y 15 PDF del contrato PA-219-2025 (Consorcio Prevención Motovial; rama `contrato-PA-219-2025-guia-propuestas-siniestralidad-Motos`). Dieron 29 páginas de fuente nuevas, dos síntesis hub y la actualización de las páginas de los Productos 2, 3 y 4 (el contrato es el PA-219-2025, no el IAP-009-2024). **344 páginas de fuente en `wiki/fuentes/`** (317 ingeridas + 27 incierto, conteo directo en esta rama, sin los PR #24 a #33 abiertos), con la Guía de Derecho de Autor de la DNDA (2023) subida el mismo día.
 
 *Actualización (2026-11-26, oficios firmados)*: ingest de tres oficios DCI firmados el 25-11-2026: Palonegro 20264000162691, SIMIT 20264000163031 y Samacá 20264000158091. **314 páginas de fuente en `wiki/fuentes/`** (291 ingeridas + 23 incierto, conteo directo) tras fusionar en `main` los PR #17 a #23.
 
@@ -271,6 +271,10 @@ Se creó el concepto [Régimen de autorización SAST/fotodetección](conceptos/s
 - [Decreto 192 de 2000 — Reglamenta la Ley 336 (transporte marítimo) — DEROGADO](fuentes/decreto-192-de-2000-transporte-maritimo.md) — Archivo `norma_pdf (1).pdf`. Valor solo histórico; no citar como vigente. (ingerido)
 
 ### Contratación — Colombia Compra Eficiente (1, 1 ingerida — completo)
+
+### Derecho de autor (1, 1 ingerida)
+
+- [Guía de Derecho de Autor para creadores y usuarios (DNDA, 2023)](fuentes/guia-derecho-de-autor-creadores-usuarios-dnda-2023.md) — obra, ideas, término de protección, obras por encargo (p. 31), reglas del contrato de cesión y registro (pp. 32-33), cláusulas sin efecto (p. 33), contratación estatal (pp. 48-50). Soporte de la cesión de derechos del CI 036. (ingerido)
 
 - [Guía CCE para Entidades Estatales con régimen especial de contratación](fuentes/guia-cce-entidades-regimen-especial-contratacion.md) — no aplica directamente a la ANSV, cuyo régimen dual (EGCAP + Fondo fiduciario) es distinto del régimen especial que regula esta guía. (ingerido)
 

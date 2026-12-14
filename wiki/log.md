@@ -1208,3 +1208,9 @@ Con esto quedan cerrados todos los hallazgos de la pasada de LINT completa del 2
 - `index.md`: nota de actualización, dos secciones nuevas y dos síntesis. Conteo directo: 343 fuentes (316 ingeridas + 27 incierto).
 - Hallazgos principales: Nelson es cosupervisor del CI 036 con Tania Marcela Suárez Ortiz desde el 09-05-2025; en el corpus solo hay aprobación de la Fase 2 (oficio 20264000071911, 14-04-2026), sin prórroga ni suspensión pese a que el plazo terminaba el 08-06-2026; la póliza RCE venció el 16-04-2026. En el PA-219-2025 falta el acta de liquidación y el pago 5 ($145.998.400,70); las pólizas RCE y de cumplimiento ya vencieron.
 - No se transcribieron cédulas, teléfonos, correos ni cuentas bancarias (repositorio público).
+
+## [2026-12-14] ingest | Guía de Derecho de Autor para creadores y usuarios (DNDA, 2023)
+- El usuario subió el PDF (64 pp.) para respaldar la recomendación sobre la cesión de derechos del CI ANSV-036-2025. Se guardó en la raíz como `Guia-de-Derecho-de-Autor-para-creadores-y-usuarios-DNDA-2023.pdf`.
+- Página creada: `fuentes/guia-derecho-de-autor-creadores-usuarios-dnda-2023.md`. Se cita por la página impresa, que es la del PDF menos 8.
+- Verificación de las citas usadas en la recomendación, hecha antes con la lectura web: se confirmaron pp. 3, 31, 32-33 (nota 81) y 48. Correcciones: el año es 2023, no 2024. Se añadieron p. 8 (70 años para persona jurídica) y p. 33 (sin efecto las modalidades desconocidas), que obligó a corregir la cl. 4.ª del contrato propuesto.
+- `index.md`: nueva sección "Derecho de autor"; conteo 344 (317 ingeridas + 27 incierto). Hub del CI 036: nueva sección sobre la cesión.
