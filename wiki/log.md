@@ -1200,3 +1200,12 @@ Con esto quedan cerrados todos los hallazgos de la pasada de LINT completa del 2
 - Conflictos solo en `index.md` y `log.md`: se conservaron todas las entradas. En `index.md` se ordenaron las notas de actualización y Correspondencia oficial quedó en 12/12. En este log, las entradas añadidas por las ramas se ordenaron por fecha (no se modificó su texto).
 - Conteo directo tras la fusión: 314 páginas de fuente (291 ingeridas + 23 incierto).
 - Nota: las entradas del 26-11 de este log que dicen "267 fuentes" o "265 fuentes" reflejan el conteo de cada rama antes de la fusión.
+
+## [2026-12-15] ingest | Actas de noviembre de 2026 (Comité Operativo y Consejo Consultivo) y Resolución 507 de 2026
+- Fuentes nuevas subidas por el usuario (raíz del repo): `ACTA_SESION_11-11-2026.docx`, `ACTA_SESION_23-11-2026.docx` y `ANSV-SIG-FO-05_borrador_acta_Consejo_Consultivo_10-NOV-2026.docx`. Son Word sin paginación fija: se citan por numeral del orden del día y párrafo.
+- Además se ingirió `Resolucion_507_de_2026 comite operativo.pdf` (6 pp.), que estaba en la raíz sin página en la wiki, porque las actas la invocan (delegación, quórum, sesiones).
+- Páginas creadas: `fuentes/acta-03-2026-comite-operativo-11-11-2026.md`, `fuentes/acta-02-comite-operativo-23-11-2026-borrador.md`, `fuentes/acta-002-2026-ccsv-borrador-10-11-2026.md`, `fuentes/resolucion-507-de-2026-comite-operativo.md` y `conceptos/comite-operativo-seguridad-vial.md`. Actualizados: `index.md`, `conceptos/consejo-consultivo-seguridad-vial.md` y `fuentes/correo-ani-delegacion-comite-operativo-noviembre-2026.md` (decía que la Res. 507 no estaba en el corpus).
+- Hallazgos: las tres actas son borradores o traen campos sin cerrar; la del 11-11 se declara sin quórum; la del 23-11 no registra quórum ni delegaciones; la del Consejo anota 4 votos para García y 3 para Pérez pero declara electo a Pérez, y tiene fecha 10-11 en el encabezado y 11-11 en el texto; la convocatoria a la ANI del 11-11 tuvo tres días hábiles completos frente a los cinco de la Res. 507 (cálculo propio).
+- `[INCIERTO]` No están en el corpus: listados de asistencia (ANSV-GIP/SIG-FO-06), presentaciones adjuntas, actos de delegación, versiones firmadas, Resolución 083 de 2019 y la Circular Conjunta de temporada decembrina.
+- No se localizó el "guion" mencionado por el usuario (ni en el repo ni en chats anteriores); queda pendiente aplicarle las actas.
+

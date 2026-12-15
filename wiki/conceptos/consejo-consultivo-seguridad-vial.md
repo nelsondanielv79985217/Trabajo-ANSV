@@ -81,3 +81,5 @@ Ninguna de las fuentes del Consejo usa el término "asistencia técnica". Es una
 
 - [DCI](../entidades/dci-direccion-coordinacion-interinstitucional.md) · [ANSV](../entidades/ansv-agencia-nacional-seguridad-vial.md)
 - [Jerarquía documental de la coordinación interinstitucional](jerarquia-documental-coordinacion-interinstitucional-dci.md)
+
+*Actualización (2026-12-15)*: el [borrador del acta 002 de 2026](../fuentes/acta-002-2026-ccsv-borrador-10-11-2026.md) (segunda sesión ordinaria, 10/11-11-2026) aprueba el reglamento con ajustes, anota una elección de Presidente con conteo sin validar y designa Secretario Técnico a Fernando González. Es borrador; ver sus defectos antes de citarla.

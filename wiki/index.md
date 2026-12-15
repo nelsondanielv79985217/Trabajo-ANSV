@@ -2,6 +2,8 @@
 
 Catálogo de todas las páginas. Ver `../CLAUDE.md` para el schema y los flujos de trabajo (INGEST/QUERY/LINT).
 
+*Actualización (2026-12-15, actas de noviembre)*: ingest de tres actas subidas por el usuario (Comité Operativo 11-11 y 23-11-2026; borrador del Consejo Consultivo del 10/11-11-2026) y de la Resolución 507 de 2026, que estaba en la raíz sin ingerir. Página de concepto nueva: Comité Operativo. **318 páginas de fuente en `wiki/fuentes/`** (conteo directo de archivos, sin reclasificar estados).
+
 *Actualización (2026-11-26, oficios firmados)*: ingest de tres oficios DCI firmados el 25-11-2026: Palonegro 20264000162691, SIMIT 20264000163031 y Samacá 20264000158091. **314 páginas de fuente en `wiki/fuentes/`** (291 ingeridas + 23 incierto, conteo directo) tras fusionar en `main` los PR #17 a #23.
 
 *Actualización (2026-11-26)*: ingest del oficio firmado 20264000160121 (traslado por competencia a la Superintendencia de Transporte, Girón). **265 páginas de fuente en `wiki/fuentes/`** (244 ingeridas + 21 incierto, conteo directo).
@@ -528,12 +530,20 @@ Rama `contrato-PA-730-2025-Mantenimiento-Cinemometros` (precontractual y habilit
 - [Solicitud de liquidación del contrato PA-730-2025, radicado 20264000023083 (mayo de 2026)](fuentes/pa-730-2025-solicitud-liquidacion-20264000023083.md) (ingerido)
 - [Instrucción fiduciaria de liquidación del contrato PA-730-2025 (FO-29, 27-05-2026)](fuentes/pa-730-2025-instruccion-fiduciaria-liquidacion.md) (ingerido)
 
+### Carga del 15 de diciembre de 2026 — Actas de noviembre y Resolución 507 (4, 1 ingerida + 3 inciertas)
+
+- [Resolución ANSV 507 de 2026 — Comité Operativo](fuentes/resolucion-507-de-2026-comite-operativo.md) — integrantes, delegación con resolución interna, quórum de 3, sesiones cuatrimestrales, Secretaría Técnica DCI y agenda tipo. (ingerido)
+- [Acta 03-2026 — Comité Operativo, 11-11-2026](fuentes/acta-03-2026-comite-operativo-11-11-2026.md) — sin quórum por delegaciones sin formalizar; circular conjunta de fin de año; 10 compromisos. (incierto)
+- [Acta No. 2 — Comité Operativo, 23-11-2026 (borrador)](fuentes/acta-02-comite-operativo-23-11-2026-borrador.md) — Circular Conjunta y Anexo Técnico, HERMES, propuesta de PMU, Plan Navidad; 6 compromisos. (incierto)
+- [Acta 002 de 2026 — Consejo Consultivo (borrador, 10/11-11-2026)](fuentes/acta-002-2026-ccsv-borrador-10-11-2026.md) — reglamento, mesa directiva (conteo de votos sin validar), Secretaría Técnica. (incierto)
+
 ## Método (`fuentes/`, type: metodo)
 
 Ninguna todavía — se crea si el usuario carga una referencia metodológica transversal.
 
 ## Conceptos (`conceptos/`)
 
+- [Comité Operativo de Seguridad Vial](conceptos/comite-operativo-seguridad-vial.md) — reglas de la Res. 507 de 2026 y sesiones del 11 y 23 de noviembre de 2026. (ingerido)
 - [Jerarquía documental del proceso de Coordinación y Articulación Interinstitucional (DCI)](conceptos/jerarquia-documental-coordinacion-interinstitucional-dci.md) — Cruce de CA-02, PR-06, PR-07 y PR-08: mapea los tres procedimientos que operativizan el ciclo "Hacer" de CA-02, y la cadena territorio (PR-08) → estrategia (PR-07) → asistencia técnica (PR-06). Incluye hallazgo de inconsistencia en la gestión documental del SIG (PR-07 y PR-08 apuntan a PR-06 sin reciprocidad).
 - [Plan Estratégico de Seguridad Vial (PESV)](conceptos/plan-estrategico-seguridad-vial-pesv.md) — Cruce de la Ley 1503/2011 y el Decreto 2851/2013: instrumento de cumplimiento obligatorio para entidades/empresas con flotas de vehículos, distinto y anterior a la asistencia técnica de la DCI. Incluye hallazgo, ya resuelto con el PNSV 2022-2031, de la derogatoria (2019, Decreto 2106) del régimen de aval descrito en el Decreto 2851/2013, y de la nueva metodología ANSV (2020, Resolución 1565/2014).
 - [Organismos y autoridades de tránsito](conceptos/organismos-y-autoridades-de-transito.md) — Definición legal (Ley 769/2002, Arts. 3, 6, 7; complementada por la Ley 1310/2009) del sujeto territorial con el que trabaja directamente la DCI (PR-06, PR-08); confirma que la ANSV/DCI no tienen, en el corpus ingerido, carácter de autoridad u organismo de tránsito en sentido estricto sobre los entes territoriales.
