@@ -1200,3 +1200,13 @@ Con esto quedan cerrados todos los hallazgos de la pasada de LINT completa del 2
 - Conflictos solo en `index.md` y `log.md`: se conservaron todas las entradas. En `index.md` se ordenaron las notas de actualización y Correspondencia oficial quedó en 12/12. En este log, las entradas añadidas por las ramas se ordenaron por fecha (no se modificó su texto).
 - Conteo directo tras la fusión: 314 páginas de fuente (291 ingeridas + 23 incierto).
 - Nota: las entradas del 26-11 de este log que dicen "267 fuentes" o "265 fuentes" reflejan el conteo de cada rama antes de la fusión.
+
+## [2026-12-02] ingest | Petición de Las Lajas (Ipiales, Rad. 20266600101992) y Circular Externa 20261300000447 de 2026
+- Fuentes nuevas en la raíz: `Solicitud_20266600101992_Personeria_Ipiales_Las_Lajas.pdf` (5 pp., escaneado, leído sobre imagen), `Solicitud_20266600101992_Anexo_peticion_Pantoja_Las_Lajas.pdf` (14 pp.) y `Circular_Externa_20261300000447_fin_de_ano_2026-2027_firmada.pdf` (14 pp., OCR).
+- Páginas creadas: `fuentes/oficio-personeria-ipiales-pmi-2026-00000986-las-lajas.md`, `fuentes/peticion-pantoja-corredor-santuario-las-lajas-2026.md`, `fuentes/circular-externa-20261300000447-2026-temporada-fin-de-ano.md`.
+- `index.md`: nueva sección "Carga del 2 de diciembre de 2026".
+- `[INCIERTO]` La circular no trae firma digital verificable ni fecha de publicación; el lema "Unidos en la vía, firmes por la vida" no aparece en su texto.
+
+## [2026-12-02] query | Aportes DCI a la petición de Las Lajas (puntos 3 y 4)
+- Borrador de insumo para la coordinadora del trámite: acompañamiento técnico remoto con base en la Circular 20261300000447 (num. 3, 4, 5.9, 6.1, 6.2 y 6.4), Decreto 787 de 2015 art. 10 num. 8 y Ley 769 de 2002 art. 3; participación en la mesa técnica con modalidad en corchete para la Directora; sin traslado.
+- Página creada: `sintesis/aportes-dci-peticion-las-lajas-ipiales-2026.md` (copia del entregable de la carpeta del proyecto `entregables/aportes-dci-las-lajas-ipiales/`).
