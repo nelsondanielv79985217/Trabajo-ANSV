@@ -3,7 +3,7 @@ title: "ONSV — Observatorio Nacional de Seguridad Vial"
 type: entidad
 tags: [onsv, ansv, observatorio, estadisticas, rot, gestion-del-conocimiento, dependencia-estatutaria]
 status: ingerido
-last_updated: 2026-11-17
+last_updated: 2026-12-15
 ---
 
 # ONSV — Observatorio Nacional de Seguridad Vial
@@ -57,6 +57,8 @@ El [Modelo Nacional de Gestión del Conocimiento en Seguridad Vial (ONSV, V2, 20
 
 - *(2026-11-17)* [Resolución 20263040014815 de 2026](../fuentes/resolucion-20263040014815-de-2026-ubicaciones-criticas-siniestralidad-vial.md): los análisis del ONSV fundamentan que "sitio crítico" y "zona crítica" se usen como sinónimos de punto y sector crítico (p. 3). **Rubiel de Jesús Zuleta Carmona** revisó el acto como Director del ONSV el 22-04-2026 (p. 6).
 - *(2026-11-17)* [Resolución 862 de 2026](../fuentes/resolucion-862-de-2026-modifica-manual-funciones-ansv.md): reubica en el ONSV un Auxiliar Administrativo 4044-19 por la carga de PQRSD (memorando 20265000038173 del 07-10-2026, del Director Técnico (E) del ONSV, p. 4). El ONSV queda con 11 empleos (art. 4, p. 10).
+
+- *(2026-12-15)* [Anexo Técnico de la Circular 20261300000447 de 2026](../fuentes/anexo-tecnico-circular-externa-20261300000447-2026.md): el ONSV es la fuente de todas sus tablas (2025 y ene-sep 2026), de los tableros de consulta (Tabla 13, p. 18) y de los indicadores de seguimiento de la temporada (Tabla 14, pp. 21-22); la [presentación v5](../fuentes/presentacion-estrategia-unidos-en-la-via-v5-dic-2026.md) asigna al ONSV el consolidado de los reportes (diapositiva 7).
 
 ## Incertidumbres
 

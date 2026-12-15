@@ -4,7 +4,7 @@ type: fuente
 tags: [circular-conjunta, temporada-fin-de-ano, unidos-en-la-via, mintransporte, ansv, supertransporte, ditra, gestion-velocidad, mai, pmu, dci]
 fuente_pdf: "Circular_Externa_20261300000447_fin_de_ano_2026-2027_firmada.pdf"
 status: ingerido
-last_updated: 2026-12-02
+last_updated: 2026-12-15
 ---
 
 # Circular Externa 20261300000447 del 1 de diciembre de 2026
@@ -13,7 +13,7 @@ last_updated: 2026-12-02
 **Radicado y fecha:** 20261300000447, 01-12-2026 (encabezado de cada página).
 **De:** Ministerio de Transporte, ANSV, Superintendencia de Transporte y DITRA (p. 1).
 **Para:** autoridades de tránsito, gobernadores, alcaldes, organismos de tránsito, DITRA, ANI, INVÍAS, terminales, organismos de socorro y empresas de transporte (p. 1).
-**Firmas (p. 14):** Elsa M. Noguera de la Espriella (Ministra de Transporte), Alexandra Acelas Rodríguez (Directora General ANSV, con sello de firma digital escaneado), Ludmila del Carmen Vergara (Superintendente de Transporte), CR. Edwin Orlando Correa Correa (Director de Tránsito y Transporte, Policía Nacional). Revisó por la ANSV: María Isabel Costa Canales (Directora Técnica DCI), Juan Rafael Roa Coronado (Director ONSV) y Jairo Arturo Quebrada Romero (Asesor Dirección General).
+**Firmas (p. 14):** Elsa M. Noguera de la Espriella (Ministra de Transporte), Alexandra Acelas Rodríguez (Directora General ANSV, con sello de firma digital escaneado), Ludmila del Carmen Vergara (Superintendente de Transporte), CR. Edwin Orlando Correa Correa (Director de Tránsito y Transporte, Policía Nacional). Revisó por la ANSV: María Isabel Costa Canales (Directora Técnica DCI), Juan Rafael Roa Coronado (Director ONSV) y Jairo Arturo Quebrada Romero (Asesor Dirección General). Revisó por el MT (p. 14): David Blanco Paba (Subdirector de Tránsito), Susana Cadavid Barrospaez (Directora de Tránsito y Transporte), Miguel Eduardo Vergara Cabello (Viceministro de Transporte) y Luz Silene Romero Sajona (Jefe de la Oficina Asesora Jurídica).
 
 Es la circular de la estrategia de fin de año que el usuario llama "Unidos en la vía, firmes por la vida". `[INCIERTO: el lema no aparece en el texto del PDF.]` Ver el borrador previo en la carpeta del proyecto `entregables/lanzamiento-unidos-en-la-via/Propuesta_Circular_Conjunta_v5_sin_comentarios.pdf` (no ingerido).
 
@@ -35,11 +35,18 @@ Es la circular de la estrategia de fin de año que el usuario llama "Unidos en l
 
 ## Observaciones
 
+- **Segunda copia escaneada (carga del 15-12-2026).** El usuario subió `CIRCULAR EXTERNA N. 20261300000447.pdf` (14 pp., escáner TOSHIBA e-STUDIO5516AC, creado el 02-12-2026, solo imagen y sin capa de texto). El OCR de esa copia coincide con este archivo página por página (mismo radicado, fecha, contenido y firmas), con una diferencia: **en esa copia las páginas impresas 7 y 8 están en orden invertido** (la página 7 del PDF lleva el número impreso 8). El archivo de este repo (escáner Lexmark) tiene el orden correcto y capa OCR, por eso no se agregó la segunda copia. La paginación que cita esta página es la impresa.
+- **Cifras que no cuadran con el [Anexo Técnico](anexo-tecnico-circular-externa-20261300000447-2026.md).** La Circular toma 2024 = 8.433 y da para 2025 +264 (+3,1 %) (num. 2.1, p. 3); el Anexo toma 2024 preliminar = 8.271 y da +426 (+5,2 %) (Anexo, Tabla 1, p. 3). En los num. 2.2 y 2.3 (p. 4) la Circular habla de "792 víctimas adicionales" (3.959 → 4.751, +20,0 %) sin decir el periodo comparado, mientras el Anexo da +1.210 (6.258 → 7.468) para enero-septiembre (Anexo, num. 3.1, p. 8). En el num. 2.3 (p. 4) "693 (37,5 %)" no corresponde a 693/792 (87,5 %). `[INCIERTO: puede ser error del OCR o del original.]` Para cifras de 2026, citar el Anexo.
+- El lema "Unidos en la vía, firmes por la vida" sí aparece en la [presentación v5](presentacion-estrategia-unidos-en-la-via-v5-dic-2026.md) y en la [pieza de invitación](pieza-invitacion-socializacion-circular-0447-4dic2026.md), pero no en el texto de la Circular.
+
 - `pdfsig` no encuentra firmas digitales en el PDF: las firmas son imagen escaneada. `[INCIERTO: fecha de publicación no consta en el documento.]`
 - El último punto del num. 5.9 ("Ejecutar campañas y estrategias de seguridad Vial en territorio") está en tensión con la directiva de no asignar enlaces ni personal con presencia en territorio que aplica la DCI desde oct-2026 (memoria del proyecto).
 - Primer uso: [Aportes DCI a la petición de Las Lajas (Ipiales)](../sintesis/aportes-dci-peticion-las-lajas-ipiales-2026.md).
 
 ## Conexiones
+
+- [Anexo Técnico de la Circular](anexo-tecnico-circular-externa-20261300000447-2026.md) (soporte estadístico, 23 pp.).
+- [Presentación v5 "Unidos en la vía, firmes por la vida"](presentacion-estrategia-unidos-en-la-via-v5-dic-2026.md) y [pieza de invitación del 4-dic-2026](pieza-invitacion-socializacion-circular-0447-4dic2026.md).
 
 - [Decreto 787 de 2015](decreto-787-de-2015-funciones-ansv.md) (art. 10, funciones DCI).
 - [Resolución 007 de 2023 — MAI](resolucion-007-de-2023-mesas-articulacion-interinstitucional.md).
