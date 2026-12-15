@@ -2,6 +2,8 @@
 
 Catálogo de todas las páginas. Ver `../CLAUDE.md` para el schema y los flujos de trabajo (INGEST/QUERY/LINT).
 
+*Actualización (2026-12-15)*: ingest de la Resolución 0627 de 2006 del MAVDT (norma nacional de emisión de ruido y ruido ambiental), cargada por el usuario. **315 páginas de fuente en `wiki/fuentes/`** (292 ingeridas + 23 incierto, conteo directo en esta rama). La Ley 2450 de 2025 (ley antiruido) queda pendiente de carga.
+
 *Actualización (2026-11-26, oficios firmados)*: ingest de tres oficios DCI firmados el 25-11-2026: Palonegro 20264000162691, SIMIT 20264000163031 y Samacá 20264000158091. **314 páginas de fuente en `wiki/fuentes/`** (291 ingeridas + 23 incierto, conteo directo) tras fusionar en `main` los PR #17 a #23.
 
 *Actualización (2026-11-26)*: ingest del oficio firmado 20264000160121 (traslado por competencia a la Superintendencia de Transporte, Girón). **265 páginas de fuente en `wiki/fuentes/`** (244 ingeridas + 21 incierto, conteo directo).
@@ -527,6 +529,10 @@ Rama `contrato-PA-730-2025-Mantenimiento-Cinemometros` (precontractual y habilit
 - [Certificado de pagos y saldos del contrato PA-730-2025 (FO-37, 14-05-2026)](fuentes/pa-730-2025-certificado-pagos-y-saldos.md) (ingerido)
 - [Solicitud de liquidación del contrato PA-730-2025, radicado 20264000023083 (mayo de 2026)](fuentes/pa-730-2025-solicitud-liquidacion-20264000023083.md) (ingerido)
 - [Instrucción fiduciaria de liquidación del contrato PA-730-2025 (FO-29, 27-05-2026)](fuentes/pa-730-2025-instruccion-fiduciaria-liquidacion.md) (ingerido)
+
+### Carga del 15 de diciembre de 2026 (1, 1 ingerida)
+
+- [Resolución 0627 de 2006 (MAVDT) — Norma nacional de emisión de ruido y ruido ambiental](fuentes/resolucion-0627-de-2006-norma-nacional-ruido.md) — Horarios, parámetros y estándares máximos de emisión (Tabla 1, pp. 3-4) y de ruido ambiental (Tabla 2, p. 6; vías principales 80/70 dB(A)). Las vías se miden como ruido ambiental, no como emisión de fuentes móviles (art. 9 Par. 2.º, p. 4); prueba estática de vehículos y motos en CDA solo informativa (art. 10, pp. 4-5); control y sanción a cargo de autoridades ambientales (arts. 28-29, p. 10). Ley 2450 de 2025 pendiente de carga. (ingerido)
 
 ## Método (`fuentes/`, type: metodo)
 
