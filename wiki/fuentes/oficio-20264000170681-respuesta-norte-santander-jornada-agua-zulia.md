@@ -2,20 +2,20 @@
 title: "Oficio ANSV 20264000170681 (2026) — Respuesta a la Secretaría de Tránsito Departamental de Norte de Santander (jornada de control en Agua Zulia)"
 type: fuente
 tags: [correspondencia-oficial, dci, derecho-de-peticion, sin-enlace-territorial, competencias-ansv, temporada-fin-de-ano, circular-0447, norte-de-santander]
-fuente_pdf: "Respuesta_Norte_Santander_jornada_Agua_Zulia_20266600109122_rad_20264000170681_sin_firma_directora.pdf"
-status: incierto
+fuente_pdf: "FINAL_firmado_Respuesta_Norte_Santander_jornada_Agua_Zulia_20266600109122_rad_20264000170681.pdf"
+status: ingerido
 last_updated: 2026-12-17
 ---
 
 # Oficio ANSV 20264000170681 — Respuesta a Norte de Santander (jornada en Agua Zulia)
 
-**Archivo fuente:** `Respuesta_Norte_Santander_jornada_Agua_Zulia_20266600109122_rad_20264000170681_sin_firma_directora.pdf` (2 páginas). Copia en `entregables/respuesta-norte-santander-jornada-agua-zulia/`, junto al borrador `.docx` y a la petición de entrada.
+**Archivo fuente:** `FINAL_firmado_Respuesta_Norte_Santander_jornada_Agua_Zulia_20266600109122_rad_20264000170681.pdf` (2 páginas). Copia en `entregables/respuesta-norte-santander-jornada-agua-zulia/`, junto al borrador `.docx` y a la petición de entrada.
 **Radicado de salida:** 20264000170681 · Bogotá D.C., 2026-12-16 (encabezado, p. 1).
 **Radicado de entrada:** ANSV 20266600109122 (asunto y párrafo inicial, p. 1). Oficio del 15 de diciembre de 2026 de la Secretaría de Tránsito Departamental de Norte de Santander, dirigido a 20 entidades, entre ellas la ANSV.
 **Para:** señor Luis Alfredo Meneses, Secretario de Tránsito Departamental, Gobernación de Norte de Santander, transito@nortedesantander.gov.co. Debajo del correo aparece además DITRA.ARSEV@POLICIA.GOV.CO (p. 1).
-**Firma:** María Isabel Costa Canales, Directora Técnica de Coordinación Interinstitucional, **solo con nombre impreso** (p. 2). **Proyectó y Revisó:** Nelson Daniel Vega Samaca – Asesor (E) 1020 grado 16 DCI, con firma digital del 2026-12-16 22:20:44 (p. 2; `pdfsig`: una sola firma, la de Nelson, válida).
+**Firma:** María Isabel Costa Canales, Directora Técnica de Coordinación Interinstitucional, con firma digital del 2026-12-16 22:32:59 (p. 2). **Proyectó y Revisó:** Nelson Daniel Vega Samaca – Asesor (E) 1020 grado 16 DCI, con firma digital del 2026-12-16 22:20:44 (p. 2). `pdfsig`: dos firmas válidas.
 
-`[INCIERTO: el PDF no trae la firma digital de la Directora. No consta si este es el documento enviado ni si existe una versión firmada por ella.]`
+Una primera copia recibida el 17-dic solo traía la firma de Nelson; se reemplazó por esta, con el mismo texto.
 
 ## Qué es y por qué es relevante
 
@@ -39,7 +39,7 @@ Respuesta por numerales a una solicitud de acompañamiento a una jornada de cont
 
 ## Observaciones críticas
 
-1. **Sin firma de la Directora.** Ver nota `[INCIERTO]` arriba. Mismo caso que 158801 y 156181 (lote del 30-nov-2026).
+1. **Firma de la Directora.** La primera copia recibida no la tenía; la versión archivada sí (16-dic, 22:32).
 2. **"Insta a la pedagogía local".** La Circular no usa ese verbo. Su num. 3 dice que las autoridades de tránsito y la DITRA "diseñarán y ejecutarán planes operativos" con énfasis en esos controles (p. 6). La redacción no cambia el sentido, pero es menos exacta que el texto de la Circular.
 3. **Correo de la DITRA en el bloque del destinatario.** Puede leerse como si el oficio fuera dirigido a la DITRA. Si la intención era enviar copia, lo correcto es una línea "Copia:".
 4. **Dato de personal en territorio.** El directorio de contratistas con corte al 9-dic-2026 registra vigente a una gestora GOPES de Santander y Norte de Santander hasta el 17-dic-2026, un día después de la fecha del oficio. `[INCIERTO: no consta si ese contrato terminó antes ni si la gestora tenía funciones de acompañamiento a jornadas.]` El texto "en este momento" se apoya en la instrucción del usuario del 16-dic-2026.

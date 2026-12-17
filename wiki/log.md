@@ -1206,3 +1206,7 @@ Con esto quedan cerrados todos los hallazgos de la pasada de LINT completa del 2
 - Página creada: `fuentes/oficio-20264000170681-respuesta-norte-santander-jornada-agua-zulia.md` (status incierto por la firma), con la comparación frente al borrador de `entregables/respuesta-norte-santander-jornada-agua-zulia/`.
 - `index.md`: Correspondencia oficial 13 (12 ingeridas + 1 incierto) en esta rama, conteo sobre `main` sin los PR abiertos #24 a #36.
 - Enlaza la página de la Circular 0447, que está en el PR #29 (aún no en `main`).
+
+## [2026-12-17] ingest | Oficio DCI 20264000170681 firmado por la Directora
+- Se reemplazó el PDF `_sin_firma_directora` por `FINAL_firmado_Respuesta_Norte_Santander_jornada_Agua_Zulia_20266600109122_rad_20264000170681.pdf`: mismo texto, con firma digital de la Directora DCI (16-dic, 22:32:59) y de Nelson Vega (`pdfsig`).
+- La página pasa a `status: ingerido`; Correspondencia oficial 13/13 en esta rama.
