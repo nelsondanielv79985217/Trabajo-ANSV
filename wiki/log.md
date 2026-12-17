@@ -1200,3 +1200,13 @@ Con esto quedan cerrados todos los hallazgos de la pasada de LINT completa del 2
 - Conflictos solo en `index.md` y `log.md`: se conservaron todas las entradas. En `index.md` se ordenaron las notas de actualización y Correspondencia oficial quedó en 12/12. En este log, las entradas añadidas por las ramas se ordenaron por fecha (no se modificó su texto).
 - Conteo directo tras la fusión: 314 páginas de fuente (291 ingeridas + 23 incierto).
 - Nota: las entradas del 26-11 de este log que dicen "267 fuentes" o "265 fuentes" reflejan el conteo de cada rama antes de la fusión.
+
+## [2026-12-17] ingest | Oficio DCI 20264000170681 (Norte de Santander, jornada en Agua Zulia)
+- Fuente nueva en la raíz: `Respuesta_Norte_Santander_jornada_Agua_Zulia_20266600109122_rad_20264000170681_sin_firma_directora.pdf` (2 pp.). `pdfsig` solo encuentra la firma de Nelson Vega (16-dic, 22:20); la Directora DCI figura con nombre impreso. Por eso el archivo lleva el sufijo `_sin_firma_directora` y no `FINAL_firmado_`, como en los casos 158801 y 156181.
+- Página creada: `fuentes/oficio-20264000170681-respuesta-norte-santander-jornada-agua-zulia.md` (status incierto por la firma), con la comparación frente al borrador de `entregables/respuesta-norte-santander-jornada-agua-zulia/`.
+- `index.md`: Correspondencia oficial 13 (12 ingeridas + 1 incierto) en esta rama, conteo sobre `main` sin los PR abiertos #24 a #36.
+- Enlaza la página de la Circular 0447, que está en el PR #29 (aún no en `main`).
+
+## [2026-12-17] ingest | Oficio DCI 20264000170681 firmado por la Directora
+- Se reemplazó el PDF `_sin_firma_directora` por `FINAL_firmado_Respuesta_Norte_Santander_jornada_Agua_Zulia_20266600109122_rad_20264000170681.pdf`: mismo texto, con firma digital de la Directora DCI (16-dic, 22:32:59) y de Nelson Vega (`pdfsig`).
+- La página pasa a `status: ingerido`; Correspondencia oficial 13/13 en esta rama.
