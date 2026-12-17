@@ -1222,3 +1222,7 @@ Con esto quedan cerrados todos los hallazgos de la pasada de LINT completa del 2
 - Página creada: `fuentes/resolucion-094-de-2026-manual-funciones-ansv.md`, centrada en la parte resolutiva y el Anexo 8 (DCI). Cita por anexo, ficha y numeral; la página del anexo se contó por encabezados `[INCIERTO]`.
 - Hallazgo: ninguna función de la DCI menciona el SOAT ni la evasión. La base posible es genérica (Director num. 8; Asesor 1020-16 num. 4 y 7).
 - `index.md` actualizado.
+
+## [2026-12-17] ingest | Oficio firmado 20264000167581 (Turbaco)
+- Ingest del PDF firmado por la Directora DCI el 16-12-2026 (pdfsig: 5 firmas válidas), comparado con el borrador v10.
+- Páginas creadas: fuentes/oficio-20264000167581-respuesta-turbaco-equipos.md. Actualizado: index.md.
