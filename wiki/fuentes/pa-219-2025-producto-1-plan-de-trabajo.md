@@ -4,7 +4,7 @@ type: fuente
 tags: [motociclistas, pa-219-2025, plan-de-trabajo, consultoria, sistema-seguro, dci]
 fuente_pdf: "Producto 1. Versión 5.pdf"
 status: ingerido
-last_updated: 2026-12-14
+last_updated: 2026-12-17
 ---
 
 # Producto 1 — Plan de trabajo (versión 5)
@@ -24,4 +24,5 @@ Hub: [síntesis del contrato PA-219-2025](../sintesis/contrato-pa-219-2025-guia-
 
 ## Alerta
 
-- El contexto dice que la siniestralidad "en motocicleta... en 2024 alcanzó 8.271 defunciones" (p. 11). (propio) 8.271 parece ser el total nacional de fallecidos; el [Producto 2](producto2-estado-del-arte-motociclistas.md) reporta 5.096 motociclistas fallecidos en 2024. Si se cita este dato, usar la cifra de motociclistas del Producto 2 o del ONSV, no la del plan de trabajo.
+- El contexto dice que la siniestralidad "en motocicleta... en 2024 alcanzó 8.271 defunciones" (p. 11). (propio) 8.271 parece ser el total nacional de fallecidos; el [Producto 2](producto2-estado-del-arte-motociclistas.md) reporta 5.096 motociclistas fallecidos en 2024. La introducción del mismo documento presenta bien la cifra: 8.405 fallecidos en 2023 y 8.271 en 2024 "por diversos actores viales", con los motociclistas como el actor más afectado, y afirma que en 2023 y 2024 las motocicletas representaron el 62 % de los fallecidos (p. 9). Si se cita este dato, usar la cifra de motociclistas del Producto 2 o del ONSV, no la del plan de trabajo.
+- Aprobación: [oficio 20254000099061](pa-219-2025-oficio-20254000099061-aprobacion-producto-1.md); pago: [informe de supervisión 1](pa-219-2025-informe-supervision-1.md).
