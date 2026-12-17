@@ -4,7 +4,7 @@ type: fuente
 tags: [contratacion, supervision, ci-ansv-031-2026, iue, recomendacion-financiera, cdr, estudio-de-mercado, gestion-contractual]
 fuente_pdf: "SO35D1~1.PDF"
 status: ingerido
-last_updated: 2026-11-17
+last_updated: 2026-12-17
 ---
 
 # Solicitud de recomendación financiera del CI 031 (09-11-2026)
@@ -19,7 +19,7 @@ last_updated: 2026-11-17
   - c) vigencia del CDR del 27-07-2026 (6 meses), dado que el plazo corre desde el acta de inicio.
 - **Contenido esperado:** concepto sobre mercado, ajustes e instrumento (p. 1).
 
-`[INCIERTO: la respuesta de Gestión Contractual a esta solicitud no está en las fuentes del proyecto.]`
+*(Actualización 2026-12-17)* La respuesta de Gestión Contractual llegó como memorando del 24-11-2026, firmado el 15-12-2026: [respuesta financiera](ci-ansv-031-2026-respuesta-financiera-gestion-contractual.md). No adjunta el cuadro comparativo pedido en el literal b.
 
 ## Conexiones
 

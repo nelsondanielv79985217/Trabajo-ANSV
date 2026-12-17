@@ -4,6 +4,8 @@ Catálogo de todas las páginas. Ver `../CLAUDE.md` para el schema y los flujos 
 
 *Actualización (2026-12-14)*: ingest de las cargas del 10 y 13-12-2026: 26 PDF del CI ANSV-036-2025 (Universidad Distrital; 14 en `main`, commit 678aa88, y 12 en la rama `contrato-ANSV-036-2025`) y 15 PDF del contrato PA-219-2025 (Consorcio Prevención Motovial; rama `contrato-PA-219-2025-guia-propuestas-siniestralidad-Motos`). Dieron 29 páginas de fuente nuevas, dos síntesis hub y la actualización de las páginas de los Productos 2, 3 y 4 (el contrato es el PA-219-2025, no el IAP-009-2024). **344 páginas de fuente en `wiki/fuentes/`** (317 ingeridas + 27 incierto, conteo directo en esta rama, sin los PR #24 a #33 abiertos), con la Guía de Derecho de Autor de la DNDA (2023) subida el mismo día.
 
+*Actualización (2026-12-17)*: ingest de la carga del 17-12-2026 en la rama del CI ANSV-031-2026: respuesta financiera de Gestión Contractual al supervisor (un archivo nuevo; el otro era copia de la recomendación legal). **345 páginas de fuente** (318 ingeridas + 27 incierto, conteo directo en esta rama).
+
 *Actualización (2026-11-26, oficios firmados)*: ingest de tres oficios DCI firmados el 25-11-2026: Palonegro 20264000162691, SIMIT 20264000163031 y Samacá 20264000158091. **314 páginas de fuente en `wiki/fuentes/`** (291 ingeridas + 23 incierto, conteo directo) tras fusionar en `main` los PR #17 a #23.
 
 *Actualización (2026-11-26)*: ingest del oficio firmado 20264000160121 (traslado por competencia a la Superintendencia de Transporte, Girón). **265 páginas de fuente en `wiki/fuentes/`** (244 ingeridas + 21 incierto, conteo directo).
@@ -533,6 +535,10 @@ Rama `contrato-PA-730-2025-Mantenimiento-Cinemometros` (precontractual y habilit
 - [Certificado de pagos y saldos del contrato PA-730-2025 (FO-37, 14-05-2026)](fuentes/pa-730-2025-certificado-pagos-y-saldos.md) (ingerido)
 - [Solicitud de liquidación del contrato PA-730-2025, radicado 20264000023083 (mayo de 2026)](fuentes/pa-730-2025-solicitud-liquidacion-20264000023083.md) (ingerido)
 - [Instrucción fiduciaria de liquidación del contrato PA-730-2025 (FO-29, 27-05-2026)](fuentes/pa-730-2025-instruccion-fiduciaria-liquidacion.md) (ingerido)
+
+### Carga del 17 de diciembre de 2026 — CI ANSV-031-2026 (1 página nueva, 1 copia)
+
+- [Respuesta financiera del Grupo de Gestión Contractual a la supervisión del CI ANSV-031-2026 (memorando del 24-11-2026, firmado el 15-12-2026)](fuentes/ci-ansv-031-2026-respuesta-financiera-gestion-contractual.md) — no modificar el valor de $1.690.000.000 (1,14 % bajo el promedio de mercado); antes del acta, ratificación de la IUE, validación de recursos y CDR para 2027, y revisión de la forma de pago. Sin cuadro comparativo. (ingerido)
 
 ### Carga del 13 de diciembre de 2026 — Contrato Interadministrativo ANSV-036-2025 (Universidad Distrital, cumplimiento de normas de tránsito) (26 archivos, 22 páginas: 18 ingeridas + 4 inciertas)
 

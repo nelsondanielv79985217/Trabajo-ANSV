@@ -1214,3 +1214,9 @@ Con esto quedan cerrados todos los hallazgos de la pasada de LINT completa del 2
 - Página creada: `fuentes/guia-derecho-de-autor-creadores-usuarios-dnda-2023.md`. Se cita por la página impresa, que es la del PDF menos 8.
 - Verificación de las citas usadas en la recomendación, hecha antes con la lectura web: se confirmaron pp. 3, 31, 32-33 (nota 81) y 48. Correcciones: el año es 2023, no 2024. Se añadieron p. 8 (70 años para persona jurídica) y p. 33 (sin efecto las modalidades desconocidas), que obligó a corregir la cl. 4.ª del contrato propuesto.
 - `index.md`: nueva sección "Derecho de autor"; conteo 344 (317 ingeridas + 27 incierto). Hub del CI 036: nueva sección sobre la cesión.
+
+## [2026-12-17] ingest | Respuesta financiera de Gestión Contractual al supervisor del CI ANSV-031-2026
+- Carga del 17-12-2026 en la rama `supervision-contrato-interadministrativo-ANSV-031-2026-grupos-de-participacion-ciudadana` (commit ba5b70f): `RECOME~1.PDF` y `RESPUE~1.PDF`.
+- `RECOME~1.PDF` es idéntico (MD5) a `Recomendacion legal previa CI ANSV-031-2026 IUE 10112026.pdf`; no se agregó. `RESPUE~1.PDF` chocaba con un archivo distinto del mismo nombre en `main`; se guardó como `Respuesta financiera Gestion Contractual CI ANSV-031-2026 24112026.pdf`.
+- Página creada: `fuentes/ci-ansv-031-2026-respuesta-financiera-gestion-contractual.md`. Actualizadas: el correo de solicitud del 09-11 (se cierra su `[INCIERTO]`), el hub del CI 031 (línea de tiempo y alerta del acta de inicio) e `index.md` (345 fuentes: 318 ingeridas + 27 incierto).
+- Hallazgos: la respuesta no trae el cuadro comparativo pedido; se firmó el 15-12 con fecha 24-11; las acciones que recomienda son previas al acta de inicio y el CDR vence hacia el 27-01-2027 (cálculo propio); el memorando llama al supervisor "Director de Coordinación Interinstitucional" `[INCIERTO]`.
