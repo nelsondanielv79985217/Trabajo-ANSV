@@ -4,7 +4,7 @@ type: fuente
 tags: [motociclistas, pa-219-2025, guia, sistema-seguro, financiacion, sast, pnsv, dci]
 fuente_pdf: "Producto 5 Guia de propuestas documento resumen.pdf"
 status: ingerido
-last_updated: 2026-12-14
+last_updated: 2026-12-17
 ---
 
 # Producto 5 — Guía de propuestas (documento resumen)
@@ -31,3 +31,4 @@ Hub: [síntesis del contrato PA-219-2025](../sintesis/contrato-pa-219-2025-guia-
 - (propio) La tabla 6 describe el Fondo Nacional de Seguridad Vial con "convocatorias anuales de cofinanciación; proyectos típicos $500 M a $3.000 M; contrapartida territorial 20 %-50 %" (p. 13). Esto no está en las fuentes normativas del proyecto. No citarlo en un oficio como regla de la ANSV sin confirmarlo con la dependencia que administra el Fondo.
 - (propio) La misma tabla dice que en SAST la remuneración está "limitada al 10 % del recaudo" (p. 13). Contrastar con la página [SAST y fotodetección](../conceptos/sast-fotodeteccion-regimen-autorizacion.md) antes de usarlo.
 - Las sentencias C-038 de 2020 y C-321 de 2022 se citan como las resume la guía; los textos de las sentencias no están en el corpus.
+- Aprobación: [oficio 20264000085221](pa-219-2025-oficio-20264000085221-aprobacion-productos-5-y-6.md) (guía interactiva v3); pago: [informe de supervisión 3](pa-219-2025-informe-supervision-3.md).

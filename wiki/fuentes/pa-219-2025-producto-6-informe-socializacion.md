@@ -4,7 +4,7 @@ type: fuente
 tags: [motociclistas, pa-219-2025, socializacion, territorio, dci]
 fuente_pdf: "Producto 6. Informe de socialización de la Guia.docx.pdf"
 status: ingerido
-last_updated: 2026-12-14
+last_updated: 2026-12-17
 ---
 
 # Producto 6 — Informe de socialización
@@ -25,5 +25,6 @@ Hub: [síntesis del contrato PA-219-2025](../sintesis/contrato-pa-219-2025-guia-
 ## Notas
 
 - (propio) El plan de trabajo previó "6 mesas virtuales y 2 presenciales" ([Producto 1](pa-219-2025-producto-1-plan-de-trabajo.md), p. 89). Se hizo una sola mesa presencial (Sabaneta), más el evento de Cartagena.
-- El [informe de cierre](pa-219-2025-producto-7-informe-cierre.md) invierte las fechas de Pacífico y Amazonía (10 y 16 de marzo) frente a este informe (p. 17 de ese documento).
-- La versión del repo (26-06-2026) es posterior al oficio que aprobó el producto (08-05-2026) ([oficios](pa-219-2025-oficios-aprobacion-productos.md)).
+- El [informe de cierre](pa-219-2025-producto-7-informe-cierre.md) invierte las fechas de Pacífico y Amazonía (10 y 16 de marzo) frente a este informe (p. 17 de ese documento); los informes de supervisión [3](pa-219-2025-informe-supervision-3.md) (p. 9) y [4](pa-219-2025-informe-supervision-4.md) (p. 9) siguen el orden del informe de cierre.
+- La versión del repo (26-06-2026) es posterior al oficio que aprobó el producto (08-05-2026) ([oficio 20264000085221](pa-219-2025-oficio-20264000085221-aprobacion-productos-5-y-6.md)).
+- El resumen ejecutivo dice que la aprobación de este producto y del Producto 5 "libera el tercer pago contractual" (pp. 6-7).

@@ -4,7 +4,7 @@ type: fuente
 tags: [contratacion, pa-219-2025, motociclistas, supervision, garantias, dci]
 fuente_pdf: "Informe Final de supervisión contrato PA 219 2025.pdf"
 status: ingerido
-last_updated: 2026-12-14
+last_updated: 2026-12-17
 ---
 
 # Informe final de supervisión del PA-219-2025
@@ -46,12 +46,19 @@ Hub: [síntesis del contrato PA-219-2025](../sintesis/contrato-pa-219-2025-guia-
 
 - Valor ejecutado $1.459.984.007; pagado $1.313.985.606,30; pendiente $145.998.400,70; saldo a reintegrar $0 (p. 7).
 - Sin multas ni sanciones (p. 6). Certificado de seguridad social del 07-07-2026 (p. 6).
-- Firmado por el supervisor el 23-07-2026; la firma del contratista no aparece en el texto extraído (p. 8).
+- Firmado por el supervisor el 23-07-2026 (firma digital verificada con `pdfsig`) y por el representante legal del contratista con firma manuscrita en imagen (p. 8).
+- Nota del formato: para los contratos que requieren liquidación, el informe final "constituye un insumo para elaboración del acta y posterior cierre" (p. 8).
 
 ## Alertas
 
 - **RCE vencida durante la ejecución**: la última RCE registrada vence el 09/01/2026 y el contrato, tras dos prórrogas, terminó el 08/05/2026 (pp. 1, 5). El informe no registra ampliación de la RCE por las prórrogas.
 - **Cumplimiento y calidad hasta el 09/07/2026** (p. 5). (propio) No cubren el plazo de liquidación posterior al 08/05/2026, y el quinto pago (10 %) sigue pendiente "contra liquidación".
 - **Fechas de aprobación de pólizas anteriores a su expedición**: la 16746 se habría aprobado el 22/04/2025 y expedido el 28/04/2025; la 169433, aprobada el 22/04/2025 y expedida el 25/04/2025 (pp. 4-5). (propio) Probable error de digitación; conviene corregirlo antes de la liquidación.
-- La fecha de suscripción (22/04/2025) no coincide con la de los informes periódicos (10/02/2025) ([informes 1 a 4](pa-219-2025-informes-supervision-1-a-4.md)).
+- La fecha de suscripción (22/04/2025) no coincide con la de los informes periódicos (10/02/2025) ([informe 1](pa-219-2025-informe-supervision-1.md), p. 1, y siguientes).
 - El anexo 1 de paz y salvo quedó con campos de plantilla sin diligenciar ("XXXXX"), aunque se marca N/A (p. 9).
+- **Apoyos a la supervisión.** Dice "Apoyo a la Supervisión N/A" (p. 2), pero los informes [1](pa-219-2025-informe-supervision-1.md) (p. 7) y [2](pa-219-2025-informe-supervision-2.md) (p. 9) llevan firma de dos apoyos, Sandra Milena Jiménez Franco y Aura Cristina Rojas Carrascal.
+- **Inicio de la supervisión.** El periodo de supervisión empieza el 09/05/2025 (p. 2), un mes antes del inicio (09/06/2025). `[INCIERTO: el corpus no trae la designación de supervisión; puede ser la fecha de la designación o un error por 09/06/2025]`.
+- **Pago 2 con fecha anterior a su soporte.** El pago 002 figura el 22/01/2026 (p. 7), antes de la aprobación de los productos 3 (30/01) y 4 (27/01) y del [informe 2](pa-219-2025-informe-supervision-2.md) (04/02/2026) que lo autoriza.
+- **Prórroga 2 sin otrosí.** Se registra "mediante memorando 20264000011013" (pp. 1-2), sin otrosí; ver [informe 3](pa-219-2025-informe-supervision-3.md).
+- **Valor total ejecutado** $1.459.984.007 (100 %) con el pago 5 pendiente (p. 7). (propio) Coherente solo si se entiende que todos los productos se recibieron; el 10 % depende del acta de liquidación.
+- El NIT de Beta Group Colombia SAS quedó incompleto ("901.660.147-") y el apellido del representante legal es "Betancur", mientras los oficios de los productos 5 a 7 dicen "Betancourt" (p. 1).
