@@ -104,7 +104,7 @@ Lo marcado como **(propio)** es análisis o cálculo de esta síntesis, no texto
 
 ### Actualización (2026-11-18): solicitud de terminación anticipada
 
-- Las UTS pidieron terminar por mutuo acuerdo el 12-11-2026 ([solicitud](../fuentes/ci-ansv-030-2026-solicitud-terminacion-anticipada-uts.md), pp. 1-2). La firma Alberto Serrano Acevedo, Rector (E), distinto de la firmante del contrato `[INCIERTO: acto de encargo no está en el corpus]`.
+- Las UTS pidieron terminar por mutuo acuerdo el 12-11-2026 ([solicitud](../fuentes/ci-ansv-030-2026-solicitud-terminacion-anticipada-uts.md), pp. 1-2). La firma Alberto Serrano Acevedo, Rector (E), distinto de la firmante del contrato *(resuelto 18-12-2026: encargado desde el 22-10-2026, [Acuerdo 01-056](../fuentes/ci-ansv-030-2026-acuerdo-uts-01-056-encargo-rector.md), p. 2)*.
 - Requisitos: acuerdo de las partes, ausencia de perjuicio y certificación del supervisor (clausulado, cl. 21.ª, lit. B, p. 35). La terminación bilateral la solicita el supervisor con concepto de viabilidad ([manual](../fuentes/manual-unificado-contratacion-ansv.md), p. 198). Con terminación anticipada procede liquidar (manual, p. 198, lit. b; clausulado, cl. 24.ª, p. 36).
 - Sin acta, no hay productos ni pagos; el contrato no tiene anticipo (clausulado, cl. 5.ª, p. 20). Si se termina, la corrección de "Funcionamiento" en SECOP II no podrá hacerse por la vía prevista (requiere estado "En ejecución") y la meta 2026 de 16 departamentos y 16 municipios no se cumple con este contrato.
 - Si se continúa: el riesgo verificable es la vigencia del CDR (hacia el 09-01-2027, cálculo propio); los contratos del Fondo pueden superar la vigencia fiscal (manual, p. 141). Las UTS están obligadas a suscribir el acta (obligación general 7, clausulado p. 15), pero la demora fue de la ANSV (propio).
@@ -117,6 +117,8 @@ Lo marcado como **(propio)** es análisis o cálculo de esta síntesis, no texto
 
 ### Actualización (2026-12-18): informe final y solicitud de saldos
 
+- Representación de las UTS: el [Acuerdo 01-056 del 21-10-2026](../fuentes/ci-ansv-030-2026-acuerdo-uts-01-056-encargo-rector.md) encarga a Alberto Serrano Acevedo como Rector desde el 22-10-2026; el Rector es representante legal y ordenador del gasto (p. 2). El acuerdo llama a la entidad "Institución Universitaria Tecnológica de Santander" `[INCIERTO: posible cambio de nombre; el nuevo Estatuto no está en el corpus]`.
+
 - El informe final de supervisión cubre el requisito de la cl. 21.ª, parágrafo (clausulado, p. 35), y del num. 8.1.3 del Manual (p. 199) ([informe](../fuentes/ci-ansv-030-2026-informe-final-supervision.md), p. 7).
 - Según el supervisor, la instrucción de la Directora General para aceptar la terminación fue verbal (comentario del usuario al memorando, 18-12-2026). Sigue sin soporte escrito: el memorando de terminación pide que la decisión quede expresa en el documento que firme el ordenador del gasto.
 - Inconsistencias a cuidar en las actas de terminación y liquidación: cargo del supervisor (desde el 01-11-2026 es Asesor 1020-16 según la [designación del 28-10-2026](../fuentes/ci-ansv-031-2026-designacion-supervision-nelson-vega-030-031.md), p. 1; el informe final usa el cargo anterior, Profesional Especializado 2028-16), fechas de aprobación de la póliza y omisión de la póliza RCE en el informe.
@@ -126,7 +128,7 @@ Lo marcado como **(propio)** es análisis o cálculo de esta síntesis, no texto
 - *(2026-11-17)* Respuesta de la Dirección General al correo del 03-09-2026; acta de reunión del equipo de apoyo del 20-08-2026 (citada por Penagos, p. 8); respuesta financiera a los literales a), b) y d) del 09-11-2026.
 
 - Acta de inicio y eventual respuesta de las UTS con el EMR.
-- *(2026-11-18)* ~~Radicado de entrada de la solicitud de terminación~~ (resuelto el 01-12-2026: ANSV20266600095412) y acto de encargo del Rector (E) Alberto Serrano Acevedo; decisión de la DG sobre la solicitud.
+- *(2026-11-18)* ~~Radicado de entrada de la solicitud de terminación~~ (resuelto el 01-12-2026: ANSV20266600095412) y ~~acto de encargo del Rector (E) Alberto Serrano Acevedo~~ (resuelto 18-12-2026, Acuerdo 01-056); decisión de la DG sobre la solicitud.
 - *(2026-12-01)* Documento de terminación, certificación del supervisor (cl. 21.ª, lit. B) y acta de liquidación. *(2026-12-18)* El informe final ya está; falta el certificado de pagos y saldos de Gestión Financiera.
 - Designación anterior que el formato del 06-08-2026 dice "cambiar".
 - Propuesta de las UTS y "Carpeta documentos legales UTS".

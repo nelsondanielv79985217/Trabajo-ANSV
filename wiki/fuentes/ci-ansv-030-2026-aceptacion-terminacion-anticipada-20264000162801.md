@@ -4,7 +4,7 @@ type: fuente
 tags: [contratacion, ci-ansv-030-2026, uts, terminacion-anticipada, mutuo-acuerdo, supervision, liquidacion, correspondencia-oficial]
 fuente_pdf: "Aceptacion de terminacion anticipada ANSV-030-2026 rad 20264000162801.pdf"
 status: ingerido
-last_updated: 2026-12-01
+last_updated: 2026-12-18
 ---
 
 # Oficio 20264000162801: la ANSV accede a la terminación anticipada del CI 030 (25-11-2026)
@@ -47,4 +47,4 @@ last_updated: 2026-12-01
 2. **La certificación del supervisor.** La cl. 21.ª, lit. B, exige "previa certificación expedida por el/la supervisor/a" ([clausulado](ci-ansv-030-2026-clausulado-complementario.md), p. 35). El oficio contiene la afirmación que esa certificación debe acreditar (p. 1), pero es una comunicación externa, no la certificación. Conviene que el expediente tenga la certificación como documento propio, o el memorando de concepto de viabilidad proyectado el 18-11-2026 (carpeta del proyecto `entregables/terminacion-ci-030`, fuera del repo) ya firmado.
 3. **Pendientes que el oficio no menciona.** Liquidación (manual, p. 198, lit. b; clausulado, cl. 24.ª, p. 36), situación de las garantías y del [CDR 020-2026](ci-ansv-030-2026-cdr-020-2026-fiduagraria.md), y la corrección de "Funcionamiento" en SECOP II, que el [memorando de Gestión Contractual](ci-ansv-030-2026-memorando-respuesta-juridica-secop.md) preveía hacer con el contrato en ejecución.
 4. **Forma.** No tiene línea de "Revisó" (p. 2). Es un oficio del supervisor, no de la Dirección DCI, así que la regla de pie de los oficios DCI puede no aplicar; se anota sin calificarlo como error.
-5. **Firmante de las UTS.** El oficio se dirige al Rector (E) que firmó la solicitud. `[INCIERTO: el acto de encargo de Alberto Serrano Acevedo sigue sin estar en las fuentes del proyecto.]`
+5. **Firmante de las UTS.** El oficio se dirige al Rector (E) que firmó la solicitud. *(Resuelto 2026-12-18)* Encargado desde el 22-10-2026 ([Acuerdo 01-056 de 2026](ci-ansv-030-2026-acuerdo-uts-01-056-encargo-rector.md), p. 2).

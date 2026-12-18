@@ -2,7 +2,7 @@
 
 Catálogo de todas las páginas. Ver `../CLAUDE.md` para el schema y los flujos de trabajo (INGEST/QUERY/LINT).
 
-*Actualización (2026-12-18)*: ingest del informe final de supervisión y de la solicitud de certificado de pagos y saldos del CI ANSV-030-2026 (rama del contrato). **317 páginas de fuente en `wiki/fuentes/`** (294 ingeridas + 23 incierto, conteo directo).
+*Actualización (2026-12-18)*: ingest del informe final de supervisión, de la solicitud de pagos y saldos y del Acuerdo UTS 01-056 de 2026 (encargo del Rector) del CI ANSV-030-2026 (rama del contrato). **318 páginas de fuente en `wiki/fuentes/`** (295 ingeridas + 23 incierto, conteo directo).
 
 *Actualización (2026-12-01)*: ingest del oficio 20264000162801 (la ANSV accede a la terminación anticipada del CI ANSV-030-2026). **315 páginas de fuente en `wiki/fuentes/`** (292 ingeridas + 23 incierto, conteo directo).
 
@@ -483,6 +483,7 @@ Rama `Contrato-interadministrativo-ANSV-030-2026-Ruta-de-atencion-a-victimas`. H
 - [Oficio 20264000162801 — la ANSV accede a la terminación anticipada del CI ANSV-030-2026 (25-11-2026)](fuentes/ci-ansv-030-2026-aceptacion-terminacion-anticipada-20264000162801.md) — firma el supervisor; sin acta de inicio ni obligaciones económicas; da el radicado de entrada ANSV20266600095412; formalización y liquidación pendientes. (ingerido)
 - [Informe final de supervisión del CI ANSV-030-2026 (FO-35, 15-12-2026)](fuentes/ci-ansv-030-2026-informe-final-supervision.md) — sin ejecución ni pagos; saldo para liberar $4.013.000.000; firman el supervisor y el Rector de las UTS; cargo del supervisor distinto al del oficio y el memorando. (ingerido)
 - [Solicitud de certificado de pagos y saldos del CI ANSV-030-2026 (FO-36, 16-12-2026)](fuentes/ci-ansv-030-2026-solicitud-certificado-pagos-saldos.md) — CVI y CDR por $4.066.000.000; el certificado de Gestión Financiera no está en el corpus. (ingerido)
+- [Acuerdo 01-056 de 2026 de las UTS — encargo del Rector Alberto Serrano Acevedo](fuentes/ci-ansv-030-2026-acuerdo-uts-01-056-encargo-rector.md) — encargado desde el 22-10-2026; resuelve la representación de las UTS; usa la denominación "Institución Universitaria Tecnológica de Santander". (ingerido)
 - Copias registradas en páginas existentes: `RESOLUCION ROT NUMERO 20263040005765 2026.pdf` (ROT) y `Resolución 202630400014815 del 2026.pdf` (puntos críticos).
 
 ### Carga del 24 de noviembre de 2026 — Contrato PA-730-2025 (Saravia Bravo, cinemómetros LASERCAM 4) (88 archivos, 83 documentos distintos, 44 páginas: 42 ingeridas + 2 inciertas)

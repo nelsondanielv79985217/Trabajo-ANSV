@@ -1218,3 +1218,9 @@ Con esto quedan cerrados todos los hallazgos de la pasada de LINT completa del 2
 - El usuario subió `Designacion como asesor 01nov2026 ANSV-030-2026.pdf`. Es copia idéntica (mismo MD5) de `DESIGN~1.PDF`, ya ingerido en `main`; se agregó a la rama del CI 030 (commit c422552) sin crear página nueva.
 - Páginas actualizadas: `fuentes/ci-ansv-031-2026-designacion-supervision-nelson-vega-030-031.md`, `fuentes/ci-ansv-030-2026-informe-final-supervision.md` (cargo y periodo desactualizados) y el hub del CI 030.
 - `[INCIERTO]` La designación dice "Asesor Código 1020 Grado 16" sin "(E)"; el acto de nombramiento o encargo no está en el corpus.
+
+## [2026-12-18] ingest | Acuerdo 01-056 de 2026 de las UTS (encargo del Rector)
+- Fuente nueva en la rama del CI 030 (commit d7183d2): `Acuerdo UTS 01-056 de 2026 encargo Rector Alberto Serrano Acevedo.pdf` (2 pp.), subida por el usuario como `ACUERD1.PDF`. No estaba en ninguna rama (verificado por hash).
+- Página creada: `fuentes/ci-ansv-030-2026-acuerdo-uts-01-056-encargo-rector.md`.
+- Páginas actualizadas: solicitud de terminación, oficio 20264000162801, informe final y hub del CI 030 (se resuelve el `[INCIERTO]` del acto de encargo); `index.md`.
+- `[INCIERTO]` El acuerdo usa "Institución Universitaria Tecnológica de Santander"; el Estatuto General (Acuerdo 01-042 del 14-10-2026) no está en el corpus.
