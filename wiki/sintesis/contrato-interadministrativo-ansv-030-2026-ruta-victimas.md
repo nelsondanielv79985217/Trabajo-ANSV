@@ -3,7 +3,7 @@ title: "CI ANSV-030-2026 (UTS, Ruta de Atención Integral a Víctimas) — exped
 type: sintesis
 tags: [contratacion, ci-ansv-030-2026, supervision, victimas, ruta-atencion-victimas, uts, dci, emr, acta-de-inicio]
 status: incierto
-last_updated: 2026-12-01
+last_updated: 2026-12-18
 ---
 
 # CI ANSV-030-2026 — expediente y alertas para la supervisión
@@ -58,6 +58,8 @@ Lo marcado como **(propio)** es análisis o cálculo de esta síntesis, no texto
 | 12-11-2026 | Las UTS solicitan a la DG la terminación anticipada por mutuo acuerdo (cl. 21.ª, lit. B): no hay acta de inicio; invocan complejidad y cierre fiscal | [Solicitud UTS](../fuentes/ci-ansv-030-2026-solicitud-terminacion-anticipada-uts.md), pp. 1-2 |
 | 25-11-2026 | Oficio 20264000162801 del supervisor a las UTS: la ANSV accede a la terminación; sin acta de inicio ni obligaciones económicas; la formalización queda pendiente. Da el radicado de entrada de la solicitud: ANSV20266600095412 | [Oficio 162801](../fuentes/ci-ansv-030-2026-aceptacion-terminacion-anticipada-20264000162801.md), pp. 1-2 |
 | — | Acta de inicio: no se suscribió (oficio 162801, p. 1) | — |
+| 15-12-2026 | Informe final de supervisión (FO-35 v06), firmado por el supervisor y por Alberto Serrano Acevedo (UTS): sin ejecución, sin pagos, saldo para liberar $4.013.000.000 | [Informe final](../fuentes/ci-ansv-030-2026-informe-final-supervision.md), pp. 1-7 |
+| 16-12-2026 | Solicitud del certificado de pagos y saldos (FO-36) a Gestión Financiera; registra CVI y CDR por $4.066.000.000 | [Solicitud FO-36](../fuentes/ci-ansv-030-2026-solicitud-certificado-pagos-saldos.md), p. 1 |
 
 ## Alertas para el supervisor
 
@@ -113,13 +115,19 @@ Lo marcado como **(propio)** es análisis o cálculo de esta síntesis, no texto
 - Pendientes: documento de terminación firmado por quien suscribe el contrato `[INCIERTO: el corpus no muestra aprobación de la DG ni delegación al supervisor]`, certificación del supervisor de la cl. 21.ª, lit. B, y liquidación (manual, p. 198, lit. b; clausulado, cl. 24.ª, p. 36).
 - Con esto las alertas sobre el acta de inicio, las vigencias de las pólizas y la corrección en SECOP II dejan de ser acciones de ejecución y pasan a ser temas de cierre (propio).
 
+### Actualización (2026-12-18): informe final y solicitud de saldos
+
+- El informe final de supervisión cubre el requisito de la cl. 21.ª, parágrafo (clausulado, p. 35), y del num. 8.1.3 del Manual (p. 199) ([informe](../fuentes/ci-ansv-030-2026-informe-final-supervision.md), p. 7).
+- Según el supervisor, la instrucción de la Directora General para aceptar la terminación fue verbal (comentario del usuario al memorando, 18-12-2026). Sigue sin soporte escrito: el memorando de terminación pide que la decisión quede expresa en el documento que firme el ordenador del gasto.
+- Inconsistencias a cuidar en las actas de terminación y liquidación: cargo del supervisor (Profesional Especializado 2028-16 en el informe y la designación; Asesor (E) 1020-16 en el oficio y el memorando), fechas de aprobación de la póliza y omisión de la póliza RCE en el informe.
+
 ## Documentos que faltan en el corpus
 
 - *(2026-11-17)* Respuesta de la Dirección General al correo del 03-09-2026; acta de reunión del equipo de apoyo del 20-08-2026 (citada por Penagos, p. 8); respuesta financiera a los literales a), b) y d) del 09-11-2026.
 
 - Acta de inicio y eventual respuesta de las UTS con el EMR.
 - *(2026-11-18)* ~~Radicado de entrada de la solicitud de terminación~~ (resuelto el 01-12-2026: ANSV20266600095412) y acto de encargo del Rector (E) Alberto Serrano Acevedo; decisión de la DG sobre la solicitud.
-- *(2026-12-01)* Documento de terminación, certificación del supervisor (cl. 21.ª, lit. B) y acta de liquidación.
+- *(2026-12-01)* Documento de terminación, certificación del supervisor (cl. 21.ª, lit. B) y acta de liquidación. *(2026-12-18)* El informe final ya está; falta el certificado de pagos y saldos de Gestión Financiera.
 - Designación anterior que el formato del 06-08-2026 dice "cambiar".
 - Propuesta de las UTS y "Carpeta documentos legales UTS".
 - Cotizaciones de la IUE y de "Unidades Tecnológicas de Antioquia"; constancia de la no aceptación de Pascual Bravo.

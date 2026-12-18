@@ -1206,3 +1206,10 @@ Con esto quedan cerrados todos los hallazgos de la pasada de LINT completa del 2
 - Página creada: `fuentes/ci-ansv-030-2026-aceptacion-terminacion-anticipada-20264000162801.md`.
 - Páginas actualizadas: `sintesis/contrato-interadministrativo-ansv-030-2026-ruta-victimas.md` (línea de tiempo, actualización del 01-12 y faltantes), `fuentes/ci-ansv-030-2026-solicitud-terminacion-anticipada-uts.md` (radicado de entrada ANSV20266600095412 y respuesta) e `index.md` (315 fuentes: 292 ingeridas + 23 incierto, conteo directo).
 - `[INCIERTO]` No están en el corpus: aprobación de la DG o delegación al supervisor para aceptar la terminación, certificación de la cl. 21.ª lit. B, documento de terminación y acta de liquidación.
+
+## [2026-12-18] ingest | Informe final de supervisión y solicitud de pagos y saldos del CI ANSV-030-2026
+- Fuentes nuevas en la rama `Contrato-interadministrativo-ANSV-030-2026-Ruta-de-atencion-a-victimas` (commits 66a68aa y a04c230): `Informe Final de Supervisión ANSV-030-2026.pdf` (7 pp., FO-35 v06, 15-12-2026) y `SOLICITUD SALDOS Y PAGOS CONTRATO ANSV 030 2026.pdf` (1 p., FO-36, 16-12-2026). También se copió a esa rama el oficio 20264000162801.
+- Páginas creadas: `fuentes/ci-ansv-030-2026-informe-final-supervision.md` y `fuentes/ci-ansv-030-2026-solicitud-certificado-pagos-saldos.md`.
+- Páginas actualizadas: hub del CI 030 (línea de tiempo, actualización del 18-12 y faltantes) e `index.md`.
+- Hallazgos: cargo del supervisor distinto entre informe/designación y oficio/memorando; aprobación de la póliza fechada antes de su expedición; el informe omite la póliza RCE; CDR $53.000.000 mayor que el contrato.
+- `[INCIERTO]` No están en el corpus: certificado de pagos y saldos de Gestión Financiera, soporte escrito de la instrucción de la DG (el usuario indicó que fue verbal) y acto de encargo del Rector (E) de las UTS.

@@ -2,6 +2,8 @@
 
 Catálogo de todas las páginas. Ver `../CLAUDE.md` para el schema y los flujos de trabajo (INGEST/QUERY/LINT).
 
+*Actualización (2026-12-18)*: ingest del informe final de supervisión y de la solicitud de certificado de pagos y saldos del CI ANSV-030-2026 (rama del contrato). **317 páginas de fuente en `wiki/fuentes/`** (294 ingeridas + 23 incierto, conteo directo).
+
 *Actualización (2026-12-01)*: ingest del oficio 20264000162801 (la ANSV accede a la terminación anticipada del CI ANSV-030-2026). **315 páginas de fuente en `wiki/fuentes/`** (292 ingeridas + 23 incierto, conteo directo).
 
 *Actualización (2026-11-26, oficios firmados)*: ingest de tres oficios DCI firmados el 25-11-2026: Palonegro 20264000162691, SIMIT 20264000163031 y Samacá 20264000158091. **314 páginas de fuente en `wiki/fuentes/`** (291 ingeridas + 23 incierto, conteo directo) tras fusionar en `main` los PR #17 a #23.
@@ -479,6 +481,8 @@ Rama `Contrato-interadministrativo-ANSV-030-2026-Ruta-de-atencion-a-victimas`. H
 - [Resolución ANSV 362 de 2018 — incentivo al uso de la bicicleta para funcionarios de la ANSV](fuentes/resolucion-362-de-2018-incentivo-uso-bicicleta-ansv.md) — medio día libre por cada 30 llegadas en bicicleta (máx. 8 al año, Ley 1811 de 2016); 12 cupos de parqueadero; escaneo leído de imagen. (ingerido)
 - [Solicitud de las UTS de terminación anticipada del CI ANSV-030-2026 (12-11-2026)](fuentes/ci-ansv-030-2026-solicitud-terminacion-anticipada-uts.md) — mutuo acuerdo por cl. 21.ª lit. B; sin acta de inicio; firma un Rector (E) distinto del firmante del contrato; archivo en la rama del CI 030, no en `main`. (ingerido)
 - [Oficio 20264000162801 — la ANSV accede a la terminación anticipada del CI ANSV-030-2026 (25-11-2026)](fuentes/ci-ansv-030-2026-aceptacion-terminacion-anticipada-20264000162801.md) — firma el supervisor; sin acta de inicio ni obligaciones económicas; da el radicado de entrada ANSV20266600095412; formalización y liquidación pendientes. (ingerido)
+- [Informe final de supervisión del CI ANSV-030-2026 (FO-35, 15-12-2026)](fuentes/ci-ansv-030-2026-informe-final-supervision.md) — sin ejecución ni pagos; saldo para liberar $4.013.000.000; firman el supervisor y el Rector de las UTS; cargo del supervisor distinto al del oficio y el memorando. (ingerido)
+- [Solicitud de certificado de pagos y saldos del CI ANSV-030-2026 (FO-36, 16-12-2026)](fuentes/ci-ansv-030-2026-solicitud-certificado-pagos-saldos.md) — CVI y CDR por $4.066.000.000; el certificado de Gestión Financiera no está en el corpus. (ingerido)
 - Copias registradas en páginas existentes: `RESOLUCION ROT NUMERO 20263040005765 2026.pdf` (ROT) y `Resolución 202630400014815 del 2026.pdf` (puntos críticos).
 
 ### Carga del 24 de noviembre de 2026 — Contrato PA-730-2025 (Saravia Bravo, cinemómetros LASERCAM 4) (88 archivos, 83 documentos distintos, 44 páginas: 42 ingeridas + 2 inciertas)
