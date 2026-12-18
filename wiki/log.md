@@ -1200,3 +1200,8 @@ Con esto quedan cerrados todos los hallazgos de la pasada de LINT completa del 2
 - Conflictos solo en `index.md` y `log.md`: se conservaron todas las entradas. En `index.md` se ordenaron las notas de actualización y Correspondencia oficial quedó en 12/12. En este log, las entradas añadidas por las ramas se ordenaron por fecha (no se modificó su texto).
 - Conteo directo tras la fusión: 314 páginas de fuente (291 ingeridas + 23 incierto).
 - Nota: las entradas del 26-11 de este log que dicen "267 fuentes" o "265 fuentes" reflejan el conteo de cada rama antes de la fusión.
+
+## [2026-12-18] query | Estrategia 2027 de Cumplimiento normativo vs. ANSV-CPP-PR-07
+- El usuario cargó "Procedimiento de definicion de estrategias ANSV.pdf". Su texto es idéntico al Anexo 3 (ANSV-CPP-PR-07 v00, 06/01/2026) que ya estaba en la raíz, así que no se duplicó el archivo ni la página de fuente.
+- Se cotejó la estrategia 2027 (v2) con las 12 actividades del PR-07.
+- Página creada: `sintesis/verificacion-estrategia-cumplimiento-normativo-2027-vs-pr-07.md`. Se actualizó `index.md`.
