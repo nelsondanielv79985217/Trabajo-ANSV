@@ -1213,3 +1213,8 @@ Con esto quedan cerrados todos los hallazgos de la pasada de LINT completa del 2
 - Páginas actualizadas: hub del CI 030 (línea de tiempo, actualización del 18-12 y faltantes) e `index.md`.
 - Hallazgos: cargo del supervisor distinto entre informe/designación y oficio/memorando; aprobación de la póliza fechada antes de su expedición; el informe omite la póliza RCE; CDR $53.000.000 mayor que el contrato.
 - `[INCIERTO]` No están en el corpus: certificado de pagos y saldos de Gestión Financiera, soporte escrito de la instrucción de la DG (el usuario indicó que fue verbal) y acto de encargo del Rector (E) de las UTS.
+
+## [2026-12-18] ingest | Designación de supervisión del 28-10-2026 en la rama del CI 030
+- El usuario subió `Designacion como asesor 01nov2026 ANSV-030-2026.pdf`. Es copia idéntica (mismo MD5) de `DESIGN~1.PDF`, ya ingerido en `main`; se agregó a la rama del CI 030 (commit c422552) sin crear página nueva.
+- Páginas actualizadas: `fuentes/ci-ansv-031-2026-designacion-supervision-nelson-vega-030-031.md`, `fuentes/ci-ansv-030-2026-informe-final-supervision.md` (cargo y periodo desactualizados) y el hub del CI 030.
+- `[INCIERTO]` La designación dice "Asesor Código 1020 Grado 16" sin "(E)"; el acto de nombramiento o encargo no está en el corpus.

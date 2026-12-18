@@ -119,7 +119,7 @@ Lo marcado como **(propio)** es análisis o cálculo de esta síntesis, no texto
 
 - El informe final de supervisión cubre el requisito de la cl. 21.ª, parágrafo (clausulado, p. 35), y del num. 8.1.3 del Manual (p. 199) ([informe](../fuentes/ci-ansv-030-2026-informe-final-supervision.md), p. 7).
 - Según el supervisor, la instrucción de la Directora General para aceptar la terminación fue verbal (comentario del usuario al memorando, 18-12-2026). Sigue sin soporte escrito: el memorando de terminación pide que la decisión quede expresa en el documento que firme el ordenador del gasto.
-- Inconsistencias a cuidar en las actas de terminación y liquidación: cargo del supervisor (Profesional Especializado 2028-16 en el informe y la designación; Asesor (E) 1020-16 en el oficio y el memorando), fechas de aprobación de la póliza y omisión de la póliza RCE en el informe.
+- Inconsistencias a cuidar en las actas de terminación y liquidación: cargo del supervisor (desde el 01-11-2026 es Asesor 1020-16 según la [designación del 28-10-2026](../fuentes/ci-ansv-031-2026-designacion-supervision-nelson-vega-030-031.md), p. 1; el informe final usa el cargo anterior, Profesional Especializado 2028-16), fechas de aprobación de la póliza y omisión de la póliza RCE en el informe.
 
 ## Documentos que faltan en el corpus
 

@@ -4,12 +4,12 @@ type: fuente
 tags: [contratacion, supervision, ci-ansv-031-2026, ci-ansv-030-2026, dci, victimas]
 fuente_pdf: "DESIGN~1.PDF"
 status: ingerido
-last_updated: 2026-11-17
+last_updated: 2026-12-18
 ---
 
 # Designación de supervisión — Nelson Daniel Vega Samacá (CI ANSV-030 y 031 de 2026)
 
-**Archivo fuente:** `DESIGN~1.PDF` (5 páginas; formato ANSV-CON-FO-10 v03).
+**Archivo fuente:** `DESIGN~1.PDF` (5 páginas; formato ANSV-CON-FO-10 v03). *(2026-12-18)* Copia idéntica (mismo MD5) en la rama del CI 030 como `Designacion como asesor 01nov2026 ANSV-030-2026.pdf` (commit c422552).
 
 Hub: [síntesis del CI ANSV-031-2026](../sintesis/contrato-interadministrativo-ansv-031-2026-gpc.md).
 
@@ -41,3 +41,4 @@ Hub: [síntesis del CI ANSV-031-2026](../sintesis/contrato-interadministrativo-a
 - El usuario tiene cargo de Asesor 1020-16. La cláusula 7.ª nombra al "Profesional Especializado Grado 16 … o … quien … comunique el/la jefe del Grupo de Gestión Contractual" ([clausulado](ci-ansv-031-2026-clausulado-complementario.md), p. 31). La designación se hizo por esa segunda vía.
 
 > *(2026-11-17)* `COC3D7~1.PDF` (1 página, en `main`): correo de María Isabel Costa Canales, Directora Técnica Grado 24 DCI, a la Dirección General, martes 27-10-2026, 12:15. Adjunta "Solicitud de designacion ajustada 20262000039563 (1).pdf" y pide el cambio de supervisión de los CI 031 y 030 "para el Asesor Código 1020 Grado 16 (E) Nelson Daniel Vega Samaca". Copia a Magali Rosero, Óscar Higuita, Nelson Vega, Carlos Andrés Gutiérrez Acosta, Tania Suárez y Solicitudes de Contratos (p. 1). Es el envío del memorando 20262000039563, no la autorización de la Directora General: esa autorización y el memorando siguen fuera del corpus. El correo confirma que el cargo de Asesor 1020-16 es en encargo ("(E)").
+- *(2026-12-18)* **Cargo vigente para los productos del CI 030.** Desde el 01-11-2026 el cargo con el que se ejerce la supervisión es "Asesor Código 1020 Grado 16" de la DCI (p. 1). El [informe final de supervisión](ci-ansv-030-2026-informe-final-supervision.md) usa el cargo anterior (Profesional Especializado 2028-16) para todo el periodo desde el 06-08-2026 (pp. 1 y 7). La designación no dice "(E)"; el oficio 20264000162801 y el memorando de terminación sí `[INCIERTO: el acto de nombramiento o encargo no está en las fuentes del proyecto]`.
