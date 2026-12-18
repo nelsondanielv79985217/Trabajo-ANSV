@@ -1200,3 +1200,23 @@ Con esto quedan cerrados todos los hallazgos de la pasada de LINT completa del 2
 - Conflictos solo en `index.md` y `log.md`: se conservaron todas las entradas. En `index.md` se ordenaron las notas de actualización y Correspondencia oficial quedó en 12/12. En este log, las entradas añadidas por las ramas se ordenaron por fecha (no se modificó su texto).
 - Conteo directo tras la fusión: 314 páginas de fuente (291 ingeridas + 23 incierto).
 - Nota: las entradas del 26-11 de este log que dicen "267 fuentes" o "265 fuentes" reflejan el conteo de cada rama antes de la fusión.
+
+## [2026-12-14] ingest | Cargas del 10 y 13-12-2026: CI ANSV-036-2025 y contrato PA-219-2025
+- Origen: commit 678aa88 en `main` (14 PDF del CI ANSV-036-2025, 13-12-2026), rama `contrato-ANSV-036-2025` (12 PDF, commits 94029ab y e1fd823) y rama `contrato-PA-219-2025-guia-propuestas-siniestralidad-Motos` (15 PDF, commits f0701d5, 34b511c y 0eb6ec5 del 10-12-2026). Las dos ramas se fusionaron en la rama de trabajo sin conflictos (solo archivos nuevos).
+- CI ANSV-036-2025: 22 páginas de fuente `fuentes/ci-036-2025-*.md` (18 ingeridas + 4 incierto: análisis del sector leído en parte, matriz de riesgo escaneada en horizontal e ilegible, oferta IDEXUD y póliza RCE con OCR dudoso). Se usó OCR (tesseract spa) en los escaneos. Hub: `sintesis/contrato-interadministrativo-ansv-036-2025-universidad-distrital.md`.
+- PA-219-2025: 7 páginas de fuente `fuentes/pa-219-2025-*.md` (informes de supervisión 1 a 4 y oficios de aprobación agrupados por serie). Hub: `sintesis/contrato-pa-219-2025-guia-motociclistas.md`. Se agregó una sección de actualización a `producto2-...`, `producto3-...` y `producto4-...`: el contrato es el PA-219-2025; el "IAP-009-2024" del Producto 3 queda `[INCIERTO]`.
+- `index.md`: nota de actualización, dos secciones nuevas y dos síntesis. Conteo directo: 343 fuentes (316 ingeridas + 27 incierto).
+- Hallazgos principales: Nelson es cosupervisor del CI 036 con Tania Marcela Suárez Ortiz desde el 09-05-2025; en el corpus solo hay aprobación de la Fase 2 (oficio 20264000071911, 14-04-2026), sin prórroga ni suspensión pese a que el plazo terminaba el 08-06-2026; la póliza RCE venció el 16-04-2026. En el PA-219-2025 falta el acta de liquidación y el pago 5 ($145.998.400,70); las pólizas RCE y de cumplimiento ya vencieron.
+- No se transcribieron cédulas, teléfonos, correos ni cuentas bancarias (repositorio público).
+
+## [2026-12-14] ingest | Guía de Derecho de Autor para creadores y usuarios (DNDA, 2023)
+- El usuario subió el PDF (64 pp.) para respaldar la recomendación sobre la cesión de derechos del CI ANSV-036-2025. Se guardó en la raíz como `Guia-de-Derecho-de-Autor-para-creadores-y-usuarios-DNDA-2023.pdf`.
+- Página creada: `fuentes/guia-derecho-de-autor-creadores-usuarios-dnda-2023.md`. Se cita por la página impresa, que es la del PDF menos 8.
+- Verificación de las citas usadas en la recomendación, hecha antes con la lectura web: se confirmaron pp. 3, 31, 32-33 (nota 81) y 48. Correcciones: el año es 2023, no 2024. Se añadieron p. 8 (70 años para persona jurídica) y p. 33 (sin efecto las modalidades desconocidas), que obligó a corregir la cl. 4.ª del contrato propuesto.
+- `index.md`: nueva sección "Derecho de autor"; conteo 344 (317 ingeridas + 27 incierto). Hub del CI 036: nueva sección sobre la cesión.
+
+## [2026-12-17] ingest | Respuesta financiera de Gestión Contractual al supervisor del CI ANSV-031-2026
+- Carga del 17-12-2026 en la rama `supervision-contrato-interadministrativo-ANSV-031-2026-grupos-de-participacion-ciudadana` (commit ba5b70f): `RECOME~1.PDF` y `RESPUE~1.PDF`.
+- `RECOME~1.PDF` es idéntico (MD5) a `Recomendacion legal previa CI ANSV-031-2026 IUE 10112026.pdf`; no se agregó. `RESPUE~1.PDF` chocaba con un archivo distinto del mismo nombre en `main`; se guardó como `Respuesta financiera Gestion Contractual CI ANSV-031-2026 24112026.pdf`.
+- Página creada: `fuentes/ci-ansv-031-2026-respuesta-financiera-gestion-contractual.md`. Actualizadas: el correo de solicitud del 09-11 (se cierra su `[INCIERTO]`), el hub del CI 031 (línea de tiempo y alerta del acta de inicio) e `index.md` (345 fuentes: 318 ingeridas + 27 incierto).
+- Hallazgos: la respuesta no trae el cuadro comparativo pedido; se firmó el 15-12 con fecha 24-11; las acciones que recomienda son previas al acta de inicio y el CDR vence hacia el 27-01-2027 (cálculo propio); el memorando llama al supervisor "Director de Coordinación Interinstitucional" `[INCIERTO]`.

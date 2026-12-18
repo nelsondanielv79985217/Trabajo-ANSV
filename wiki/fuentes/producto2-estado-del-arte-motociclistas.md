@@ -4,7 +4,7 @@ type: fuente
 tags: [motociclistas, sistema-seguro, estado-del-arte, benchmarking, dci, consultoria, pnsv]
 fuente_pdf: "48 Producto 2 Estado del arte Version 5 .pdf"
 status: ingerido
-last_updated: 2026-09-25
+last_updated: 2026-12-14
 ---
 
 # Producto 2 — Estado del Arte: fundamentos técnicos, normativos y financieros para una guía nacional de reducción de la siniestralidad de motociclistas
@@ -59,3 +59,9 @@ Colombia comparada con **cuatro países referentes**: Unión Europea, México, A
 - `[INCIERTO]` No se ha determinado si "Nelson Daniel Vega" (supervisor del contrato, DCI) corresponde a la misma persona titular de este repositorio de trabajo — la coincidencia de nombre es evidente pero no se afirma como hecho verificado por una fuente externa a este documento; se registra como dato del documento, no como inferencia adicional.
 - ~~No se identifica en este documento el número o identificador exacto del contrato~~ — **Parcialmente esclarecido (2026-09-25)**: el [Producto 3 — Caracterización](producto3-caracterizacion-usuarios-motocicleta.md), de la misma consultoría (mismo consorcio, director de proyecto y supervisor DCI), identifica el contrato **IAP-009-2024** — no se confirma con certeza absoluta que ambos productos correspondan al mismo número de contrato, pero es la hipótesis más probable dada la coincidencia de todos los demás datos.
 - `[INCIERTO]` No se verifica en este corpus si la "Guía nacional de medidas" que este Estado del Arte busca fundamentar llegó a producirse como documento formal independiente.
+
+## Actualización (2026-12-14): expediente del contrato PA-219-2025
+
+- Los documentos contractuales cargados el 10-12-2026 identifican esta consultoría como el **contrato de prestación de servicios PA-219-2025** (Consorcio Prevención Motovial, $1.459.984.007, inicio 09-06-2025, terminación 08-05-2026), supervisado por Nelson Daniel Vega Samacá. Ver la [síntesis del contrato PA-219-2025](../sintesis/contrato-pa-219-2025-guia-motociclistas.md).
+- `[INCIERTO]` El "IAP-009-2024" que cita el Producto 3 no aparece en ninguno de los 15 documentos contractuales. (propio) Puede ser el número del proceso de selección; para citar el contrato en un producto de asesoría, usar "PA-219-2025".
+- La guía sí se produjo: Producto 5, aprobado con el oficio 20264000085221 del 08-05-2026 ([documento resumen](pa-219-2025-producto-5-guia-propuestas-resumen.md)).

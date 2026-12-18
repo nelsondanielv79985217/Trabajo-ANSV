@@ -4,7 +4,7 @@ type: fuente
 tags: [motociclistas, caracterizacion, encuesta, dci, consultoria, sistema-seguro, contrato-iap-009-2024]
 fuente_pdf: "59 Producto 3. Caracterización Version final V 3.1 (30012026).pdf"
 status: ingerido
-last_updated: 2026-09-25
+last_updated: 2026-12-14
 ---
 
 # Producto 3 — Caracterización sociodemográfica y económica de usuarios de motocicleta
@@ -59,3 +59,9 @@ La siniestralidad de motociclistas **no responde a un patrón único**: se confi
 - `[INCIERTO]` No se transcribe en esta página el detalle íntegro de las ~103 figuras del componente cuantitativo ni el contenido completo de la Tabla 16 (matriz de contrastes territoriales por núcleo temático, pp. 130-141) — permanecen disponibles en el PDF original.
 - `[INCIERTO]` No se especifica en las secciones revisadas el tamaño muestral exacto (n) de la encuesta nacional ni el margen de error asociado — solo se documentan los factores de expansión y la distribución muestral por región (Tablas 7-8, no transcritas en detalle).
 - `[INCIERTO]` No se verifica si este Producto 3 y el Producto 2 corresponden al mismo contrato IAP-009-2024 o a contratos distintos dentro de una misma consultoría marco — el Producto 2 no menciona explícitamente el número de contrato, por lo que la identificación se hace por coincidencia de consorcio, director de proyecto y supervisor.
+
+## Actualización (2026-12-14): expediente del contrato PA-219-2025
+
+- Los documentos contractuales cargados el 10-12-2026 identifican esta consultoría como el **contrato de prestación de servicios PA-219-2025** (Consorcio Prevención Motovial, $1.459.984.007, inicio 09-06-2025, terminación 08-05-2026), supervisado por Nelson Daniel Vega Samacá. Ver la [síntesis del contrato PA-219-2025](../sintesis/contrato-pa-219-2025-guia-motociclistas.md).
+- `[INCIERTO]` El "IAP-009-2024" que cita el Producto 3 no aparece en ninguno de los 15 documentos contractuales. (propio) Puede ser el número del proceso de selección; para citar el contrato en un producto de asesoría, usar "PA-219-2025".
+- La guía sí se produjo: Producto 5, aprobado con el oficio 20264000085221 del 08-05-2026 ([documento resumen](pa-219-2025-producto-5-guia-propuestas-resumen.md)).
