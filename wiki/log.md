@@ -1224,3 +1224,9 @@ Con esto quedan cerrados todos los hallazgos de la pasada de LINT completa del 2
 - Página creada: `fuentes/ci-ansv-030-2026-acuerdo-uts-01-056-encargo-rector.md`.
 - Páginas actualizadas: solicitud de terminación, oficio 20264000162801, informe final y hub del CI 030 (se resuelve el `[INCIERTO]` del acto de encargo); `index.md`.
 - `[INCIERTO]` El acuerdo usa "Institución Universitaria Tecnológica de Santander"; el Estatuto General (Acuerdo 01-042 del 14-10-2026) no está en el corpus.
+
+## [2026-12-18] ingest | Resolución ANSV 1000 de 2026 (prórroga del encargo del supervisor del CI 030)
+- Fuente nueva en la rama del CI 030 (commit aa5144d), subida por el usuario como `prorroga encargo asesor Nelson vega.pdf`. No estaba en ninguna rama (verificado por hash).
+- Página creada: `fuentes/resolucion-ansv-1000-2026-prorroga-encargo-asesor-nelson-vega.md` (sin la cédula).
+- Páginas actualizadas: designación del 28-10-2026, informe final, hub del CI 030 e `index.md`.
+- Corrección de criterio: el cargo para los productos de supervisión es "Asesor (E) Código 1020 Grado 16" (encargo del 14-09-2026 al 13-03-2027). La entrada anterior de este log que lo dejaba sin "(E)" queda superada.
