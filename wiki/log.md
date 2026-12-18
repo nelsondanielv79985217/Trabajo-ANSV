@@ -1230,3 +1230,8 @@ Con esto quedan cerrados todos los hallazgos de la pasada de LINT completa del 2
 - Página creada: `fuentes/resolucion-ansv-1000-2026-prorroga-encargo-asesor-nelson-vega.md` (sin la cédula).
 - Páginas actualizadas: designación del 28-10-2026, informe final, hub del CI 030 e `index.md`.
 - Corrección de criterio: el cargo para los productos de supervisión es "Asesor (E) Código 1020 Grado 16" (encargo del 14-09-2026 al 13-03-2027). La entrada anterior de este log que lo dejaba sin "(E)" queda superada.
+
+## [2026-12-18] ingest | Memorando radicado 20264000046003 (solicitud de terminación y liquidación del CI 030)
+- Fuente nueva en la rama del CI 030 (commit 653ea98). El informe final que el usuario volvió a subir es idéntico (mismo MD5) al ya ingerido; no se duplicó.
+- Página creada: `fuentes/ci-ansv-030-2026-memorando-20264000046003-solicitud-terminacion-liquidacion.md`, con las diferencias frente al borrador v6.
+- Páginas actualizadas: hub del CI 030 (línea de tiempo y faltantes) e `index.md`.

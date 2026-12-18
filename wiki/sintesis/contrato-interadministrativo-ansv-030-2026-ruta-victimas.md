@@ -60,6 +60,7 @@ Lo marcado como **(propio)** es análisis o cálculo de esta síntesis, no texto
 | — | Acta de inicio: no se suscribió (oficio 162801, p. 1) | — |
 | 15-12-2026 | Informe final de supervisión (FO-35 v06), firmado por el supervisor y por Alberto Serrano Acevedo (UTS): sin ejecución, sin pagos, saldo para liberar $4.013.000.000 | [Informe final](../fuentes/ci-ansv-030-2026-informe-final-supervision.md), pp. 1-7 |
 | 16-12-2026 | Solicitud del certificado de pagos y saldos (FO-36) a Gestión Financiera; registra CVI y CDR por $4.066.000.000 | [Solicitud FO-36](../fuentes/ci-ansv-030-2026-solicitud-certificado-pagos-saldos.md), p. 1 |
+| 18-12-2026 | Memorando 20264000046003 del supervisor a la DG: concepto de viabilidad, certificación cl. 21.ª lit. B y solicitud de terminación y liquidación; instrucción de la DG fue verbal | [Memorando 46003](../fuentes/ci-ansv-030-2026-memorando-20264000046003-solicitud-terminacion-liquidacion.md), pp. 1-3 |
 
 ## Alertas para el supervisor
 
@@ -129,7 +130,7 @@ Lo marcado como **(propio)** es análisis o cálculo de esta síntesis, no texto
 
 - Acta de inicio y eventual respuesta de las UTS con el EMR.
 - *(2026-11-18)* ~~Radicado de entrada de la solicitud de terminación~~ (resuelto el 01-12-2026: ANSV20266600095412) y ~~acto de encargo del Rector (E) Alberto Serrano Acevedo~~ (resuelto 18-12-2026, Acuerdo 01-056); decisión de la DG sobre la solicitud.
-- *(2026-12-01)* Documento de terminación, certificación del supervisor (cl. 21.ª, lit. B) y acta de liquidación. *(2026-12-18)* El informe final ya está; falta el certificado de pagos y saldos de Gestión Financiera.
+- *(2026-12-01)* Documento de terminación, ~~certificación del supervisor (cl. 21.ª, lit. B)~~ (dada en el memorando 20264000046003, p. 2) y acta de liquidación. *(2026-12-18)* El informe final ya está; falta el certificado de pagos y saldos de Gestión Financiera.
 - Designación anterior que el formato del 06-08-2026 dice "cambiar".
 - Propuesta de las UTS y "Carpeta documentos legales UTS".
 - Cotizaciones de la IUE y de "Unidades Tecnológicas de Antioquia"; constancia de la no aceptación de Pascual Bravo.
