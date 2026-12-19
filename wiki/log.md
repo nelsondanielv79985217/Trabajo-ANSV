@@ -1200,3 +1200,11 @@ Con esto quedan cerrados todos los hallazgos de la pasada de LINT completa del 2
 - Conflictos solo en `index.md` y `log.md`: se conservaron todas las entradas. En `index.md` se ordenaron las notas de actualización y Correspondencia oficial quedó en 12/12. En este log, las entradas añadidas por las ramas se ordenaron por fecha (no se modificó su texto).
 - Conteo directo tras la fusión: 314 páginas de fuente (291 ingeridas + 23 incierto).
 - Nota: las entradas del 26-11 de este log que dicen "267 fuentes" o "265 fuentes" reflejan el conteo de cada rama antes de la fusión.
+
+## [2026-12-19] ingest | Gobernanza e instancias territoriales DCI (actas CTSV, CDSV y CLSV 2026)
+- Por pedido del usuario, rama `gobernanza-instancias-dci`. Carpeta nueva `actas-instancias-territoriales-2026/` con 64 archivos: 63 PDF (62 actas distintas; "Acta CLSV IBAGUE.pdf" repite el texto del acta CLSV 2 de Ibagué del 29-10-2026) y "Registro y seguimiento CTSV 2026.xlsx".
+- Excepción al flujo de una fuente a la vez: por la urgencia de la reunión de la Directora en Barranquilla, las 62 actas se registraron con metadatos verificados del encabezado (tema, fecha, lugar, páginas que mencionan a la ANSV) y `status: pendiente-ingest`; solo el acta del Tercer CDSV del Atlántico (30-09-2026) se ingirió en detalle. 8 quedaron `incierto`: 7 escaneadas sin texto y Espinal, que no menciona a la ANSV.
+- Páginas creadas: `fuentes/registro-seguimiento-ctsv-2026.md`, 62 páginas `fuentes/acta-*.md`, `sintesis/participacion-ansv-instancias-territoriales-2026.md`.
+- Cifras: 83 sesiones con participación de la ANSV en 2026 (32 departamentales + 51 locales) en 28 departamentos; las actas cubren del 02-09 al 29-10-2026.
+- `CDSV 3_Atlántico 30-09-2026.pdf` se subió comprimido (59 MB a 1,4 MB), a pedido del usuario: se recomprimieron a JPEG las 6 fotos de las pp. 9-10 y el texto extraído es idéntico al original.
+- `[INCIERTO]` Actos de creación de los CTSV de Antioquia ("No legible") y Vichada (cita la Res. 516/2022); no hay actas de noviembre ni de diciembre.
