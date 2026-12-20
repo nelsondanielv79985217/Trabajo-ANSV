@@ -2,6 +2,8 @@
 
 Catálogo de todas las páginas. Ver `../CLAUDE.md` para el schema y los flujos de trabajo (INGEST/QUERY/LINT).
 
+*Actualización (2026-12-20, Resoluciones 647 y 648)*: ingest de la Resolución 648 de 2026 y de la matriz de riesgos del CI ANSV-031-2026 (IUE), nuevas en el corpus, y revisión de la ficha de la Resolución 647 (CI 030; el PDF recargado es idéntico al existente). Conteo de fuentes sobre esta rama: ver `log.md`.
+
 *Actualización (2026-11-26, oficios firmados)*: ingest de tres oficios DCI firmados el 25-11-2026: Palonegro 20264000162691, SIMIT 20264000163031 y Samacá 20264000158091. **314 páginas de fuente en `wiki/fuentes/`** (291 ingeridas + 23 incierto, conteo directo) tras fusionar en `main` los PR #17 a #23.
 
 *Actualización (2026-11-26)*: ingest del oficio firmado 20264000160121 (traslado por competencia a la Superintendencia de Transporte, Girón). **265 páginas de fuente en `wiki/fuentes/`** (244 ingeridas + 21 incierto, conteo directo).
@@ -399,6 +401,8 @@ Rama `supervision-contrato-interadministrativo-ANSV-031-2026-grupos-de-participa
 
 - [Estudio previo del CI ANSV-031-2026](fuentes/ci-ansv-031-2026-estudio-previo-gpc.md) — 48 pp.; objeto, 3 componentes, 5 fases y productos, EMR de 17 personas, reglas de revisión (10 + 5 días hábiles) y pago (5 × 20 %), garantías. Cita la acción PNSV como "7.3.1.3": área 7 (gobernanza) más la acción 3.1.3 del Decreto 1430 (p. 68). (ingerido)
 - [Clausulado complementario](fuentes/ci-ansv-031-2026-clausulado-complementario.md) — 27 cláusulas; supervisión (cl. 7.ª), garantías a favor de la ANSV (cl. 13.ª), multas del 0,1 % diario y penal del 20 %. Cinco inconsistencias internas documentadas. (ingerido)
+- [Resolución 648 del 28-07-2026](fuentes/ci-ansv-031-2026-resolucion-648-2026-contratacion-directa.md) — justifica la contratación directa con la IUE; $1.690M, 10 meses, PAA v18, acción 7.3.1.3; confirma que el 26-07 del clausulado es errata; tabla de experiencia con 1 de 11 contratos en seguridad vial. (ingerido)
+- [Matriz de riesgos del CI 031 (ANSV-CON-FO-53)](fuentes/ci-ansv-031-2026-matriz-de-riesgos.md) — 31 riesgos; firmada el 24-07-2026; prevé la demora del acta de inicio solo por causa del contratista (riesgo 1); riesgo 29 asignado a la ANSV con tratamiento contra el contratista; aritmética inconsistente. (ingerido)
 - [CVI 615-26](fuentes/ci-ansv-031-2026-cvi-615-26.md) — validación de la inversión por $1.700.000.000 (DCI-565, BPIN 202300000000225); imagen con letra parcialmente ilegible. (incierto)
 - [CDR 023-2026](fuentes/ci-ansv-031-2026-cdr-023-2026-fiduagraria.md) — Fiduagraria, vocera del PA FSV (fiducia 076 de 2022), $1.700.000.000; vigencia de 6 meses desde el 27-07-2026. (ingerido)
 - [Póliza de cumplimiento 530-47-994000041905](fuentes/ci-ansv-031-2026-poliza-cumplimiento-solidaria.md) — Aseguradora Solidaria; amparos de 20 %, 10 % y 20 % contados desde el 29-07-2026, no desde el acta de inicio. (ingerido)
@@ -439,7 +443,7 @@ Rama `Contrato-interadministrativo-ANSV-030-2026-Ruta-de-atencion-a-victimas`. H
 - [Certificado de idoneidad de las UTS](fuentes/ci-ansv-030-2026-certificado-idoneidad-uts.md) — naturaleza jurídica, acreditación MEN 237/2025, contratos previos con la ANSV (ninguno en víctimas). (ingerido)
 - [Análisis del sector](fuentes/ci-ansv-030-2026-analisis-del-sector.md) — antecedentes ANSV en víctimas y primer respondiente; contradicción "invitación abierta privada" vs. contratación directa (p. 17). (ingerido)
 - [Clausulado complementario](fuentes/ci-ansv-030-2026-clausulado-complementario.md) — 27 cláusulas; firma la Rectora (E) de las UTS; acta de inicio sin condición de EMR (cl. 6.ª); supervisión del Asesor 16 DG adscrito a la DCI (cl. 7.ª). (ingerido)
-- [Resolución 647 del 28-07-2026](fuentes/ci-ansv-030-2026-resolucion-647-2026-contratacion-directa.md) — justifica la contratación directa; duplicado en 03RESO~1.PDF; su fecha refuerza el posible error de fecha de la Res. 648 del CI 031. (ingerido)
+- [Resolución 647 del 28-07-2026](fuentes/ci-ansv-030-2026-resolucion-647-2026-contratacion-directa.md) — justifica la contratación directa; $4.013M, 12 meses, PAA v19, acción 6.1.1.1; duplicado en 03RESO~1.PDF (la nueva carga del 20-12 es idéntica). (ingerido)
 - [Estudio de mercado (ANSV-COT-041-2026)](fuentes/ci-ansv-030-2026-estudio-de-mercado.md) — 7 cotizaciones, promedio $4.122.645.717; invitación privada después del evento frente al Decreto 1600 de 2024. (ingerido)
 - [Cotizaciones (zip)](fuentes/ci-ansv-030-2026-cotizaciones-zip.md) — el archivo "IUE" contiene la cotización de las UTS (17-07-2026); falta la de la IUE. (incierto)
 - [Póliza de cumplimiento 3002066 (La Previsora)](fuentes/ci-ansv-030-2026-poliza-cumplimiento-previsora.md) — $2.006.500.000; vigencias desde el 30-07-2026, pendientes de ajuste al acta de inicio. (ingerido)

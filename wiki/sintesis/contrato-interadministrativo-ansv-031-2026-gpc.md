@@ -3,7 +3,7 @@ title: "CI ANSV-031-2026 (IUE, Grupos de Participación Ciudadana) — expedient
 type: sintesis
 tags: [contratacion, ci-ansv-031-2026, supervision, participacion-ciudadana, gpc, iue, dci, emr]
 status: incierto
-last_updated: 2026-11-17
+last_updated: 2026-12-20
 ---
 
 # CI ANSV-031-2026 — expediente y alertas para la supervisión
@@ -33,7 +33,7 @@ Lo marcado como **(propio)** es análisis o cálculo de esta síntesis, no texto
 | 16-07-2026 | Elaboración del estudio previo | Estudio previo, p. 1 |
 | 17-07 / 21-07-2026 | CVI 615-26 (fecha y firma presupuestal) | CVI, p. 1 |
 | 24-07-2026 | Firma del estudio previo (Henry Martín, Director DCI (E)) y memorando de solicitud 20264000030783 | Estudio previo, p. 48; clausulado, p. 3 |
-| 26-07-2026 | Resolución 648, justificación de la contratación directa (fecha anterior al Comité y en domingo; ver alertas) | Clausulado, p. 3 |
+| 28-07-2026 | Resolución 648, justificación de la contratación directa (el clausulado la fecha por error el 26-07) | [Resolución 648](../fuentes/ci-ansv-031-2026-resolucion-648-2026-contratacion-directa.md), pp. 1, 15-16 |
 | 27-07-2026 | CDR 023-2026 | CDR, p. 2 |
 | 28-07-2026 | Comité de Contratación n.º 13 | Clausulado, p. 3 |
 | 29/30-07-2026 | Pólizas de cumplimiento y RCE (vigencias desde el 29-07) | [Cumplimiento](../fuentes/ci-ansv-031-2026-poliza-cumplimiento-solidaria.md); [RCE](../fuentes/ci-ansv-031-2026-poliza-rce-solidaria.md) |
@@ -93,13 +93,24 @@ Ordenadas por urgencia (propio).
 - **Nueva, qué sí y qué no por acta de inicio (propio):** Moreno y las abogadas coinciden en que el acta de inicio y el plan de trabajo no modifican obligaciones ni productos ([Moreno](../fuentes/ci-ansv-031-2026-respuesta-julian-moreno.md), p. 2; [legal](../fuentes/ci-ansv-031-2026-recomendacion-legal-sepulveda-novoa.md), p. 7). Dos propuestas de Salcedo (informe adicional del Producto 2 en el tercer pago; quitar "conformación" del clausulado) cambiarían el contrato y requerirían otrosí.
 - **Trazabilidad de la estructuración:** Higuita da la lista de estructuradores por documento ([respuesta](../fuentes/ci-ansv-031-2026-respuesta-oscar-higuita.md), p. 1).
 
+### Actualización de alertas (2026-12-20, Resolución 648)
+
+- **Fecha de la Resolución 648:** es del 28-07-2026, no del 26-07 como dice el clausulado (consideración XVIII, p. 3). Citar siempre la fecha correcta, en especial en la respuesta al requerimiento CGR 2026EE0268051.
+- **Idoneidad:** la tabla de experiencia de la resolución (num. 6.2, pp. 10-12) suma $5.349.832.222, pero solo 1 de 11 contratos es de seguridad vial (ANSV-126-2025) y ninguno de movilidad, aunque el texto afirma experiencia en "participación ciudadana, movilidad y seguridad vial" (p. 10). Es el punto más débil si la CGR cuestiona la idoneidad (propio). Ver la [ficha](../fuentes/ci-ansv-031-2026-resolucion-648-2026-contratacion-directa.md), observación 1.
+- **Plazo y valor confirmados en el acto:** 10 meses desde el acta de inicio y $1.690.000.000 (arts. 2 y 3, p. 15).
+
+### Actualización de alertas (2026-12-20, matriz de riesgos)
+
+- **Acta de inicio y riesgos:** el riesgo 1 de la matriz prevé la demora del acta de inicio solo por causa del contratista (vinculación de su personal), con calificación "Alta" y con "plazos perentorios" como tratamiento ([matriz](../fuentes/ci-ansv-031-2026-matriz-de-riesgos.md), p. 1). La demora real obedece a una decisión interna de la ANSV, y ningún riesgo la cubre de forma expresa. Los más cercanos son el 21 (suspensión por factores internos, p. 7) y el 13 (cambio de lineamiento, p. 5). Calificar si hubo materialización le corresponde a la DG o a Jurídica.
+- **Si se ajusta la matriz antes del acta de inicio:** corregir la asignación del riesgo 29 a la ANSV (p. 11) y la aritmética de los riesgos 8, 10 y 14, e incluir la vigencia del CDR y el equipo de apoyo a la supervisión.
+
 ## Documentos que faltan en el corpus
 
 - *(2026-11-17)* Concepto de alineación con el PNSV ofrecido por Julián Moreno para el 11-11; comunicación DCI del 07-07-2026 que designó el equipo estructurador; anexo "Lineamientos metodológicos" de Salcedo; respuesta financiera de Gestión Contractual.
 
 - Contrato electrónico de SECOP II y fecha de perfeccionamiento.
-- Resolución 648 de 2026.
-- Matriz de riesgos y estudio de mercado (anexos del estudio previo).
+- ~~Resolución 648 de 2026.~~ Cargada el 20-12-2026 ([ficha](../fuentes/ci-ansv-031-2026-resolucion-648-2026-contratacion-directa.md)).
+- ~~Matriz de riesgos~~ (cargada el 20-12-2026, [ficha](../fuentes/ci-ansv-031-2026-matriz-de-riesgos.md)) y estudio de mercado (anexos del estudio previo).
 - Aprobación de la póliza.
 - Oficio ANSV 20264000124611.
 - Oficios de la IUE del 20-08 y del 08-09.
