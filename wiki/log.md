@@ -1214,3 +1214,9 @@ Con esto quedan cerrados todos los hallazgos de la pasada de LINT completa del 2
 - Páginas creadas: `fuentes/reporte-instancias-at-mesas-nov-dic-2026.md`, `fuentes/reporte-actividades-territorio-cit-desde-4-dic-2026.md`. Actualizadas: `sintesis/participacion-ansv-instancias-territoriales-2026.md`, `index.md`.
 - Sin duplicar, 26 actividades: 8 sesiones de instancias (2 departamentales y 6 locales), 9 asistencias técnicas o mesas y 9 acciones de la estrategia. Total de sesiones 2026: 91 (34 + 57) en 28 departamentos.
 - `[INCIERTO]` Atrato: 16-11 en un reporte y 16-12 en el otro. No hay datos de PMU en estos archivos. Columna de contratistas no replicada.
+
+## [2026-12-20] ingest | Síntesis del informe GOPES Vial, 4 al 19 de diciembre de 2026
+- PDF de 2 páginas cargado por el usuario ("informe de cumplimiento normativo"), subido a `informes-estrategia-unidos-en-la-via-2026/`.
+- Página creada: `fuentes/sintesis-informe-gopes-vial-4-al-19-dic-2026.md`. Actualizado: `index.md`.
+- 39 actividades en 4 departamentos; sin desagregación por tipo ni municipio. `[INCIERTO]` posible superposición con el tablero de la estrategia.
+- Los productos de la estrategia pasan de informe para Barranquilla a informe nacional de gestión y avance.

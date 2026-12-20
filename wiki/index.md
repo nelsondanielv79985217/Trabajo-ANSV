@@ -530,6 +530,7 @@ Rama `contrato-PA-730-2025-Mantenimiento-Cinemometros` (precontractual y habilit
 
 ### Carga del 19 de diciembre de 2026 — Gobernanza e instancias territoriales DCI (64 archivos en `actas-instancias-territoriales-2026/`: 62 actas distintas + 1 copia + 1 Excel; 64 páginas nuevas: 1 ingerida en detalle, 1 Excel ingerido, 53 pendientes de resumen, 8 inciertas)
 
+- [Síntesis del informe GOPES Vial, 4 al 19 de diciembre de 2026](fuentes/sintesis-informe-gopes-vial-4-al-19-dic-2026.md) — 39 actividades de asistencia técnica, pedagogía y control en vía en Antioquia (15), Cundinamarca (10), Santander (8) y Córdoba (6). Carga del 20-12-2026. (ingerido)
 - [Reporte de instancias, asistencias técnicas y mesas de trabajo, nov-dic 2026 (DCI)](fuentes/reporte-instancias-at-mesas-nov-dic-2026.md) — 16 registros (04-11 a 15-12-2026): CTSV Boyacá, CDSV-CTSV Nariño, 6 CLSV y AT; nombres de contratistas no replicados. Carga del 20-12-2026. (ingerido)
 - [Reporte de actividades en territorio CIT desde el 4 de diciembre de 2026 (DCI)](fuentes/reporte-actividades-territorio-cit-desde-4-dic-2026.md) — 15 actividades (4 a 16-12-2026) de la estrategia "Unidos en la vía", CLSV y AT en 5 departamentos. Carga del 20-12-2026. (ingerido)
 - [Registro y seguimiento CTSV 2026 (DCI)](fuentes/registro-seguimiento-ctsv-2026.md) — 22 sesiones de CTSV en 21 departamentos (feb-sep 2026), temas y compromisos; trae nombres de contratistas (no replicar). (ingerido)
