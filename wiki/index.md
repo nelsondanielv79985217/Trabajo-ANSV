@@ -2,7 +2,7 @@
 
 Catálogo de todas las páginas. Ver `../CLAUDE.md` para el schema y los flujos de trabajo (INGEST/QUERY/LINT).
 
-*Actualización (2026-12-20, Resoluciones 647 y 648)*: ingest de la Resolución 648 de 2026 y de la matriz de riesgos del CI ANSV-031-2026 (IUE), nuevas en el corpus, y revisión de la ficha de la Resolución 647 (CI 030; el PDF recargado es idéntico al existente). Conteo de fuentes sobre esta rama: ver `log.md`.
+*Actualización (2026-12-20, Resoluciones 647 y 648)*: ingest de la Resolución 648 de 2026, la matriz de riesgos y el expediente precontractual del CI ANSV-031-2026 (IUE: memorando, idoneidad, sector, mercado y aprobaciones de pólizas), nuevos en el corpus, y revisión de la ficha de la Resolución 647 (CI 030; el PDF recargado es idéntico al existente). Conteo de fuentes sobre esta rama: ver `log.md`.
 
 *Actualización (2026-11-26, oficios firmados)*: ingest de tres oficios DCI firmados el 25-11-2026: Palonegro 20264000162691, SIMIT 20264000163031 y Samacá 20264000158091. **314 páginas de fuente en `wiki/fuentes/`** (291 ingeridas + 23 incierto, conteo directo) tras fusionar en `main` los PR #17 a #23.
 
@@ -403,6 +403,13 @@ Rama `supervision-contrato-interadministrativo-ANSV-031-2026-grupos-de-participa
 - [Clausulado complementario](fuentes/ci-ansv-031-2026-clausulado-complementario.md) — 27 cláusulas; supervisión (cl. 7.ª), garantías a favor de la ANSV (cl. 13.ª), multas del 0,1 % diario y penal del 20 %. Cinco inconsistencias internas documentadas. (ingerido)
 - [Resolución 648 del 28-07-2026](fuentes/ci-ansv-031-2026-resolucion-648-2026-contratacion-directa.md) — justifica la contratación directa con la IUE; $1.690M, 10 meses, PAA v18, acción 7.3.1.3; confirma que el 26-07 del clausulado es errata; tabla de experiencia con 1 de 11 contratos en seguridad vial. (ingerido)
 - [Matriz de riesgos del CI 031 (ANSV-CON-FO-53)](fuentes/ci-ansv-031-2026-matriz-de-riesgos.md) — 31 riesgos; firmada el 24-07-2026; prevé la demora del acta de inicio solo por causa del contratista (riesgo 1); riesgo 29 asignado a la ANSV con tratamiento contra el contratista; aritmética inconsistente. (ingerido)
+- [Memorando 20264000030783 (solicitud de contratación CI 031)](fuentes/ci-ansv-031-2026-memorando-20264000030783-solicitud-contratacion.md) — 24-07-2026, 16:35; lista 10 anexos, varios firmados después (certificado de idoneidad el 28-07). (ingerido)
+- [Certificado de idoneidad de la IUE](fuentes/ci-ansv-031-2026-certificado-idoneidad-iue.md) — firmado el 28-07-2026; tabla de 11 contratos; solo anexa soportes de CID y salud mental (pp. 9-30). (ingerido)
+- [Análisis del sector del CI 031](fuentes/ci-ansv-031-2026-analisis-del-sector.md) — exige experiencia en seguridad vial y participación ciudadana (p. 22); evento ANSV-COT-047-2026. (ingerido)
+- [Estudio de mercado del CI 031](fuentes/ci-ansv-031-2026-estudio-de-mercado.md) — 4 cotizaciones; la IUE es la más baja ($1.690M; promedio $1.709,5M); dispersión del 2,2 %. (ingerido)
+- [Consolidado de cotizaciones del CI 031 (xlsx)](fuentes/ci-ansv-031-2026-consolidado-cotizaciones-xlsx.md) — Anexo 2 del estudio de mercado; coincide con el PDF. (ingerido)
+- [Aprobación SECOP de la póliza de cumplimiento del CI 031](fuentes/ci-ansv-031-2026-aprobacion-secop-poliza-cumplimiento.md) — 04-08-2026, Magali Rosero; vigencias desde el 29-07-2026. (ingerido)
+- [Aprobación SECOP de la póliza RCE del CI 031](fuentes/ci-ansv-031-2026-aprobacion-secop-poliza-rce.md) — 04-08-2026; $350.181.000 hasta el 30-05-2027. (ingerido)
 - [CVI 615-26](fuentes/ci-ansv-031-2026-cvi-615-26.md) — validación de la inversión por $1.700.000.000 (DCI-565, BPIN 202300000000225); imagen con letra parcialmente ilegible. (incierto)
 - [CDR 023-2026](fuentes/ci-ansv-031-2026-cdr-023-2026-fiduagraria.md) — Fiduagraria, vocera del PA FSV (fiducia 076 de 2022), $1.700.000.000; vigencia de 6 meses desde el 27-07-2026. (ingerido)
 - [Póliza de cumplimiento 530-47-994000041905](fuentes/ci-ansv-031-2026-poliza-cumplimiento-solidaria.md) — Aseguradora Solidaria; amparos de 20 %, 10 % y 20 % contados desde el 29-07-2026, no desde el acta de inicio. (ingerido)

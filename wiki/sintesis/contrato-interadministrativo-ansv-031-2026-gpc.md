@@ -104,14 +104,32 @@ Ordenadas por urgencia (propio).
 - **Acta de inicio y riesgos:** el riesgo 1 de la matriz prevé la demora del acta de inicio solo por causa del contratista (vinculación de su personal), con calificación "Alta" y con "plazos perentorios" como tratamiento ([matriz](../fuentes/ci-ansv-031-2026-matriz-de-riesgos.md), p. 1). La demora real obedece a una decisión interna de la ANSV, y ningún riesgo la cubre de forma expresa. Los más cercanos son el 21 (suspensión por factores internos, p. 7) y el 13 (cambio de lineamiento, p. 5). Calificar si hubo materialización le corresponde a la DG o a Jurídica.
 - **Si se ajusta la matriz antes del acta de inicio:** corregir la asignación del riesgo 29 a la ANSV (p. 11) y la aritmética de los riesgos 8, 10 y 14, e incluir la vigencia del CDR y el equipo de apoyo a la supervisión.
 
+### Actualización de alertas (2026-12-20, expediente precontractual)
+
+Se cargaron el [memorando de solicitud 20264000030783](../fuentes/ci-ansv-031-2026-memorando-20264000030783-solicitud-contratacion.md), el [certificado de idoneidad](../fuentes/ci-ansv-031-2026-certificado-idoneidad-iue.md), el [análisis del sector](../fuentes/ci-ansv-031-2026-analisis-del-sector.md), el [estudio de mercado](../fuentes/ci-ansv-031-2026-estudio-de-mercado.md) con su [consolidado](../fuentes/ci-ansv-031-2026-consolidado-cotizaciones-xlsx.md) y las aprobaciones SECOP de las dos pólizas.
+
+- **Idoneidad (punto más expuesto ante la CGR).**
+  - El certificado solo anexa soportes de 2 de los 11 contratos: CID y salud mental (pp. 9-30). Ninguno es de participación ni de seguridad vial, y el de salud mental seguía en ejecución hasta el 31-08-2026.
+  - El análisis del sector exige "experiencia acreditada en seguridad vial y en procesos de participación ciudadana" (p. 22).
+  - Hay que pedir soportes del ANSV-126-2025 y de los contratos 1001-22, 1410-24 y de la Personería.
+- **Secuencia de firmas.**
+  - El memorando (24-07, 16:35) lista anexos que se firmaron después: mercado 16:47, sector y matriz 16:50, CDR del 27-07 y certificado del 28-07 a las 17:41.
+  - El sector y el mercado ya concluyen "conforme al certificado de idoneidad" que no estaba firmado.
+- **Precio.**
+  - La IUE fue la cotización más baja: $1.690.000.000 frente a un promedio de $1.709.524.913 (estudio de mercado, pp. 5 y 10). Es el argumento más claro a favor de la selección.
+  - Las 4 cotizaciones solo difieren un 2,2 %, y la IUE e Inochi cotizaron tres fases idénticas casi iguales.
+  - El CVI y el CDR ($1.700.000.000) no cuadran ni con la cotización ni con el promedio.
+- **Pólizas.** Ambas se aprobaron el 04-08-2026 (Magali Rosero), con vigencias desde el 29-07-2026. Al suscribir el acta, se ajustan.
+
 ## Documentos que faltan en el corpus
 
 - *(2026-11-17)* Concepto de alineación con el PNSV ofrecido por Julián Moreno para el 11-11; comunicación DCI del 07-07-2026 que designó el equipo estructurador; anexo "Lineamientos metodológicos" de Salcedo; respuesta financiera de Gestión Contractual.
 
 - Contrato electrónico de SECOP II y fecha de perfeccionamiento.
 - ~~Resolución 648 de 2026.~~ Cargada el 20-12-2026 ([ficha](../fuentes/ci-ansv-031-2026-resolucion-648-2026-contratacion-directa.md)).
-- ~~Matriz de riesgos~~ (cargada el 20-12-2026, [ficha](../fuentes/ci-ansv-031-2026-matriz-de-riesgos.md)) y estudio de mercado (anexos del estudio previo).
-- Aprobación de la póliza.
+- ~~Matriz de riesgos y estudio de mercado~~ (cargados el 20-12-2026: [matriz](../fuentes/ci-ansv-031-2026-matriz-de-riesgos.md), [estudio de mercado](../fuentes/ci-ansv-031-2026-estudio-de-mercado.md)). Sigue faltando la ficha técnica de cotización (anexo 4.1 del memorando) y la carpeta de documentos legales de la IUE.
+- Soportes (actas de liquidación o certificaciones) de los contratos de experiencia de la IUE, salvo los de CID y salud mental.
+- ~~Aprobación de la póliza.~~ Cargadas el 20-12-2026: [cumplimiento](../fuentes/ci-ansv-031-2026-aprobacion-secop-poliza-cumplimiento.md) y [RCE](../fuentes/ci-ansv-031-2026-aprobacion-secop-poliza-rce.md), aprobadas el 04-08-2026.
 - Oficio ANSV 20264000124611.
 - Oficios de la IUE del 20-08 y del 08-09.
 - Memorando DCI 20262000039563.

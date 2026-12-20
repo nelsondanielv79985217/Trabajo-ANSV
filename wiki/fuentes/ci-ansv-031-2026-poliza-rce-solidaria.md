@@ -4,7 +4,7 @@ type: fuente
 tags: [contratacion, ci-ansv-031-2026, garantias, poliza, rce, iue]
 fuente_pdf: "5PLIZA~1.PDF"
 status: incierto
-last_updated: 2026-11-06
+last_updated: 2026-12-20
 ---
 
 # Póliza de RCE 530-74-994000016984
@@ -43,3 +43,5 @@ Hub: [síntesis del CI ANSV-031-2026](../sintesis/contrato-interadministrativo-a
   - `[INCIERTO: si la ANSV aprobó la póliza con esta configuración; no hay acta de aprobación en el corpus]`.
 - **Valor:** se exigen 200 SMMLV. El corpus no tiene el SMMLV de 2026, así que no se puede verificar que $350.181.000 equivalga a ese monto `[INCIERTO]`.
 - **Vigencia:** la cláusula exige que sea "igual al período de ejecución del contrato" (p. 34). Se contó desde el 29-07-2026 y vence el 30-05-2027. Si el acta de inicio se firma después del 29-07-2026, la póliza vencerá antes que el plazo y habrá que ampliarla (inferencia propia, a partir de la cláusula 13.ª, pp. 33-34).
+
+*Actualización 2026-12-20:* la aprobación en SECOP II ya está en el corpus: [aprobación](ci-ansv-031-2026-aprobacion-secop-poliza-rce.md), firmada por Magali del Socorro Rosero Ortiz el 04-08-2026 a las 21:53. El usuario volvió a subir esta póliza en otro escaneo ("POLIZA 1 ANSV.pdf" / "POLIZA 2 ANSV 2026 .pdf") con el mismo contenido; no se duplicó.

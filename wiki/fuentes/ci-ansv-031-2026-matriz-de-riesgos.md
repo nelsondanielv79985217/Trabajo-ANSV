@@ -13,7 +13,7 @@ last_updated: 2026-12-20
 
 **Método de lectura:** la extracción de texto desordena las columnas, así que la tabla se leyó sobre la imagen de cada página. Las páginas citadas son las del PDF.
 
-**Firmas (p. 12):** Henry Leonardo Martín Uribe, Director Técnico DCI (E), firma digital del 24-07-2026 a las 16:50:43. Elaboró Oscar Guillermo Higuita Escobar (contratista DCI; firma a las 21:30:50) y revisó Mónica Sepúlveda Sierra (contratista DCI; firma a las 17:11:09). Horas tomadas de los metadatos de firma del PDF (verificación propia con `pdfsig`).
+**Firmas (p. 12), todas del 24-07-2026, hora de Bogotá:** revisó Mónica Sepúlveda Sierra (contratista DCI) a las 12:11; elaboró Oscar Guillermo Higuita Escobar (contratista DCI) a las 16:30; firmó Henry Leonardo Martín Uribe, Director Técnico DCI (E), a las 16:50:43 (sello visible). Las dos primeras horas salen de los metadatos de firma del PDF, que `pdfsig` da en UTC (21:30 y 17:11 UTC); se restaron 5 horas, verificado con el sello visible del Director (16:50 local = 21:50 UTC).
 
 Hub del expediente: [síntesis del CI ANSV-031-2026](../sintesis/contrato-interadministrativo-ansv-031-2026-gpc.md). Matriz gemela del CI 030: [matriz de riesgos CI 030](ci-ansv-030-2026-matriz-de-riesgos.md).
 
@@ -84,7 +84,7 @@ P = probabilidad, I = impacto, V = valoración. "Residual" = después del tratam
    - **Sin categoría:** el riesgo 27 (pp. 9-10) no tiene categoría ni clase, fuente o etapa en su segunda parte.
 8. **Tratamiento que no es tratamiento.** El riesgo 22 (p. 8) pone "Afectación de las garantías" como tratamiento.
 9. **Vacíos.** La matriz no incluye la vigencia del CDR 023-2026, que vence hacia el 27-01-2027 ([CDR](ci-ansv-031-2026-cdr-023-2026-fiduagraria.md), p. 2). Tampoco incluye la falta de equipo de apoyo a la supervisión, que Salcedo señaló como fuente de "riesgos antijurídicos" ([recomendación técnica](ci-ansv-031-2026-recomendacion-tecnica-salcedo.md)).
-10. **Firmas.** El Director (E) firmó a las 16:50 del 24-07, antes que quien revisó (17:11) y que quien elaboró (21:30). El firmante que elaboró usa un certificado con correo personal (gmail), no institucional (metadatos de firma). Es una observación de trazabilidad, no un vicio comprobado.
+10. **Firmas.** El orden es regular: revisión, elaboración y firma del Director, el mismo día. *(Corrección 2026-12-20: una versión anterior de esta ficha leyó las horas UTC como hora local y concluyó que el Director firmó primero; no es así.)* El certificado de firma de quien elaboró trae un correo personal (gmail), no institucional (metadatos de firma). Es una observación de trazabilidad, no un vicio comprobado.
 
 ## Relaciones
 

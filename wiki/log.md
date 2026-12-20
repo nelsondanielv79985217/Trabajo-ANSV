@@ -1220,3 +1220,18 @@ Con esto quedan cerrados todos los hallazgos de la pasada de LINT completa del 2
   - La aritmética de los riesgos 8, 10 y 14 y de varias filas residuales es inconsistente.
 - Actualizados: síntesis del CI 031 (alertas y faltantes) e `index.md`.
 - Conteo directo: 316 páginas de fuente (293 ingeridas + 23 incierto).
+
+## [2026-12-20] ingest | Expediente precontractual y aprobaciones de pólizas del CI ANSV-031-2026
+- El usuario subió 11 archivos. Se compararon por contenido con lo que ya estaba en todas las ramas:
+  - **Nuevos (7):** memorando 20264000030783, certificado de idoneidad de la IUE (dos copias idénticas, se cargó una), análisis del sector, estudio de mercado, consolidado de cotizaciones (xlsx) y aprobaciones SECOP de las pólizas de cumplimiento y RCE.
+  - **Repetidos:** la matriz de riesgos (ya ingerida) y las pólizas "POLIZA 1 ANSV" y "POLIZA 2 ANSV 2026", que son otro escaneo de las pólizas 530-47-994000041905 y 530-74-994000016984 ya presentes. No se cargaron.
+- Se cargaron con nombres normalizados en la rama `supervision-contrato-interadministrativo-ANSV-031-2026-grupos-de-participacion-ciudadana` (commit 668f3fa) y en la raíz de `main` (PR #44).
+- Páginas creadas (7): `ci-ansv-031-2026-memorando-20264000030783-solicitud-contratacion`, `-certificado-idoneidad-iue`, `-analisis-del-sector`, `-estudio-de-mercado`, `-consolidado-cotizaciones-xlsx`, `-aprobacion-secop-poliza-cumplimiento` y `-aprobacion-secop-poliza-rce`.
+- Páginas actualizadas: síntesis del CI 031 (alertas y faltantes), pólizas de cumplimiento y RCE, Resolución 648 e `index.md`.
+- Hallazgos:
+  - El certificado solo soporta 2 de los 11 contratos de experiencia, y ninguno es de participación ni de seguridad vial.
+  - El certificado se firmó el 28-07, después del memorando, el sector y el mercado que lo citan.
+  - La IUE fue la cotización más baja, con una dispersión del 2,2 % entre las cuatro cotizaciones.
+  - El CVI y el CDR ($1.700M) no cuadran con la cotización ni con el promedio.
+- Corrección: en la ficha de la matriz de riesgos se habían leído como hora local las horas de firma que `pdfsig` da en UTC. Se corrigió: el orden de firmas es regular.
+- Conteo directo: 323 páginas de fuente (300 ingeridas + 23 incierto).
