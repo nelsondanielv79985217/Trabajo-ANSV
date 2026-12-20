@@ -3,7 +3,7 @@ title: "Participación de la ANSV en instancias territoriales de seguridad vial,
 type: sintesis
 tags: [instancias-territoriales, ctsv, cdsv, clsv, dci, gobernanza, unidos-en-la-via]
 status: ingerido
-last_updated: 2026-12-19
+last_updated: 2026-12-20
 ---
 
 # Participación de la ANSV en instancias territoriales de seguridad vial, 2026
@@ -14,9 +14,11 @@ Síntesis construida el 19-12-2026 para el informe ejecutivo "Unidos en la vía,
 
 - Registro CTSV: 22 sesiones departamentales en 21 departamentos, 10-02-2026 a 28-09-2026 (filas 2 a 23).
 - Actas: 62 sesiones entre el 02-09-2026 y el 29-10-2026; 11 departamentales (CDSV o CTSV) y 51 de comités locales en 51 municipios de 20 departamentos. Por mes: 50 en septiembre y 12 en octubre.
-- Unión sin duplicar Arauca 28-09: **32 sesiones departamentales + 51 locales = 83**, con al menos una sesión en **28 departamentos**.
+- Unión sin duplicar Arauca 28-09 (hasta el 29-10-2026): **32 sesiones departamentales + 51 locales = 83** (cifra del informe del 19-12), con al menos una sesión en **28 departamentos**.
 - Verificación: 54 de las 62 actas mencionan a la ANSV en su texto; 7 están escaneadas sin texto (Malambo, Vaupés, Anzoátegui, Tierralta, Acandí y, con texto parcial, Mistrató y Ragonvalia; Buenavista también trae texto parcial pero sí menciona a la ANSV en la p. 8) y la de Espinal no menciona a la ANSV. 32 actas usan el formato ANSV-GIP-FO-05.
-- `[INCIERTO]` No hay actas de noviembre ni de diciembre de 2026 en el corpus.
+- **Actualización 20-12-2026 (noviembre y diciembre):** el [reporte de instancias nov-dic](../fuentes/reporte-instancias-at-mesas-nov-dic-2026.md) y el [reporte CIT desde el 4-dic](../fuentes/reporte-actividades-territorio-cit-desde-4-dic-2026.md) suman 8 sesiones más: 2 departamentales (CTSV Boyacá 25-11, fila 10; sesión conjunta CDSV-CTSV Nariño 26-11, fila 11) y 6 locales (Galeras, Macanal, Paipa, San Antonio de Palmito, Cuítiva y Puerto Tejada; filas 2, 4, 14 a 17). Total 2026: **91 sesiones (34 departamentales + 57 locales) en 55 municipios y 28 departamentos**, del 10-02 al 15-12-2026.
+- Los mismos reportes traen 9 asistencias técnicas o mesas y 9 acciones de la estrategia "Unidos en la vía" (4 al 16 de diciembre). En conjunto, 26 actividades distintas del equipo territorial en noviembre y diciembre, en 6 departamentos.
+- `[INCIERTO]` Sigue sin haber actas de noviembre y diciembre: esas 8 sesiones salen de reportes del equipo, no de actas. La fecha del puesto pedagógico de Atrato difiere entre los dos reportes (16-11 frente a 16-12).
 
 ## Sesiones por departamento
 

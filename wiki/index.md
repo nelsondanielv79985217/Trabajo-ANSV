@@ -530,6 +530,8 @@ Rama `contrato-PA-730-2025-Mantenimiento-Cinemometros` (precontractual y habilit
 
 ### Carga del 19 de diciembre de 2026 — Gobernanza e instancias territoriales DCI (64 archivos en `actas-instancias-territoriales-2026/`: 62 actas distintas + 1 copia + 1 Excel; 64 páginas nuevas: 1 ingerida en detalle, 1 Excel ingerido, 53 pendientes de resumen, 8 inciertas)
 
+- [Reporte de instancias, asistencias técnicas y mesas de trabajo, nov-dic 2026 (DCI)](fuentes/reporte-instancias-at-mesas-nov-dic-2026.md) — 16 registros (04-11 a 15-12-2026): CTSV Boyacá, CDSV-CTSV Nariño, 6 CLSV y AT; nombres de contratistas no replicados. Carga del 20-12-2026. (ingerido)
+- [Reporte de actividades en territorio CIT desde el 4 de diciembre de 2026 (DCI)](fuentes/reporte-actividades-territorio-cit-desde-4-dic-2026.md) — 15 actividades (4 a 16-12-2026) de la estrategia "Unidos en la vía", CLSV y AT en 5 departamentos. Carga del 20-12-2026. (ingerido)
 - [Registro y seguimiento CTSV 2026 (DCI)](fuentes/registro-seguimiento-ctsv-2026.md) — 22 sesiones de CTSV en 21 departamentos (feb-sep 2026), temas y compromisos; trae nombres de contratistas (no replicar). (ingerido)
 - [Acta CTSV Arauca — 28-09-2026](fuentes/acta-ctsv-arauca-2026-09-28.md) — Departamental, Arauca, 2026-09-28. (pendiente-ingest)
 - [Acta CDSV Atlántico — 30-09-2026](fuentes/acta-cdsv-atlantico-2026-09-30.md) — Departamental, Atlántico, 2026-09-30. Detalle de cifras, necesidades del ITA y PMU CONMEBOL. (ingerido)
@@ -627,7 +629,7 @@ Otras candidatas visibles solo por nombre de archivo (a confirmar durante el ing
 
 ## Síntesis (`sintesis/`)
 
-- [Participación de la ANSV en instancias territoriales de seguridad vial, 2026](sintesis/participacion-ansv-instancias-territoriales-2026.md) — 83 sesiones (32 departamentales + 51 locales) en 28 departamentos; cruza el registro CTSV con 62 actas sep-oct 2026. (ingerido)
+- [Participación de la ANSV en instancias territoriales de seguridad vial, 2026](sintesis/participacion-ansv-instancias-territoriales-2026.md) — 91 sesiones (34 departamentales + 57 locales) en 28 departamentos, feb-15 dic 2026; cruza el registro CTSV, 62 actas sep-oct y los reportes del equipo territorial nov-dic. (ingerido)
 
 - [Contrato PA-730-2025 (Saravia Bravo, 26 cinemómetros LASERCAM 4) — expediente, línea de tiempo y alertas](sintesis/contrato-pa-730-2025-cinemometros-lasercam4.md) — Hub de los 83 documentos del contrato; 12 alertas (mantenimiento de 6 meses pagado sin evidencia, garantía de 3 frente a 6 meses, serial LE0588/LE2088, Acta 003 con fecha errada, liquidación sin acta en el corpus). (incierto)
 - [CI ANSV-030-2026 (UTS, Ruta de Atención Integral a Víctimas) — expediente, línea de tiempo y alertas para la supervisión](sintesis/contrato-interadministrativo-ansv-030-2026-ruta-victimas.md) — Hub de los 25 documentos del contrato; ficha, línea de tiempo, 11 alertas (acta de inicio condicionada sin base contractual, póliza RCE, estudio de mercado) y documentos faltantes. (incierto)

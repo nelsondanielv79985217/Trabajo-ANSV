@@ -1208,3 +1208,9 @@ Con esto quedan cerrados todos los hallazgos de la pasada de LINT completa del 2
 - Cifras: 83 sesiones con participación de la ANSV en 2026 (32 departamentales + 51 locales) en 28 departamentos; las actas cubren del 02-09 al 29-10-2026.
 - `CDSV 3_Atlántico 30-09-2026.pdf` se subió comprimido (59 MB a 1,4 MB), a pedido del usuario: se recomprimieron a JPEG las 6 fotos de las pp. 9-10 y el texto extraído es idéntico al original.
 - `[INCIERTO]` Actos de creación de los CTSV de Antioquia ("No legible") y Vichada (cita la Res. 516/2022); no hay actas de noviembre ni de diciembre.
+
+## [2026-12-20] ingest | Reportes del equipo territorial DCI, noviembre y diciembre de 2026
+- Se subieron a `actas-instancias-territoriales-2026/` dos Excel cargados por el usuario: `Reporte_instancias_AT_mesas_nov-dic-2026.xlsx` (16 registros, 04-11 a 15-12) y `Reporte_actividades_territorio_CIT_desde_4-dic-2026.xlsx` (15 registros, 04-12 a 16-12).
+- Páginas creadas: `fuentes/reporte-instancias-at-mesas-nov-dic-2026.md`, `fuentes/reporte-actividades-territorio-cit-desde-4-dic-2026.md`. Actualizadas: `sintesis/participacion-ansv-instancias-territoriales-2026.md`, `index.md`.
+- Sin duplicar, 26 actividades: 8 sesiones de instancias (2 departamentales y 6 locales), 9 asistencias técnicas o mesas y 9 acciones de la estrategia. Total de sesiones 2026: 91 (34 + 57) en 28 departamentos.
+- `[INCIERTO]` Atrato: 16-11 en un reporte y 16-12 en el otro. No hay datos de PMU en estos archivos. Columna de contratistas no replicada.
