@@ -1200,3 +1200,12 @@ Con esto quedan cerrados todos los hallazgos de la pasada de LINT completa del 2
 - Conflictos solo en `index.md` y `log.md`: se conservaron todas las entradas. En `index.md` se ordenaron las notas de actualización y Correspondencia oficial quedó en 12/12. En este log, las entradas añadidas por las ramas se ordenaron por fecha (no se modificó su texto).
 - Conteo directo tras la fusión: 314 páginas de fuente (291 ingeridas + 23 incierto).
 - Nota: las entradas del 26-11 de este log que dicen "267 fuentes" o "265 fuentes" reflejan el conteo de cada rama antes de la fusión.
+
+## [2026-12-20] ingest | Resoluciones ANSV 647 y 648 de 2026 (justificación de la contratación directa de los CI 030 y 031)
+- El usuario subió ambas resoluciones y pidió incorporarlas en la rama de cada contrato.
+- Resolución 647 (UTS, CI 030): el PDF es idéntico (MD5) al que ya estaba en `main` y en la rama `Contrato-interadministrativo-ANSV-030-2026-Ruta-de-atencion-a-victimas` (también igual a `03RESO~1.PDF`). No se cargó otra copia. Ficha reescrita con ubicación por página de cada dato (memorando 20264000030603, acción 6.1.1.1, acreditación, PAA v19, plazo 12 meses).
+- Resolución 648 (IUE, CI 031): nueva. Cargada como `Resolución 648 -2026 - Institución Universitaria de Envigado.pdf` en la rama `supervision-contrato-interadministrativo-ANSV-031-2026-grupos-de-participacion-ciudadana` (commit b587fe6) y en la raíz de `main` (este PR). Página creada: `fuentes/ci-ansv-031-2026-resolucion-648-2026-contratacion-directa.md`.
+- Hallazgo principal: la Resolución 648 es del **28-07-2026** (pp. 1 y 16). El 26-07 del clausulado del CI 031 (consideración XVIII, p. 3), repetido por la recomendación legal (p. 2), es una errata. Se cerró el `[INCIERTO]` de la ficha de la Resolución 647 y del clausulado.
+- Otras observaciones: tabla de experiencia de la IUE con 1 de 11 contratos en seguridad vial; mención a "Certificado de Disponibilidad Presupuestal" con un CDR de fiducia; afirmación de "único programa en Colombia" sin soporte; ninguna de las dos resoluciones menciona la Ley 996 de 2005.
+- Páginas actualizadas: ficha de la Resolución 647, clausulado del CI 031, recomendación legal Sepúlveda-Novoa, síntesis del CI 031 (línea de tiempo, alertas, faltantes) e `index.md`.
+- Conteo directo en esta rama (base `main`, sin los PR abiertos): 315 páginas de fuente (292 ingeridas + 23 incierto).

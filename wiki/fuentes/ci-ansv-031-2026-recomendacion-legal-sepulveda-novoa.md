@@ -4,7 +4,7 @@ type: fuente
 tags: [contratacion, supervision, ci-ansv-031-2026, iue, gpc, recomendacion-legal, acta-de-inicio, emr, discapacidad, pnsv, modificacion-contractual]
 fuente_pdf: "Recomendacion legal previa CI ANSV-031-2026 IUE 10112026.pdf"
 status: ingerido
-last_updated: 2026-11-17
+last_updated: 2026-12-20
 ---
 
 # Recomendación legal previa a la ejecución del CI 031 (10-11-2026)
@@ -25,7 +25,7 @@ Hub: [síntesis del CI ANSV-031-2026](../sintesis/contrato-interadministrativo-a
 | Dato | Página |
 | --- | --- |
 | Su participación empezó con un apoyo puntual sobre forma de pago y garantías del proceso de cotización; luego apoyaron la estructuración con Óscar Higuita y el equipo interdisciplinario. No definieron especificaciones, metodología, línea base, territorios ni perfiles | pp. 1-2 |
-| Memorando DCI 20264000030783 del 24-07-2026 (necesidad); Comité de Contratación n.º 13 del 28-07-2026; Resolución 648 del 26-07-2026 (consideraciones XV, XVI y XVIII del clausulado) | p. 2 |
+| Memorando DCI 20264000030783 del 24-07-2026 (necesidad); Comité de Contratación n.º 13 del 28-07-2026; Resolución 648 del 26-07-2026 (consideraciones XV, XVI y XVIII del clausulado). *Nota 2026-12-20: la fecha correcta es 28-07-2026 según la [Resolución 648](ci-ansv-031-2026-resolucion-648-2026-contratacion-directa.md), pp. 1 y 16; el documento repite la errata del clausulado* | p. 2 |
 | "La participación del Comité no se equipara por sí misma a la aprobación individual de cada detalle técnico" | p. 2 |
 | Perfeccionamiento por firma electrónica y publicación en SECOP II; ejecución con garantía aprobada y acta de inicio (cl. 27.ª) | p. 2 |
 | Memorando 20264000032313 del 12-08-2026 (apoyos a la supervisión); ellas no figuran | p. 2 |
