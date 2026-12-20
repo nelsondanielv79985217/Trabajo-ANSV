@@ -1235,3 +1235,7 @@ Con esto quedan cerrados todos los hallazgos de la pasada de LINT completa del 2
 - Fuente nueva en la rama del CI 030 (commit 653ea98). El informe final que el usuario volvió a subir es idéntico (mismo MD5) al ya ingerido; no se duplicó.
 - Página creada: `fuentes/ci-ansv-030-2026-memorando-20264000046003-solicitud-terminacion-liquidacion.md`, con las diferencias frente al borrador v6.
 - Páginas actualizadas: hub del CI 030 (línea de tiempo y faltantes) e `index.md`.
+
+## [2026-12-20] ingest | Segundas observaciones de GGC al memorando 20264000046003 (CI ANSV-030-2026)
+- Ficha nueva: fuentes/ci-ansv-030-2026-segundas-observaciones-ggc-memorando-46003.md (9 observaciones por numeral, observaciones propias).
+- index.md actualizado.
