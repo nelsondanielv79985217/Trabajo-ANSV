@@ -1200,3 +1200,21 @@ Con esto quedan cerrados todos los hallazgos de la pasada de LINT completa del 2
 - Conflictos solo en `index.md` y `log.md`: se conservaron todas las entradas. En `index.md` se ordenaron las notas de actualización y Correspondencia oficial quedó en 12/12. En este log, las entradas añadidas por las ramas se ordenaron por fecha (no se modificó su texto).
 - Conteo directo tras la fusión: 314 páginas de fuente (291 ingeridas + 23 incierto).
 - Nota: las entradas del 26-11 de este log que dicen "267 fuentes" o "265 fuentes" reflejan el conteo de cada rama antes de la fusión.
+
+## [2026-12-02] ingest | Petición de Las Lajas (Ipiales, Rad. 20266600101992) y Circular Externa 20261300000447 de 2026
+- Fuentes nuevas en la raíz: `Solicitud_20266600101992_Personeria_Ipiales_Las_Lajas.pdf` (5 pp., escaneado, leído sobre imagen), `Solicitud_20266600101992_Anexo_peticion_Pantoja_Las_Lajas.pdf` (14 pp.) y `Circular_Externa_20261300000447_fin_de_ano_2026-2027_firmada.pdf` (14 pp., OCR).
+- Páginas creadas: `fuentes/oficio-personeria-ipiales-pmi-2026-00000986-las-lajas.md`, `fuentes/peticion-pantoja-corredor-santuario-las-lajas-2026.md`, `fuentes/circular-externa-20261300000447-2026-temporada-fin-de-ano.md`.
+- `index.md`: nueva sección "Carga del 2 de diciembre de 2026".
+- `[INCIERTO]` La circular no trae firma digital verificable ni fecha de publicación; el lema "Unidos en la vía, firmes por la vida" no aparece en su texto.
+
+## [2026-12-02] query | Aportes DCI a la petición de Las Lajas (puntos 3 y 4)
+- Borrador de insumo para la coordinadora del trámite: acompañamiento técnico remoto con base en la Circular 20261300000447 (num. 3, 4, 5.9, 6.1, 6.2 y 6.4), Decreto 787 de 2015 art. 10 num. 8 y Ley 769 de 2002 art. 3; participación en la mesa técnica con modalidad en corchete para la Directora; sin traslado.
+- Página creada: `sintesis/aportes-dci-peticion-las-lajas-ipiales-2026.md` (copia del entregable de la carpeta del proyecto `entregables/aportes-dci-las-lajas-ipiales/`).
+
+## [2026-12-15] ingest | Carga sobre la Circular Externa 20261300000447 de 2026 (Anexo Técnico, presentación v5, invitación y segunda copia de la Circular)
+- La rama parte de `main` y fusiona el PR #29 (que trae la Circular y su página), para no duplicar la fuente.
+- Fuentes nuevas en la raíz: `Anexo Tecnico Circular Externa MT 0447 de 2026.pdf` (23 pp., texto extraíble), `Presentacion Estrategia ANSV Unidos por la Via  Firmes por la vida version 5 de Dic 2026.pdf` y `.pptx` (9 diapositivas; notas del orador solo en el PPTX) e `info para la pieza de invitacion a la socialización 4dic26.pptx` (2 diapositivas).
+- No se agregó `CIRCULAR EXTERNA N. 20261300000447.pdf`: es otra copia escaneada (solo imagen) del mismo documento ya archivado. El OCR coincide página por página, pero esa copia tiene las páginas impresas 7 y 8 invertidas. Quedó registrada en la página de la Circular.
+- Páginas creadas: `fuentes/anexo-tecnico-circular-externa-20261300000447-2026.md`, `fuentes/presentacion-estrategia-unidos-en-la-via-v5-dic-2026.md`, `fuentes/pieza-invitacion-socializacion-circular-0447-4dic2026.md`.
+- Páginas actualizadas: `fuentes/circular-externa-20261300000447-2026-temporada-fin-de-ano.md` (segunda copia, Revisó del MT, cifras que no cuadran con el Anexo, conexiones), `entidades/onsv-observatorio-nacional-seguridad-vial.md`, `conceptos/plan-365.md` e `index.md` (320 páginas de fuente: 295 ingeridas + 25 incierto, conteo directo en esta rama).
+- `[INCIERTO]` Anexo: dos Tablas 12 contradictorias (pp. 16-18), "Nivel 1" sin definir (p. 21), "módulo Plan 365" frente a Survey123 (pp. 22-23). Presentación: "Puntos Seguros de la ANSV" y "Solo obras indispensables" (diapositiva 5) no se encontraron en la Circular; la Res. 20263040014815 de 2026 se enlaza en la diapositiva 4 pero ni la Circular ni el Anexo la citan.

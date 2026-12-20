@@ -2,6 +2,8 @@
 
 Catálogo de todas las páginas. Ver `../CLAUDE.md` para el schema y los flujos de trabajo (INGEST/QUERY/LINT).
 
+*Actualización (2026-12-15)*: ingest de la carga sobre la Circular 20261300000447: Anexo Técnico, presentación v5 "Unidos en la vía, firmes por la vida" (PDF y PPTX) e insumo de la pieza de invitación del 4-dic-2026. La segunda copia escaneada de la Circular no se agregó (mismo documento, páginas 7 y 8 invertidas). Esta rama incluye el PR #29. **320 páginas de fuente en `wiki/fuentes/`** (295 ingeridas + 25 incierto, conteo directo).
+
 *Actualización (2026-11-26, oficios firmados)*: ingest de tres oficios DCI firmados el 25-11-2026: Palonegro 20264000162691, SIMIT 20264000163031 y Samacá 20264000158091. **314 páginas de fuente en `wiki/fuentes/`** (291 ingeridas + 23 incierto, conteo directo) tras fusionar en `main` los PR #17 a #23.
 
 *Actualización (2026-11-26)*: ingest del oficio firmado 20264000160121 (traslado por competencia a la Superintendencia de Transporte, Girón). **265 páginas de fuente en `wiki/fuentes/`** (244 ingeridas + 21 incierto, conteo directo).
@@ -528,6 +530,16 @@ Rama `contrato-PA-730-2025-Mantenimiento-Cinemometros` (precontractual y habilit
 - [Solicitud de liquidación del contrato PA-730-2025, radicado 20264000023083 (mayo de 2026)](fuentes/pa-730-2025-solicitud-liquidacion-20264000023083.md) (ingerido)
 - [Instrucción fiduciaria de liquidación del contrato PA-730-2025 (FO-29, 27-05-2026)](fuentes/pa-730-2025-instruccion-fiduciaria-liquidacion.md) (ingerido)
 
+### Carga del 2 de diciembre de 2026 — Petición de Las Lajas (Ipiales) y circular de fin de año (3, 3 ingeridas)
+- [Circular Externa 20261300000447 de 2026 — Temporada de fin de año (4-dic-2026 a 11-ene-2027)](fuentes/circular-externa-20261300000447-2026-temporada-fin-de-ano.md) — Circular MT-ANSV-Supertransporte-DITRA del 1-dic-2026: periodos, acciones priorizadas, gestión de velocidad, rol de la ANSV/DCI (num. 5.9), PMU y MAI (num. 6.1), reporte y verificación. Firmas escaneadas; rige desde su publicación. (ingerido)
+- [Oficio Personería de Ipiales PMI-2026-00000986-12.02 — Las Lajas (Rad. ANSV 20266600101992)](fuentes/oficio-personeria-ipiales-pmi-2026-00000986-las-lajas.md) — Control preventivo del 30-nov-2026 a Gobernación, Alcaldía, INVÍAS, ANI, MT, ANSV y UNGRD; incertidumbre sobre el titular de la vía; num. 6 (ANSV: acompañar medidas transitorias) y num. 7 (mesa técnica). (ingerido)
+- [Petición de Carlos Alfredo Pantoja Álvarez — vía de acceso al Santuario de Las Lajas](fuentes/peticion-pantoja-corredor-santuario-las-lajas-2026.md) — Petición del 30-nov-2026 dirigida a Gobernación y Alcaldía (no a la ANSV): barandas, senderos, señalización y reducción de velocidad. (ingerido)
+
+### Carga del 15 de diciembre de 2026 — Anexo Técnico, presentación e invitación de la Circular 0447 (3, 1 ingerida + 2 incierto)
+- [Anexo Técnico de la Circular Externa 20261300000447 de 2026](fuentes/anexo-tecnico-circular-externa-20261300000447-2026.md) — Soporte estadístico del ONSV (23 pp.): 2025 (8.697 fallecidos, +5,2 % sobre 2024 preliminar) y ene-sep 2026 (7.468, +19,3 %), top de departamentos y municipios, factores de riesgo, priorización territorial, tableros e indicadores de seguimiento. Dos Tablas 12 contradictorias y otras 6 inconsistencias. (incierto)
+- [Presentación "Unidos en la vía, firmes por la vida" — v5, dic-2026](fuentes/presentacion-estrategia-unidos-en-la-via-v5-dic-2026.md) — 9 diapositivas (PDF y PPTX con notas del orador) usadas en la socialización del 4-dic-2026: cifras, prioridades, acciones por autoridad y reporte al ONSV. Dos frases de la diapositiva 5 sin soporte en la Circular. (incierto)
+- [Insumo para la pieza de invitación a la socialización (4-dic-2026)](fuentes/pieza-invitacion-socializacion-circular-0447-4dic2026.md) — 2 diapositivas: objetivo, QR de la Circular, del Excel de articulación y del Anexo, reunión de Teams a las 8:00 y aplicativos Survey123. (ingerido)
+
 ## Método (`fuentes/`, type: metodo)
 
 Ninguna todavía — se crea si el usuario carga una referencia metodológica transversal.
@@ -561,6 +573,7 @@ Otras candidatas visibles solo por nombre de archivo (a confirmar durante el ing
 
 ## Síntesis (`sintesis/`)
 
+- [Aportes DCI a la petición de Las Lajas (Ipiales, Rad. 20266600101992)](sintesis/aportes-dci-peticion-las-lajas-ipiales-2026.md) — Borrador de insumo DCI (puntos 3 y 4): acompañamiento técnico remoto en el marco de la Circular 20261300000447, sin enlaces en territorio; participación en la mesa técnica (modalidad pendiente de la Directora); sin traslado. (ingerido)
 - [Contrato PA-730-2025 (Saravia Bravo, 26 cinemómetros LASERCAM 4) — expediente, línea de tiempo y alertas](sintesis/contrato-pa-730-2025-cinemometros-lasercam4.md) — Hub de los 83 documentos del contrato; 12 alertas (mantenimiento de 6 meses pagado sin evidencia, garantía de 3 frente a 6 meses, serial LE0588/LE2088, Acta 003 con fecha errada, liquidación sin acta en el corpus). (incierto)
 - [CI ANSV-030-2026 (UTS, Ruta de Atención Integral a Víctimas) — expediente, línea de tiempo y alertas para la supervisión](sintesis/contrato-interadministrativo-ansv-030-2026-ruta-victimas.md) — Hub de los 25 documentos del contrato; ficha, línea de tiempo, 11 alertas (acta de inicio condicionada sin base contractual, póliza RCE, estudio de mercado) y documentos faltantes. (incierto)
 - [CI ANSV-031-2026 (IUE, GPC) — expediente, línea de tiempo y alertas para la supervisión](sintesis/contrato-interadministrativo-ansv-031-2026-gpc.md) — Hub de los 18 documentos del contrato; nueve alertas para el supervisor entrante (acta de inicio, informe de empalme, pólizas, posible conflicto de interés en el EMR, obligación de vincular personas con discapacidad). (incierto)
