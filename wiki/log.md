@@ -1209,3 +1209,14 @@ Con esto quedan cerrados todos los hallazgos de la pasada de LINT completa del 2
 - Otras observaciones: tabla de experiencia de la IUE con 1 de 11 contratos en seguridad vial; mención a "Certificado de Disponibilidad Presupuestal" con un CDR de fiducia; afirmación de "único programa en Colombia" sin soporte; ninguna de las dos resoluciones menciona la Ley 996 de 2005.
 - Páginas actualizadas: ficha de la Resolución 647, clausulado del CI 031, recomendación legal Sepúlveda-Novoa, síntesis del CI 031 (línea de tiempo, alertas, faltantes) e `index.md`.
 - Conteo directo en esta rama (base `main`, sin los PR abiertos): 315 páginas de fuente (292 ingeridas + 23 incierto).
+
+## [2026-12-20] ingest | Matriz de riesgos del CI ANSV-031-2026 (ANSV-CON-FO-53)
+- El usuario subió `05. Matriz de Riesgo Participación Ciudadan.pdf` (12 pp.). Es nueva en el corpus. Se cargó como `05. Matriz de Riesgo Participación Ciudadana.pdf` en la rama del contrato 031 (commit b378511) y en la raíz de `main` (PR #44).
+- La tabla apaisada se leyó sobre la imagen de cada página. Las horas de firma salen de los metadatos del PDF.
+- Página creada: `fuentes/ci-ansv-031-2026-matriz-de-riesgos.md`, con los 31 riesgos y su página.
+- Hallazgos:
+  - El riesgo 1 prevé la demora del acta de inicio solo por causa del contratista. La demora real es interna de la ANSV y ningún riesgo la cubre de forma expresa.
+  - El riesgo 29 está asignado a la ANSV, pero su tratamiento va contra el contratista.
+  - La aritmética de los riesgos 8, 10 y 14 y de varias filas residuales es inconsistente.
+- Actualizados: síntesis del CI 031 (alertas y faltantes) e `index.md`.
+- Conteo directo: 316 páginas de fuente (293 ingeridas + 23 incierto).

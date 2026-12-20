@@ -2,7 +2,7 @@
 
 Catálogo de todas las páginas. Ver `../CLAUDE.md` para el schema y los flujos de trabajo (INGEST/QUERY/LINT).
 
-*Actualización (2026-12-20, Resoluciones 647 y 648)*: ingest de la Resolución 648 de 2026 (CI ANSV-031-2026, IUE), nueva en el corpus, y revisión de la ficha de la Resolución 647 (CI 030; el PDF recargado es idéntico al existente). Conteo de fuentes sobre esta rama: ver `log.md`.
+*Actualización (2026-12-20, Resoluciones 647 y 648)*: ingest de la Resolución 648 de 2026 y de la matriz de riesgos del CI ANSV-031-2026 (IUE), nuevas en el corpus, y revisión de la ficha de la Resolución 647 (CI 030; el PDF recargado es idéntico al existente). Conteo de fuentes sobre esta rama: ver `log.md`.
 
 *Actualización (2026-11-26, oficios firmados)*: ingest de tres oficios DCI firmados el 25-11-2026: Palonegro 20264000162691, SIMIT 20264000163031 y Samacá 20264000158091. **314 páginas de fuente en `wiki/fuentes/`** (291 ingeridas + 23 incierto, conteo directo) tras fusionar en `main` los PR #17 a #23.
 
@@ -402,6 +402,7 @@ Rama `supervision-contrato-interadministrativo-ANSV-031-2026-grupos-de-participa
 - [Estudio previo del CI ANSV-031-2026](fuentes/ci-ansv-031-2026-estudio-previo-gpc.md) — 48 pp.; objeto, 3 componentes, 5 fases y productos, EMR de 17 personas, reglas de revisión (10 + 5 días hábiles) y pago (5 × 20 %), garantías. Cita la acción PNSV como "7.3.1.3": área 7 (gobernanza) más la acción 3.1.3 del Decreto 1430 (p. 68). (ingerido)
 - [Clausulado complementario](fuentes/ci-ansv-031-2026-clausulado-complementario.md) — 27 cláusulas; supervisión (cl. 7.ª), garantías a favor de la ANSV (cl. 13.ª), multas del 0,1 % diario y penal del 20 %. Cinco inconsistencias internas documentadas. (ingerido)
 - [Resolución 648 del 28-07-2026](fuentes/ci-ansv-031-2026-resolucion-648-2026-contratacion-directa.md) — justifica la contratación directa con la IUE; $1.690M, 10 meses, PAA v18, acción 7.3.1.3; confirma que el 26-07 del clausulado es errata; tabla de experiencia con 1 de 11 contratos en seguridad vial. (ingerido)
+- [Matriz de riesgos del CI 031 (ANSV-CON-FO-53)](fuentes/ci-ansv-031-2026-matriz-de-riesgos.md) — 31 riesgos; firmada el 24-07-2026; prevé la demora del acta de inicio solo por causa del contratista (riesgo 1); riesgo 29 asignado a la ANSV con tratamiento contra el contratista; aritmética inconsistente. (ingerido)
 - [CVI 615-26](fuentes/ci-ansv-031-2026-cvi-615-26.md) — validación de la inversión por $1.700.000.000 (DCI-565, BPIN 202300000000225); imagen con letra parcialmente ilegible. (incierto)
 - [CDR 023-2026](fuentes/ci-ansv-031-2026-cdr-023-2026-fiduagraria.md) — Fiduagraria, vocera del PA FSV (fiducia 076 de 2022), $1.700.000.000; vigencia de 6 meses desde el 27-07-2026. (ingerido)
 - [Póliza de cumplimiento 530-47-994000041905](fuentes/ci-ansv-031-2026-poliza-cumplimiento-solidaria.md) — Aseguradora Solidaria; amparos de 20 %, 10 % y 20 % contados desde el 29-07-2026, no desde el acta de inicio. (ingerido)
