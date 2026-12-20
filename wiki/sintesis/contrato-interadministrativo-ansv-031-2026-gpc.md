@@ -3,7 +3,7 @@ title: "CI ANSV-031-2026 (IUE, Grupos de Participación Ciudadana) — expedient
 type: sintesis
 tags: [contratacion, ci-ansv-031-2026, supervision, participacion-ciudadana, gpc, iue, dci, emr]
 status: incierto
-last_updated: 2026-11-17
+last_updated: 2026-12-17
 ---
 
 # CI ANSV-031-2026 — expediente y alertas para la supervisión
@@ -55,6 +55,7 @@ Lo marcado como **(propio)** es análisis o cálculo de esta síntesis, no texto
 | 09-11-2026 | Solicitud de recomendación financiera a Gestión Contractual | [Correo](../fuentes/ci-ansv-031-2026-correo-solicitud-recomendacion-financiera.md), p. 1 |
 | 10-11-2026 | Recomendación legal conjunta de Sepúlveda y Novoa: no se requiere modificar el contrato; constancia aclaratoria sobre la cita PNSV | [Recomendación legal](../fuentes/ci-ansv-031-2026-recomendacion-legal-sepulveda-novoa.md), p. 8 |
 | 11/12-11-2026 | Recomendación técnica de Salcedo (6 hallazgos; propone 11 apoyos a la supervisión) | [Recomendación técnica](../fuentes/ci-ansv-031-2026-recomendacion-tecnica-salcedo.md) |
+| 24-11-2026 (firmado 15-12-2026) | Respuesta financiera de Gestión Contractual: no modificar el valor; antes del acta, pedir a la IUE ratificar el valor, validar recursos y CDR con Gestión Financiera y Fiduagraria, y revisar la proporcionalidad de la forma de pago. No trae el cuadro comparativo | [Respuesta financiera](../fuentes/ci-ansv-031-2026-respuesta-financiera-gestion-contractual.md), pp. 1-2 |
 
 ## Alertas para el supervisor entrante
 
@@ -64,6 +65,7 @@ Ordenadas por urgencia (propio).
    - El último documento sobre el tema (10-09-2026) dice que no se había firmado y que dependía del aval de la Dirección General ([oficio 20264000135411](../fuentes/ci-ansv-031-2026-oficio-20264000135411-aprobacion-emr.md), p. 3). Ningún documento posterior del corpus la menciona `[INCIERTO]`.
    - Si no hay acta, el plazo de 10 meses no ha empezado (clausulado, cl. 6.ª, p. 31).
    - El CDR vence a los 6 meses de su expedición, hacia el 27-01-2027 según cálculo propio ([CDR](../fuentes/ci-ansv-031-2026-cdr-023-2026-fiduagraria.md), p. 2).
+   - Gestión Contractual recomienda, antes del acta, pedir a la IUE que ratifique el valor y validar con Gestión Financiera y Fiduagraria si hay que ampliar o reexpedir el CDR para 2027 ([respuesta financiera](../fuentes/ci-ansv-031-2026-respuesta-financiera-gestion-contractual.md), pp. 1-2).
 2. **Informe de empalme.** La Nota 2 de la designación obliga al supervisor anterior, Henry Martín, a entregar un informe de estado: balance financiero, porcentaje de ejecución, actividades aprobadas con soportes y pendientes ([designación Vega](../fuentes/ci-ansv-031-2026-designacion-supervision-nelson-vega-030-031.md), p. 5). El formato FO-10 pide además un acta de entrega ([designación Alipio](../fuentes/ci-ansv-031-2026-designacion-supervision-alipio.md), p. 3). Conviene exigirlo por escrito antes de cualquier actuación.
 3. **Vigencia de las garantías.**
    - Las pólizas se contaron desde el 29-07-2026, no desde el acta de inicio. La RCE vence el 30-05-2027 ([póliza RCE](../fuentes/ci-ansv-031-2026-poliza-rce-solidaria.md), p. 1).

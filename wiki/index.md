@@ -2,6 +2,10 @@
 
 Catálogo de todas las páginas. Ver `../CLAUDE.md` para el schema y los flujos de trabajo (INGEST/QUERY/LINT).
 
+*Actualización (2026-12-14)*: ingest de las cargas del 10 y 13-12-2026: 26 PDF del CI ANSV-036-2025 (Universidad Distrital; 14 en `main`, commit 678aa88, y 12 en la rama `contrato-ANSV-036-2025`) y 15 PDF del contrato PA-219-2025 (Consorcio Prevención Motovial; rama `contrato-PA-219-2025-guia-propuestas-siniestralidad-Motos`). Dieron 29 páginas de fuente nuevas, dos síntesis hub y la actualización de las páginas de los Productos 2, 3 y 4 (el contrato es el PA-219-2025, no el IAP-009-2024). **344 páginas de fuente en `wiki/fuentes/`** (317 ingeridas + 27 incierto, conteo directo en esta rama, sin los PR #24 a #33 abiertos), con la Guía de Derecho de Autor de la DNDA (2023) subida el mismo día.
+
+*Actualización (2026-12-17)*: ingest de la carga del 17-12-2026 en la rama del CI ANSV-031-2026: respuesta financiera de Gestión Contractual al supervisor (un archivo nuevo; el otro era copia de la recomendación legal). **345 páginas de fuente** (318 ingeridas + 27 incierto, conteo directo en esta rama).
+
 *Actualización (2026-11-26, oficios firmados)*: ingest de tres oficios DCI firmados el 25-11-2026: Palonegro 20264000162691, SIMIT 20264000163031 y Samacá 20264000158091. **314 páginas de fuente en `wiki/fuentes/`** (291 ingeridas + 23 incierto, conteo directo) tras fusionar en `main` los PR #17 a #23.
 
 *Actualización (2026-11-26)*: ingest del oficio firmado 20264000160121 (traslado por competencia a la Superintendencia de Transporte, Girón). **265 páginas de fuente en `wiki/fuentes/`** (244 ingeridas + 21 incierto, conteo directo).
@@ -143,8 +147,8 @@ Catálogo de todas las páginas. Ver `../CLAUDE.md` para el schema y los flujos 
 
 - [Análisis Técnico de la Siniestralidad Vial en Colombia — comparativo 1er semestre 2025-2026 (Mateus)](fuentes/analisis-tecnico-siniestralidad-vial-mateus-2026.md) — Producto propio de la DCI (14 sept. 2026), autoría individual identificada (Javier Alejandro Mateus Perafán); incremento del 20 % en fallecidos, con motociclistas explicando 87,5 % del aumento. (ingerido)
 - [Producto 2 — Estado del Arte: motociclistas (Consorcio Prevención Motovial)](fuentes/producto2-estado-del-arte-motociclistas.md) — Consultoría contratada por la ANSV/DCI (180 páginas, V5, oct. 2025), supervisada por Nelson Daniel Vega (DCI); revisión sistemática de evidencia normativa/técnica/económica y benchmarking internacional sobre seguridad vial de motociclistas, por las 8 áreas del Sistema Seguro. (ingerido)
-- [Producto 3 — Caracterización de usuarios de motocicleta (Consorcio Prevención Motovial)](fuentes/producto3-caracterizacion-usuarios-motocicleta.md) — Misma consultoría (contrato IAP-009-2024), estudio mixto (encuesta nacional + cualitativo) con desagregación por las 8 regiones ANSV/DCI; hallazgo central: la siniestralidad de motociclistas no sigue un patrón único, varía fuertemente por territorio. (ingerido)
-- [Producto 4 — Análisis de información estadística de la siniestralidad en motocicleta (Consorcio Prevención Motovial)](fuentes/producto4-analisis-informacion-estadistica-motociclistas.md) — Análisis estadístico oficial (INMLCF 2015-2024) por las 8 regiones ANSV/DCI, con matriz multicriterio de priorización territorial (municipio priorizado: Yopal, Casanare, tasa de 31,17 fallecidos por 100.000 hab.) y tramos críticos georreferenciados. Cierra la secuencia de los tres productos de esta consultoría (contrato IAP-009-2024). (ingerido)
+- [Producto 3 — Caracterización de usuarios de motocicleta (Consorcio Prevención Motovial)](fuentes/producto3-caracterizacion-usuarios-motocicleta.md) — Misma consultoría (contrato PA-219-2025; el IAP-009-2024 que cita el Producto 3 sería el número del proceso [INCIERTO]), estudio mixto (encuesta nacional + cualitativo) con desagregación por las 8 regiones ANSV/DCI; hallazgo central: la siniestralidad de motociclistas no sigue un patrón único, varía fuertemente por territorio. (ingerido)
+- [Producto 4 — Análisis de información estadística de la siniestralidad en motocicleta (Consorcio Prevención Motovial)](fuentes/producto4-analisis-informacion-estadistica-motociclistas.md) — Análisis estadístico oficial (INMLCF 2015-2024) por las 8 regiones ANSV/DCI, con matriz multicriterio de priorización territorial (municipio priorizado: Yopal, Casanare, tasa de 31,17 fallecidos por 100.000 hab.) y tramos críticos georreferenciados. Cierra la secuencia de los tres productos de esta consultoría (contrato PA-219-2025). (ingerido)
 
 ### Gestión de la velocidad (5, 5 ingeridas — completo)
 
@@ -269,6 +273,10 @@ Se creó el concepto [Régimen de autorización SAST/fotodetección](conceptos/s
 - [Decreto 192 de 2000 — Reglamenta la Ley 336 (transporte marítimo) — DEROGADO](fuentes/decreto-192-de-2000-transporte-maritimo.md) — Archivo `norma_pdf (1).pdf`. Valor solo histórico; no citar como vigente. (ingerido)
 
 ### Contratación — Colombia Compra Eficiente (1, 1 ingerida — completo)
+
+### Derecho de autor (1, 1 ingerida)
+
+- [Guía de Derecho de Autor para creadores y usuarios (DNDA, 2023)](fuentes/guia-derecho-de-autor-creadores-usuarios-dnda-2023.md) — obra, ideas, término de protección, obras por encargo (p. 31), reglas del contrato de cesión y registro (pp. 32-33), cláusulas sin efecto (p. 33), contratación estatal (pp. 48-50). Soporte de la cesión de derechos del CI 036. (ingerido)
 
 - [Guía CCE para Entidades Estatales con régimen especial de contratación](fuentes/guia-cce-entidades-regimen-especial-contratacion.md) — no aplica directamente a la ANSV, cuyo régimen dual (EGCAP + Fondo fiduciario) es distinto del régimen especial que regula esta guía. (ingerido)
 
@@ -528,6 +536,47 @@ Rama `contrato-PA-730-2025-Mantenimiento-Cinemometros` (precontractual y habilit
 - [Solicitud de liquidación del contrato PA-730-2025, radicado 20264000023083 (mayo de 2026)](fuentes/pa-730-2025-solicitud-liquidacion-20264000023083.md) (ingerido)
 - [Instrucción fiduciaria de liquidación del contrato PA-730-2025 (FO-29, 27-05-2026)](fuentes/pa-730-2025-instruccion-fiduciaria-liquidacion.md) (ingerido)
 
+### Carga del 17 de diciembre de 2026 — CI ANSV-031-2026 (1 página nueva, 1 copia)
+
+- [Respuesta financiera del Grupo de Gestión Contractual a la supervisión del CI ANSV-031-2026 (memorando del 24-11-2026, firmado el 15-12-2026)](fuentes/ci-ansv-031-2026-respuesta-financiera-gestion-contractual.md) — no modificar el valor de $1.690.000.000 (1,14 % bajo el promedio de mercado); antes del acta, ratificación de la IUE, validación de recursos y CDR para 2027, y revisión de la forma de pago. Sin cuadro comparativo. (ingerido)
+
+### Carga del 13 de diciembre de 2026 — Contrato Interadministrativo ANSV-036-2025 (Universidad Distrital, cumplimiento de normas de tránsito) (26 archivos, 22 páginas: 18 ingeridas + 4 inciertas)
+
+Commit 678aa88 en `main` y rama `contrato-ANSV-036-2025`. Hub: [síntesis del CI ANSV-036-2025](sintesis/contrato-interadministrativo-ansv-036-2025-universidad-distrital.md). Excepciones a una fuente por página: las dos capturas de aprobación de garantías (04.1 y 04.3) comparten página, y los cuatro habilitantes de la Universidad se agrupan en una sola.
+- [Acta de inicio del CI ANSV-036-2025 (09-06-2025) y remisión OC-00246-25 de la Universidad Distrital](fuentes/ci-036-2025-acta-de-inicio.md) (ingerido)
+- [Análisis del sector del CI ANSV-036-2025 (FO-52, 51 páginas, lectura parcial)](fuentes/ci-036-2025-analisis-del-sector.md) (incierto)
+- [Aprobación de las garantías del CI ANSV-036-2025 en SECOP II (capturas, 30-04-2025)](fuentes/ci-036-2025-aprobacion-garantias-secop.md) (ingerido)
+- [CDR 004-2025 de Fiduagraria para el CI ANSV-036-2025 (25-03-2025)](fuentes/ci-036-2025-cdr-004-2025.md) (ingerido)
+- [Certificado de idoneidad de la Universidad Distrital para el CI ANSV-036-2025 (17-03-2025)](fuentes/ci-036-2025-certificado-idoneidad-universidad-distrital.md) (ingerido)
+- [Clausulado complementario del contrato interadministrativo ANSV-036-2025 (ANSV – Universidad Distrital)](fuentes/ci-036-2025-clausulado-complementario.md) (ingerido)
+- [Contrato electrónico ANSV-036-2025 en SECOP II (CO1.PCCNTR.7770599)](fuentes/ci-036-2025-contrato-electronico-secop.md) (ingerido)
+- [CVI 83-25 — certificado de validación de la inversión del CI ANSV-036-2025 (05-02-2025)](fuentes/ci-036-2025-cvi-83-25.md) (ingerido)
+- [Memorando 20254000019273 — designación de apoyos a la supervisión del CI ANSV-036-2025 (15-05-2025)](fuentes/ci-036-2025-designacion-apoyos-supervision.md) (ingerido)
+- [Designación de supervisión conjunta del CI ANSV-036-2025: Tania Suárez y Nelson Vega (09-05-2025)](fuentes/ci-036-2025-designacion-supervision.md) (ingerido)
+- [Documentos habilitantes de la Universidad Distrital para el CI ANSV-036-2025 (Res. CSU 031/2021, certificado MEN, Res. 112/2025 y Estatuto de Contratación)](fuentes/ci-036-2025-documentos-habilitantes-universidad.md) (ingerido)
+- [Estudio de mercado del CI ANSV-036-2025 (cotizaciones ALDESARROLLO, FUNDAECI y América Inteligencia)](fuentes/ci-036-2025-estudio-del-mercado.md) (ingerido)
+- [Estudios previos del CI ANSV-036-2025 — cumplimiento de normas de tránsito en las ocho regiones (04-03-2025)](fuentes/ci-036-2025-estudios-previos.md) (ingerido)
+- [Lista de chequeo del expediente del CI ANSV-036-2025 (FO-57, revisión 08-04-2025)](fuentes/ci-036-2025-lista-de-chequeo.md) (ingerido)
+- [Matriz de riesgos del CI ANSV-036-2025 (FO-53, escaneo horizontal no legible)](fuentes/ci-036-2025-matriz-de-riesgo.md) (incierto)
+- [Memorando 20254000010853 — solicitud de contratación del CI ANSV-036-2025 (12-03-2025)](fuentes/ci-036-2025-memorando-20254000010853-solicitud.md) (ingerido)
+- [Oferta de la Universidad Distrital (IDEXUD) para el CI ANSV-036-2025](fuentes/ci-036-2025-oferta-universidad-distrital-idexud.md) (incierto)
+- [Oficio 20264000071911 — aprobación de los productos de la Fase 2 del CI ANSV-036-2025 (14-04-2026)](fuentes/ci-036-2025-oficio-20264000071911-aprobacion-fase-2.md) (ingerido)
+- [Póliza de cumplimiento 11-44-101253249, anexo 0, del CI ANSV-036-2025 (Seguros del Estado)](fuentes/ci-036-2025-poliza-cumplimiento-anexo-0.md) (ingerido)
+- [Póliza de cumplimiento 11-44-101253249, anexo 1 de prórroga: vigencias ajustadas al acta de inicio del 09-06-2025](fuentes/ci-036-2025-poliza-cumplimiento-anexo-1-prorroga.md) (ingerido)
+- [Póliza de responsabilidad civil extracontractual 11-40-101076894 del CI ANSV-036-2025](fuentes/ci-036-2025-poliza-rce.md) (incierto)
+- [Resolución ANSV 437 de 2025 — justificación de la contratación directa con la Universidad Distrital (08-04-2025)](fuentes/ci-036-2025-resolucion-437-2025-contratacion-directa.md) (ingerido)
+
+### Carga del 10 de diciembre de 2026 — Contrato PA-219-2025 (Consorcio Prevención Motovial, guía para reducir la siniestralidad en motocicleta) (15 archivos, 7 páginas nuevas, todas ingeridas)
+
+Rama `contrato-PA-219-2025-guia-propuestas-siniestralidad-Motos`. Hub: [síntesis del contrato PA-219-2025](sintesis/contrato-pa-219-2025-guia-motociclistas.md). Los Productos 2, 3 y 4 ya tenían página (ver Productos propios / análisis técnico); se actualizaron con el número de contrato. Los cuatro informes de supervisión y los siete oficios de aprobación se agrupan en una página por serie.
+- [Informe final de supervisión del contrato PA-219-2025 (guía de motociclistas, FO-35, 23-07-2026)](fuentes/pa-219-2025-informe-final-supervision.md) (ingerido)
+- [Informes de supervisión 1 a 4 del contrato PA-219-2025 (oct. 2025 a jul. 2026)](fuentes/pa-219-2025-informes-supervision-1-a-4.md) (ingerido)
+- [Oficios de aprobación de los productos 1 a 7 del contrato PA-219-2025 (oct. 2025 a may. 2026)](fuentes/pa-219-2025-oficios-aprobacion-productos.md) (ingerido)
+- [Producto 1 — Plan de trabajo del contrato PA-219-2025 (Consorcio Prevención Motovial, versión 5, 01-10-2025)](fuentes/pa-219-2025-producto-1-plan-de-trabajo.md) (ingerido)
+- [Producto 5 — Guía de propuestas técnicas, legales y financieras para reducir la siniestralidad en motocicleta: documento resumen (mayo de 2026)](fuentes/pa-219-2025-producto-5-guia-propuestas-resumen.md) (ingerido)
+- [Producto 6 — Informe de socialización de la guía de motociclistas (ocho mesas regionales y evento de Cartagena, marzo de 2026)](fuentes/pa-219-2025-producto-6-informe-socializacion.md) (ingerido)
+- [Producto 7 — Informe de cierre ejecutivo del contrato PA-219-2025 (versión del 26-06-2026)](fuentes/pa-219-2025-producto-7-informe-cierre.md) (ingerido)
+
 ## Método (`fuentes/`, type: metodo)
 
 Ninguna todavía — se crea si el usuario carga una referencia metodológica transversal.
@@ -561,6 +610,8 @@ Otras candidatas visibles solo por nombre de archivo (a confirmar durante el ing
 
 ## Síntesis (`sintesis/`)
 
+- [CI ANSV-036-2025 (Universidad Distrital, cumplimiento de normas de tránsito en las ocho regiones) — expediente, línea de tiempo y alertas para la supervisión](sintesis/contrato-interadministrativo-ansv-036-2025-universidad-distrital.md) — Hub de los 26 PDF del CI; supervisión conjunta Tania Suárez–Nelson Vega; alertas: póliza RCE vencida el 16-04-2026, solo Fase 2 aprobada en el corpus, sin prórroga ni suspensión, valor igual a la cotización de FUNDAECI. (incierto)
+- [Contrato PA-219-2025 (Consorcio Prevención Motovial, guía de propuestas para reducir la siniestralidad en motocicleta) — expediente, línea de tiempo y alertas](sintesis/contrato-pa-219-2025-guia-motociclistas.md) — Hub de los 15 PDF; Nelson supervisor único; alertas: pago 5 y acta de liquidación pendientes, pólizas vencidas, fechas inconsistentes, cifra de 8.271 muertes atribuida a motos en el Producto 1. (incierto)
 - [Contrato PA-730-2025 (Saravia Bravo, 26 cinemómetros LASERCAM 4) — expediente, línea de tiempo y alertas](sintesis/contrato-pa-730-2025-cinemometros-lasercam4.md) — Hub de los 83 documentos del contrato; 12 alertas (mantenimiento de 6 meses pagado sin evidencia, garantía de 3 frente a 6 meses, serial LE0588/LE2088, Acta 003 con fecha errada, liquidación sin acta en el corpus). (incierto)
 - [CI ANSV-030-2026 (UTS, Ruta de Atención Integral a Víctimas) — expediente, línea de tiempo y alertas para la supervisión](sintesis/contrato-interadministrativo-ansv-030-2026-ruta-victimas.md) — Hub de los 25 documentos del contrato; ficha, línea de tiempo, 11 alertas (acta de inicio condicionada sin base contractual, póliza RCE, estudio de mercado) y documentos faltantes. (incierto)
 - [CI ANSV-031-2026 (IUE, GPC) — expediente, línea de tiempo y alertas para la supervisión](sintesis/contrato-interadministrativo-ansv-031-2026-gpc.md) — Hub de los 18 documentos del contrato; nueve alertas para el supervisor entrante (acta de inicio, informe de empalme, pólizas, posible conflicto de interés en el EMR, obligación de vincular personas con discapacidad). (incierto)
