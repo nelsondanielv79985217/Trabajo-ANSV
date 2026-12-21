@@ -1200,3 +1200,14 @@ Con esto quedan cerrados todos los hallazgos de la pasada de LINT completa del 2
 - Conflictos solo en `index.md` y `log.md`: se conservaron todas las entradas. En `index.md` se ordenaron las notas de actualización y Correspondencia oficial quedó en 12/12. En este log, las entradas añadidas por las ramas se ordenaron por fecha (no se modificó su texto).
 - Conteo directo tras la fusión: 314 páginas de fuente (291 ingeridas + 23 incierto).
 - Nota: las entradas del 26-11 de este log que dicen "267 fuentes" o "265 fuentes" reflejan el conteo de cada rama antes de la fusión.
+
+## [2026-12-21] ingest | Informes de seguimiento al reporte de «Unidos en la vía» (DITRA y Autoridades, corte 14-12-2026)
+- Fuentes nuevas en `seguimiento-unidos-en-la-via-2026/`: `Informe_seguimiento_reporte_DITRA_14-12-2026_v2.pptx` (14 diap.) e `Informe_seguimiento_reporte_Autoridades_14-12-2026.pptx` (15 diap.), del ONSV.
+- Páginas creadas: `fuentes/informe-seguimiento-reporte-ditra-unidos-en-la-via-14-12-2026.md`, `fuentes/informe-seguimiento-reporte-autoridades-unidos-en-la-via-14-12-2026.md` y `sintesis/seguimiento-reportes-unidos-en-la-via-correos-e-infografias.md`. `index.md` actualizado.
+- Hallazgos: 122 frente a 118 reportes de la Policía mal cargados (descargas a horas distintas); el informe de Autoridades incluye a las Fuerzas Militares en el num. 6.2.2, que la circular no menciona; la franja nocturna se atribuye al num. 2.6 cuando la alcoholimetría nocturna es del num. 3 lit. b.
+- `[INCIERTO]` Las actas del Comité Operativo citadas siguen en la rama `actas-noviembre-2026-comite-operativo-ccsv`; no hay correos de los asistentes en el corpus.
+
+## [2026-12-21] ingest | Listas de asistencia del Comité Operativo (11-11 y 23-11-2026)
+- Dos escaneos manuscritos (formato ANSV-GIP-FO-06). No se suben al repo (público) porque traen cédulas, celulares, correos y firmas; quedan en la carpeta del proyecto.
+- Página creada: `fuentes/listas-asistencia-comite-operativo-11-11-y-23-11-2026.md` (solo nombre, entidad y cargo). `index.md` actualizado.
+- `[INCIERTO]` No se lee un "Juan Camilo" en la lista del 23-11; el asesor de MinDefensa figura como "Yefferson Hernández", sin grado.
