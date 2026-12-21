@@ -158,6 +158,11 @@ Catálogo de todas las páginas. Ver `../CLAUDE.md` para el schema y los flujos 
 
 - [Resolución SIC 88919 de 2017 — Control metrológico de alcoholímetros/etilómetros/alcohosensores evidenciales](fuentes/resolucion-88919-2017-control-metrologico-alcohosensores.md) — verificado que ambos archivos (`CONTROL METROLOGICO ALCOHOSENSORES...pdf`, escaneado, y `REGLAMENTO-TECNICO-ALCOHOSENSORES.pdf`, texto) son el mismo acto administrativo; distingue dispositivos de "screening" (sin valor sancionatorio) de alcoholímetros evidenciales certificados. (ingerido)
 
+### Estrategia «Unidos en la vía» — seguimiento al reporte (2, 2 ingeridas)
+
+- [Informe de seguimiento al reporte (DITRA), corte 14-12-2026](fuentes/informe-seguimiento-reporte-ditra-unidos-en-la-via-14-12-2026.md) — ONSV: 53 reportes en el formulario DITRA, 122 de la Policía en el formulario de Autoridades, 23 municipios. (ingerido)
+- [Informe de seguimiento al reporte (Autoridades), corte 14-12-2026](fuentes/informe-seguimiento-reporte-autoridades-unidos-en-la-via-14-12-2026.md) — ONSV: 268 reportes (150 de autoridades, 118 de la Policía), 23 municipios, 33 sin ubicación. (ingerido)
+
 ### Organismos y agentes de tránsito — conceptos y circulares Mintransporte (41, 41 ingeridas — completo; encabezado corregido 2026-09-28, venía desactualizado en "36" pese a tener 40 entradas listadas)
 
 Bloque más numeroso de la carga nueva: conceptos jurídicos, circulares y resoluciones de Mintransporte/ANSV sobre habilitación, categorización, competencias, sanciones y funcionamiento de Organismos de Tránsito (OT) y Agentes de Tránsito (AT). Varios archivos comparten número de radicado o de resolución — no se asume duplicación de contenido sin verificar cada uno durante el ingest.
@@ -560,6 +565,8 @@ Ninguna todavía — se crea si el usuario carga una referencia metodológica tr
 Otras candidatas visibles solo por nombre de archivo (a confirmar durante el ingest): DNP (CONPES 4091), Procuraduría, organismos de tránsito territoriales.
 
 ## Síntesis (`sintesis/`)
+
+- [Seguimiento al reporte de «Unidos en la vía»: correos e infografías](sintesis/seguimiento-reportes-unidos-en-la-via-correos-e-infografias.md) — correos a la DITRA y a INVIAS/Ejército, tres infografías con QR y vacíos de las actas del Comité Operativo. (incierto)
 
 - [Contrato PA-730-2025 (Saravia Bravo, 26 cinemómetros LASERCAM 4) — expediente, línea de tiempo y alertas](sintesis/contrato-pa-730-2025-cinemometros-lasercam4.md) — Hub de los 83 documentos del contrato; 12 alertas (mantenimiento de 6 meses pagado sin evidencia, garantía de 3 frente a 6 meses, serial LE0588/LE2088, Acta 003 con fecha errada, liquidación sin acta en el corpus). (incierto)
 - [CI ANSV-030-2026 (UTS, Ruta de Atención Integral a Víctimas) — expediente, línea de tiempo y alertas para la supervisión](sintesis/contrato-interadministrativo-ansv-030-2026-ruta-victimas.md) — Hub de los 25 documentos del contrato; ficha, línea de tiempo, 11 alertas (acta de inicio condicionada sin base contractual, póliza RCE, estudio de mercado) y documentos faltantes. (incierto)
