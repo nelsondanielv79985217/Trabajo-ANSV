@@ -1200,3 +1200,10 @@ Con esto quedan cerrados todos los hallazgos de la pasada de LINT completa del 2
 - Conflictos solo en `index.md` y `log.md`: se conservaron todas las entradas. En `index.md` se ordenaron las notas de actualización y Correspondencia oficial quedó en 12/12. En este log, las entradas añadidas por las ramas se ordenaron por fecha (no se modificó su texto).
 - Conteo directo tras la fusión: 314 páginas de fuente (291 ingeridas + 23 incierto).
 - Nota: las entradas del 26-11 de este log que dicen "267 fuentes" o "265 fuentes" reflejan el conteo de cada rama antes de la fusión.
+
+## [2026-12-21] ingest | Oficios DCI firmados del 21-12-2026 (Sesquilé y traslado a la DITRA)
+- Fuentes nuevas en la raíz: `FINAL_firmado_Respuesta_Sesquile_20266600110112_rad_20264000172331.pdf` (4 pp.) y `FINAL_firmado_Traslado_DITRA_num2_Sesquile_20266600110112_rad_20264000172471.pdf` (2 pp.). Firmas digitales de Nelson Vega y de la Directora DCI validadas con pdfsig.
+- Páginas creadas: `fuentes/oficio-20264000172331-respuesta-sesquile-guatavita.md` y `fuentes/oficio-20264000172471-traslado-ditra-sesquile-piques.md`. Cada una compara el firmado con el borrador.
+- `index.md`: Correspondencia oficial 14/14 (conteo sobre `main`, sin PR abiertos).
+- Hallazgos: el texto DIV de visitas salió sin Revisó de la DIV; "oficio No" sin punto.
+- `[INCIERTO]` La Circular 20261300000447 y el Protocolo ANS-GEI-DO-02 no tienen página en la wiki.
