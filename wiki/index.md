@@ -158,7 +158,9 @@ Catálogo de todas las páginas. Ver `../CLAUDE.md` para el schema y los flujos 
 
 - [Resolución SIC 88919 de 2017 — Control metrológico de alcoholímetros/etilómetros/alcohosensores evidenciales](fuentes/resolucion-88919-2017-control-metrologico-alcohosensores.md) — verificado que ambos archivos (`CONTROL METROLOGICO ALCOHOSENSORES...pdf`, escaneado, y `REGLAMENTO-TECNICO-ALCOHOSENSORES.pdf`, texto) son el mismo acto administrativo; distingue dispositivos de "screening" (sin valor sancionatorio) de alcoholímetros evidenciales certificados. (ingerido)
 
-### Estrategia «Unidos en la vía» — seguimiento al reporte (2, 2 ingeridas)
+### Estrategia «Unidos en la vía» — seguimiento al reporte (3: 2 ingeridas + 1 incierta)
+
+- [Listas de asistencia del Comité Operativo (11-11 y 23-11-2026)](fuentes/listas-asistencia-comite-operativo-11-11-y-23-11-2026.md) — transcripción de asistentes de INVIAS, MinDefensa y Ejército; los escaneos no se suben por datos personales. (incierto)
 
 - [Informe de seguimiento al reporte (DITRA), corte 14-12-2026](fuentes/informe-seguimiento-reporte-ditra-unidos-en-la-via-14-12-2026.md) — ONSV: 53 reportes en el formulario DITRA, 122 de la Policía en el formulario de Autoridades, 23 municipios. (ingerido)
 - [Informe de seguimiento al reporte (Autoridades), corte 14-12-2026](fuentes/informe-seguimiento-reporte-autoridades-unidos-en-la-via-14-12-2026.md) — ONSV: 268 reportes (150 de autoridades, 118 de la Policía), 23 municipios, 33 sin ubicación. (ingerido)
