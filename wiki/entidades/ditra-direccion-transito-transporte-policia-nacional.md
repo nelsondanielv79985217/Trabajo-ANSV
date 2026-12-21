@@ -50,3 +50,5 @@ DITRA integra, junto con el Ministerio de Transporte, la ANSV y SuperTransporte,
 - No se verifica en este corpus el texto íntegro de ninguno de los convenios interadministrativos ANSV-DITRA (2016, 2017, 2018, ni el cuarto convenio "en trámite" a la fecha del PNSV) — solo se cuenta con la mención indirecta del documento técnico del PNSV.
 - No se determina si la DCI específicamente (y no otra dirección de la ANSV) participa en la relación de cooperación ANSV-DITRA descrita en el PNSV.
 - No se identifica en este corpus la estructura orgánica interna de DITRA (direcciones regionales/seccionales, escalafón más allá de lo ya documentado en la [Resolución 4548 de 2013](../fuentes/resolucion-4548-de-2013-profesionalizacion-agentes-transito.md) y el [Concepto 20231340406361](../fuentes/concepto-20231340406361-facultades-agentes-transito.md)) más allá de las menciones puntuales ya recogidas.
+
+- [Oficio 20264000172471 (21-12-2026)](../fuentes/oficio-20264000172471-traslado-ditra-sesquile-piques.md): traslado por art. 21 Ley 1755 del numeral de piques de la petición de Sesquilé, dirigido al Director, Coronel Edwin Orlando Correa Correa (ditra.jefat@policia.gov.co).
