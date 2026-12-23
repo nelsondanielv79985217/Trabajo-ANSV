@@ -1200,3 +1200,42 @@ Con esto quedan cerrados todos los hallazgos de la pasada de LINT completa del 2
 - Conflictos solo en `index.md` y `log.md`: se conservaron todas las entradas. En `index.md` se ordenaron las notas de actualización y Correspondencia oficial quedó en 12/12. En este log, las entradas añadidas por las ramas se ordenaron por fecha (no se modificó su texto).
 - Conteo directo tras la fusión: 314 páginas de fuente (291 ingeridas + 23 incierto).
 - Nota: las entradas del 26-11 de este log que dicen "267 fuentes" o "265 fuentes" reflejan el conteo de cada rama antes de la fusión.
+
+## [2026-12-01] ingest | Oficio ANSV 20264000162801 — aceptación de la terminación anticipada del CI ANSV-030-2026
+- Fuente nueva en la raíz: `Aceptacion de terminacion anticipada ANSV-030-2026 rad 20264000162801.pdf` (2 pp., firma digital del supervisor, 25-11-2026). Subida por el usuario como "Aceptacion de terminacion anticipada.pdf"; renombrada para identificar contrato y radicado.
+- Página creada: `fuentes/ci-ansv-030-2026-aceptacion-terminacion-anticipada-20264000162801.md`.
+- Páginas actualizadas: `sintesis/contrato-interadministrativo-ansv-030-2026-ruta-victimas.md` (línea de tiempo, actualización del 01-12 y faltantes), `fuentes/ci-ansv-030-2026-solicitud-terminacion-anticipada-uts.md` (radicado de entrada ANSV20266600095412 y respuesta) e `index.md` (315 fuentes: 292 ingeridas + 23 incierto, conteo directo).
+- `[INCIERTO]` No están en el corpus: aprobación de la DG o delegación al supervisor para aceptar la terminación, certificación de la cl. 21.ª lit. B, documento de terminación y acta de liquidación.
+
+## [2026-12-18] ingest | Informe final de supervisión y solicitud de pagos y saldos del CI ANSV-030-2026
+- Fuentes nuevas en la rama `Contrato-interadministrativo-ANSV-030-2026-Ruta-de-atencion-a-victimas` (commits 66a68aa y a04c230): `Informe Final de Supervisión ANSV-030-2026.pdf` (7 pp., FO-35 v06, 15-12-2026) y `SOLICITUD SALDOS Y PAGOS CONTRATO ANSV 030 2026.pdf` (1 p., FO-36, 16-12-2026). También se copió a esa rama el oficio 20264000162801.
+- Páginas creadas: `fuentes/ci-ansv-030-2026-informe-final-supervision.md` y `fuentes/ci-ansv-030-2026-solicitud-certificado-pagos-saldos.md`.
+- Páginas actualizadas: hub del CI 030 (línea de tiempo, actualización del 18-12 y faltantes) e `index.md`.
+- Hallazgos: cargo del supervisor distinto entre informe/designación y oficio/memorando; aprobación de la póliza fechada antes de su expedición; el informe omite la póliza RCE; CDR $53.000.000 mayor que el contrato.
+- `[INCIERTO]` No están en el corpus: certificado de pagos y saldos de Gestión Financiera, soporte escrito de la instrucción de la DG (el usuario indicó que fue verbal) y acto de encargo del Rector (E) de las UTS.
+
+## [2026-12-18] ingest | Designación de supervisión del 28-10-2026 en la rama del CI 030
+- El usuario subió `Designacion como asesor 01nov2026 ANSV-030-2026.pdf`. Es copia idéntica (mismo MD5) de `DESIGN~1.PDF`, ya ingerido en `main`; se agregó a la rama del CI 030 (commit c422552) sin crear página nueva.
+- Páginas actualizadas: `fuentes/ci-ansv-031-2026-designacion-supervision-nelson-vega-030-031.md`, `fuentes/ci-ansv-030-2026-informe-final-supervision.md` (cargo y periodo desactualizados) y el hub del CI 030.
+- `[INCIERTO]` La designación dice "Asesor Código 1020 Grado 16" sin "(E)"; el acto de nombramiento o encargo no está en el corpus.
+
+## [2026-12-18] ingest | Acuerdo 01-056 de 2026 de las UTS (encargo del Rector)
+- Fuente nueva en la rama del CI 030 (commit d7183d2): `Acuerdo UTS 01-056 de 2026 encargo Rector Alberto Serrano Acevedo.pdf` (2 pp.), subida por el usuario como `ACUERD1.PDF`. No estaba en ninguna rama (verificado por hash).
+- Página creada: `fuentes/ci-ansv-030-2026-acuerdo-uts-01-056-encargo-rector.md`.
+- Páginas actualizadas: solicitud de terminación, oficio 20264000162801, informe final y hub del CI 030 (se resuelve el `[INCIERTO]` del acto de encargo); `index.md`.
+- `[INCIERTO]` El acuerdo usa "Institución Universitaria Tecnológica de Santander"; el Estatuto General (Acuerdo 01-042 del 14-10-2026) no está en el corpus.
+
+## [2026-12-18] ingest | Resolución ANSV 1000 de 2026 (prórroga del encargo del supervisor del CI 030)
+- Fuente nueva en la rama del CI 030 (commit aa5144d), subida por el usuario como `prorroga encargo asesor Nelson vega.pdf`. No estaba en ninguna rama (verificado por hash).
+- Página creada: `fuentes/resolucion-ansv-1000-2026-prorroga-encargo-asesor-nelson-vega.md` (sin la cédula).
+- Páginas actualizadas: designación del 28-10-2026, informe final, hub del CI 030 e `index.md`.
+- Corrección de criterio: el cargo para los productos de supervisión es "Asesor (E) Código 1020 Grado 16" (encargo del 14-09-2026 al 13-03-2027). La entrada anterior de este log que lo dejaba sin "(E)" queda superada.
+
+## [2026-12-18] ingest | Memorando radicado 20264000046003 (solicitud de terminación y liquidación del CI 030)
+- Fuente nueva en la rama del CI 030 (commit 653ea98). El informe final que el usuario volvió a subir es idéntico (mismo MD5) al ya ingerido; no se duplicó.
+- Página creada: `fuentes/ci-ansv-030-2026-memorando-20264000046003-solicitud-terminacion-liquidacion.md`, con las diferencias frente al borrador v6.
+- Páginas actualizadas: hub del CI 030 (línea de tiempo y faltantes) e `index.md`.
+
+## [2026-12-20] ingest | Segundas observaciones de GGC al memorando 20264000046003 (CI ANSV-030-2026)
+- Ficha nueva: fuentes/ci-ansv-030-2026-segundas-observaciones-ggc-memorando-46003.md (9 observaciones por numeral, observaciones propias).
+- index.md actualizado.
