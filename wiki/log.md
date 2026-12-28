@@ -1200,3 +1200,10 @@ Con esto quedan cerrados todos los hallazgos de la pasada de LINT completa del 2
 - Conflictos solo en `index.md` y `log.md`: se conservaron todas las entradas. En `index.md` se ordenaron las notas de actualización y Correspondencia oficial quedó en 12/12. En este log, las entradas añadidas por las ramas se ordenaron por fecha (no se modificó su texto).
 - Conteo directo tras la fusión: 314 páginas de fuente (291 ingeridas + 23 incierto).
 - Nota: las entradas del 26-11 de este log que dicen "267 fuentes" o "265 fuentes" reflejan el conteo de cada rama antes de la fusión.
+
+## [2026-12-01] ingest | Designación de supervisión de 20 contratos (12-11-2026) y comunicación a los contratistas
+- Fuentes nuevas en la raíz: `DESIGNACIÓN DE SUPERVISIÓN 13112026 - NELSON DANIEL VEGA SAMACA.pdf` (8 pp., FO-10 V3) y `Comunicacion cambio de supervision de 20 contratistas Nelson Vega.pdf` (4 pp.).
+- Páginas creadas: `fuentes/designacion-supervision-20-contratistas-nelson-vega-13112026.md` (ingerido), `fuentes/comunicacion-cambio-supervision-20-contratistas-nelson-vega.md` (incierto: sin fecha, destinatarios ni firma) y `sintesis/contratos-supervisados-nelson-vega.md` (índice de contratos supervisados).
+- Páginas actualizadas: `entidades/dci-direccion-coordinacion-interinstitucional.md` e `index.md` (nueva sección de la carga; 316 páginas de fuente por conteo directo).
+- Hallazgos: ninguno de los dos PDF trae plazo ni fecha de terminación; la designación no nombra al supervisor anterior pese a la Nota 2 (p. 8); motivo "Otro" sin explicar; la comunicación fecha la designación el 13-11 (es la fecha de efecto; el formato es del 12-11) y firma como "Asesor (e)" frente a "Profesional Especializado Grado 16" de la designación.
+- `[INCIERTO]` No están en el corpus: memorando 20264000040143, correo de alcance y autorización de la DG del 10-11-2026, contratos y fechas de terminación de los 20 contratos.
