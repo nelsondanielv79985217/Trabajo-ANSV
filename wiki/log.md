@@ -1200,3 +1200,38 @@ Con esto quedan cerrados todos los hallazgos de la pasada de LINT completa del 2
 - Conflictos solo en `index.md` y `log.md`: se conservaron todas las entradas. En `index.md` se ordenaron las notas de actualización y Correspondencia oficial quedó en 12/12. En este log, las entradas añadidas por las ramas se ordenaron por fecha (no se modificó su texto).
 - Conteo directo tras la fusión: 314 páginas de fuente (291 ingeridas + 23 incierto).
 - Nota: las entradas del 26-11 de este log que dicen "267 fuentes" o "265 fuentes" reflejan el conteo de cada rama antes de la fusión.
+
+## [2026-12-20] ingest | Resoluciones ANSV 647 y 648 de 2026 (justificación de la contratación directa de los CI 030 y 031)
+- El usuario subió ambas resoluciones y pidió incorporarlas en la rama de cada contrato.
+- Resolución 647 (UTS, CI 030): el PDF es idéntico (MD5) al que ya estaba en `main` y en la rama `Contrato-interadministrativo-ANSV-030-2026-Ruta-de-atencion-a-victimas` (también igual a `03RESO~1.PDF`). No se cargó otra copia. Ficha reescrita con ubicación por página de cada dato (memorando 20264000030603, acción 6.1.1.1, acreditación, PAA v19, plazo 12 meses).
+- Resolución 648 (IUE, CI 031): nueva. Cargada como `Resolución 648 -2026 - Institución Universitaria de Envigado.pdf` en la rama `supervision-contrato-interadministrativo-ANSV-031-2026-grupos-de-participacion-ciudadana` (commit b587fe6) y en la raíz de `main` (este PR). Página creada: `fuentes/ci-ansv-031-2026-resolucion-648-2026-contratacion-directa.md`.
+- Hallazgo principal: la Resolución 648 es del **28-07-2026** (pp. 1 y 16). El 26-07 del clausulado del CI 031 (consideración XVIII, p. 3), repetido por la recomendación legal (p. 2), es una errata. Se cerró el `[INCIERTO]` de la ficha de la Resolución 647 y del clausulado.
+- Otras observaciones: tabla de experiencia de la IUE con 1 de 11 contratos en seguridad vial; mención a "Certificado de Disponibilidad Presupuestal" con un CDR de fiducia; afirmación de "único programa en Colombia" sin soporte; ninguna de las dos resoluciones menciona la Ley 996 de 2005.
+- Páginas actualizadas: ficha de la Resolución 647, clausulado del CI 031, recomendación legal Sepúlveda-Novoa, síntesis del CI 031 (línea de tiempo, alertas, faltantes) e `index.md`.
+- Conteo directo en esta rama (base `main`, sin los PR abiertos): 315 páginas de fuente (292 ingeridas + 23 incierto).
+
+## [2026-12-20] ingest | Matriz de riesgos del CI ANSV-031-2026 (ANSV-CON-FO-53)
+- El usuario subió `05. Matriz de Riesgo Participación Ciudadan.pdf` (12 pp.). Es nueva en el corpus. Se cargó como `05. Matriz de Riesgo Participación Ciudadana.pdf` en la rama del contrato 031 (commit b378511) y en la raíz de `main` (PR #44).
+- La tabla apaisada se leyó sobre la imagen de cada página. Las horas de firma salen de los metadatos del PDF.
+- Página creada: `fuentes/ci-ansv-031-2026-matriz-de-riesgos.md`, con los 31 riesgos y su página.
+- Hallazgos:
+  - El riesgo 1 prevé la demora del acta de inicio solo por causa del contratista. La demora real es interna de la ANSV y ningún riesgo la cubre de forma expresa.
+  - El riesgo 29 está asignado a la ANSV, pero su tratamiento va contra el contratista.
+  - La aritmética de los riesgos 8, 10 y 14 y de varias filas residuales es inconsistente.
+- Actualizados: síntesis del CI 031 (alertas y faltantes) e `index.md`.
+- Conteo directo: 316 páginas de fuente (293 ingeridas + 23 incierto).
+
+## [2026-12-20] ingest | Expediente precontractual y aprobaciones de pólizas del CI ANSV-031-2026
+- El usuario subió 11 archivos. Se compararon por contenido con lo que ya estaba en todas las ramas:
+  - **Nuevos (7):** memorando 20264000030783, certificado de idoneidad de la IUE (dos copias idénticas, se cargó una), análisis del sector, estudio de mercado, consolidado de cotizaciones (xlsx) y aprobaciones SECOP de las pólizas de cumplimiento y RCE.
+  - **Repetidos:** la matriz de riesgos (ya ingerida) y las pólizas "POLIZA 1 ANSV" y "POLIZA 2 ANSV 2026", que son otro escaneo de las pólizas 530-47-994000041905 y 530-74-994000016984 ya presentes. No se cargaron.
+- Se cargaron con nombres normalizados en la rama `supervision-contrato-interadministrativo-ANSV-031-2026-grupos-de-participacion-ciudadana` (commit 668f3fa) y en la raíz de `main` (PR #44).
+- Páginas creadas (7): `ci-ansv-031-2026-memorando-20264000030783-solicitud-contratacion`, `-certificado-idoneidad-iue`, `-analisis-del-sector`, `-estudio-de-mercado`, `-consolidado-cotizaciones-xlsx`, `-aprobacion-secop-poliza-cumplimiento` y `-aprobacion-secop-poliza-rce`.
+- Páginas actualizadas: síntesis del CI 031 (alertas y faltantes), pólizas de cumplimiento y RCE, Resolución 648 e `index.md`.
+- Hallazgos:
+  - El certificado solo soporta 2 de los 11 contratos de experiencia, y ninguno es de participación ni de seguridad vial.
+  - El certificado se firmó el 28-07, después del memorando, el sector y el mercado que lo citan.
+  - La IUE fue la cotización más baja, con una dispersión del 2,2 % entre las cuatro cotizaciones.
+  - El CVI y el CDR ($1.700M) no cuadran con la cotización ni con el promedio.
+- Corrección: en la ficha de la matriz de riesgos se habían leído como hora local las horas de firma que `pdfsig` da en UTC. Se corrigió: el orden de firmas es regular.
+- Conteo directo: 323 páginas de fuente (300 ingeridas + 23 incierto).

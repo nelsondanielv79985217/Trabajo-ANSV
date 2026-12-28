@@ -4,7 +4,7 @@ type: fuente
 tags: [contratacion, ci-ansv-031-2026, garantias, poliza, iue]
 fuente_pdf: "4. Póliza de cumplimiento.pdf"
 status: ingerido
-last_updated: 2026-11-06
+last_updated: 2026-12-20
 ---
 
 # Póliza de garantía única de cumplimiento 530-47-994000041905
@@ -37,3 +37,5 @@ Hub: [síntesis del CI ANSV-031-2026](../sintesis/contrato-interadministrativo-a
   - Por eso el oficio [20264000127491](ci-ansv-031-2026-oficio-20264000127491-primera-revision-emr.md) liga la aprobación del EMR a "la actualización de las pólizas" (pp. 4-5).
 - **Beneficiario:** la ANSV, igual que el clausulado. El estudio previo (p. 40) pedía al Patrimonio Autónomo FSV.
 - La comunicación de designación de supervisión del 05-08-2026 lista entre sus adjuntos "Póliza de Cumplimiento y Aprobación de ésta" ([designación](ci-ansv-031-2026-designacion-supervision-alipio.md), p. 3). La aprobación ya existía en esa fecha, pero el documento de aprobación no está en el corpus.
+
+*Actualización 2026-12-20:* la aprobación en SECOP II ya está en el corpus: [aprobación](ci-ansv-031-2026-aprobacion-secop-poliza-cumplimiento.md), firmada por Magali del Socorro Rosero Ortiz el 04-08-2026 a las 21:53. El usuario volvió a subir esta póliza en otro escaneo ("POLIZA 1 ANSV.pdf" / "POLIZA 2 ANSV 2026 .pdf") con el mismo contenido; no se duplicó.

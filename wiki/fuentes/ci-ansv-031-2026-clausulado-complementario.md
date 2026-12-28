@@ -4,7 +4,7 @@ type: fuente
 tags: [contratacion, contrato-interadministrativo, ci-ansv-031-2026, participacion-ciudadana, gpc, iue, garantias, supervision]
 fuente_pdf: "6. CLAUSULADO COMPLEMENTARIO- ANSV-031-2026.pdf"
 status: ingerido
-last_updated: 2026-11-06
+last_updated: 2026-12-20
 ---
 
 # Clausulado complementario del CI ANSV-031-2026
@@ -25,7 +25,8 @@ Hub del expediente: [síntesis del CI ANSV-031-2026](../sintesis/contrato-intera
 - Consideración XVI: aprobada en la **Sesión Ordinaria del Comité de Contratación n.º 13 del 28-07-2026** (p. 3).
 - Consideración XVII: incluida en el PAA versión 18 de 2026 (p. 3).
 - Consideración XVIII: acto de justificación de la contratación directa, **Resolución 648 del 26-07-2026** (p. 3).
-  - Observación propia: la resolución tiene fecha anterior a la sesión del Comité de Contratación (28-07-2026), y el 26-07-2026 fue domingo. `[INCIERTO: posible error de digitación de la fecha; la resolución no está en el corpus]`.
+  - Observación propia: la resolución tiene fecha anterior a la sesión del Comité de Contratación (28-07-2026), y el 26-07-2026 fue domingo.
+  - *Resuelto (2026-12-20):* la [Resolución 648](ci-ansv-031-2026-resolucion-648-2026-contratacion-directa.md) ya está en el corpus y es del **28-07-2026** (pp. 1 y 16). La fecha del 26-07 de esta consideración es un **error de digitación del clausulado**.
 
 ## Cláusulas
 
