@@ -2,6 +2,8 @@
 
 Catálogo de todas las páginas. Ver `../CLAUDE.md` para el schema y los flujos de trabajo (INGEST/QUERY/LINT).
 
+*Actualización (2026-12-28)*: ingest del Registro de información unificada ANSV 2026 (7.821 actividades territoriales), sin datos personales. **315 páginas de fuente en `wiki/fuentes/`** en esta rama (292 ingeridas + 23 incierto), sin contar los PR abiertos.
+
 *Actualización (2026-11-26, oficios firmados)*: ingest de tres oficios DCI firmados el 25-11-2026: Palonegro 20264000162691, SIMIT 20264000163031 y Samacá 20264000158091. **314 páginas de fuente en `wiki/fuentes/`** (291 ingeridas + 23 incierto, conteo directo) tras fusionar en `main` los PR #17 a #23.
 
 *Actualización (2026-11-26)*: ingest del oficio firmado 20264000160121 (traslado por competencia a la Superintendencia de Transporte, Girón). **265 páginas de fuente en `wiki/fuentes/`** (244 ingeridas + 21 incierto, conteo directo).
@@ -527,6 +529,10 @@ Rama `contrato-PA-730-2025-Mantenimiento-Cinemometros` (precontractual y habilit
 - [Certificado de pagos y saldos del contrato PA-730-2025 (FO-37, 14-05-2026)](fuentes/pa-730-2025-certificado-pagos-y-saldos.md) (ingerido)
 - [Solicitud de liquidación del contrato PA-730-2025, radicado 20264000023083 (mayo de 2026)](fuentes/pa-730-2025-solicitud-liquidacion-20264000023083.md) (ingerido)
 - [Instrucción fiduciaria de liquidación del contrato PA-730-2025 (FO-29, 27-05-2026)](fuentes/pa-730-2025-instruccion-fiduciaria-liquidacion.md) (ingerido)
+
+### Carga del 28 de diciembre de 2026 (1, 1 ingerida)
+
+- [Registro de información unificada ANSV 2026](fuentes/registro-informacion-unificada-ansv-2026.md) — **consultar primero cuando pregunten qué ha hecho la ANSV en un municipio o departamento en 2026**: 7.821 actividades reportadas, 592 municipios, sesiones de comités y consejos; dos CSV anexos, forma de citar por Id y 10 alertas de uso. (ingerido)
 
 ## Método (`fuentes/`, type: metodo)
 

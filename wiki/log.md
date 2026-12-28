@@ -1200,3 +1200,10 @@ Con esto quedan cerrados todos los hallazgos de la pasada de LINT completa del 2
 - Conflictos solo en `index.md` y `log.md`: se conservaron todas las entradas. En `index.md` se ordenaron las notas de actualización y Correspondencia oficial quedó en 12/12. En este log, las entradas añadidas por las ramas se ordenaron por fecha (no se modificó su texto).
 - Conteo directo tras la fusión: 314 páginas de fuente (291 ingeridas + 23 incierto).
 - Nota: las entradas del 26-11 de este log que dicen "267 fuentes" o "265 fuentes" reflejan el conteo de cada rama antes de la fusión.
+
+## [2026-12-28] ingest | Registro de información unificada ANSV 2026
+- Base CSV del formulario de reporte de actividades (7.821 registros, 180 columnas, envíos del 27-03 al 24-12-2026) entregada por el usuario en el chat.
+- El original NO se subió: el repositorio es público y la base trae nombres y correos de contratistas, nombres de encargados del control, enlaces de evidencia y textos libres con nombres. Quedó en los archivos del proyecto con la versión interna depurada.
+- Página creada: `fuentes/registro-informacion-unificada-ansv-2026.md`, con dos anexos CSV sin datos personales (`-actividades.csv` y `-por-municipio.csv`).
+- Páginas actualizadas: `index.md`, `entidades/dci-direccion-coordinacion-interinstitucional.md` y la excepción de anexos CSV en `CLAUDE.md`.
+- Alertas principales: 29 repetidos exactos y 381 posibles, 134 fechas con alerta, sin comparendos, caída del reporte en el último trimestre y 6 de 43 actas de comités locales sin registro en su fecha.
