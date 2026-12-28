@@ -1200,3 +1200,8 @@ Con esto quedan cerrados todos los hallazgos de la pasada de LINT completa del 2
 - Conflictos solo en `index.md` y `log.md`: se conservaron todas las entradas. En `index.md` se ordenaron las notas de actualización y Correspondencia oficial quedó en 12/12. En este log, las entradas añadidas por las ramas se ordenaron por fecha (no se modificó su texto).
 - Conteo directo tras la fusión: 314 páginas de fuente (291 ingeridas + 23 incierto).
 - Nota: las entradas del 26-11 de este log que dicen "267 fuentes" o "265 fuentes" reflejan el conteo de cada rama antes de la fusión.
+
+## [2026-12-17] ingest | Oficio DCI firmado 20264000169011 (Santa Rosa de Cabal)
+- Fuente nueva en la raíz: `FINAL_firmado_Respuesta_Santa_Rosa_de_Cabal_20266600106822_rad_20264000169011.pdf` (4 pp.). Firmas digitales válidas de la Directora DCI, Nelson Vega y Mónica Marta, todas del 14-12-2026.
+- Página creada: `fuentes/oficio-20264000169011-respuesta-santa-rosa-de-cabal-unidad-movil.md`, con la comparación frente al borrador v3 y las tres decisiones que el supervisor confirmó el 13-12-2026.
+- `index.md`: Correspondencia oficial pasa de 12/12 a 13/13 en esta rama, contada sobre `main` sin los PR abiertos posteriores al #23.
