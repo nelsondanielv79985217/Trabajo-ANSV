@@ -1200,3 +1200,8 @@ Con esto quedan cerrados todos los hallazgos de la pasada de LINT completa del 2
 - Conflictos solo en `index.md` y `log.md`: se conservaron todas las entradas. En `index.md` se ordenaron las notas de actualización y Correspondencia oficial quedó en 12/12. En este log, las entradas añadidas por las ramas se ordenaron por fecha (no se modificó su texto).
 - Conteo directo tras la fusión: 314 páginas de fuente (291 ingeridas + 23 incierto).
 - Nota: las entradas del 26-11 de este log que dicen "267 fuentes" o "265 fuentes" reflejan el conteo de cada rama antes de la fusión.
+
+## [2026-12-17] ingest | Oficio DCI 20264000171211 (Norte de Santander, jornada en el peaje de Acacios)
+- Fuente nueva en la raíz: `FINAL_firmado_Respuesta_Norte_Santander_jornada_peaje_Acacios_20266600109372_rad_20264000171211.pdf` (3 pp.). `pdfsig`: firmas válidas de Nelson Vega (17-dic, 21:30:33) y de la Directora DCI (17-dic, 22:07:47).
+- Página creada: `fuentes/oficio-20264000171211-respuesta-norte-santander-jornada-peaje-acacios.md`, con la comparación frente al borrador v3 de `entregables/respuesta-norte-santander-jornada-peaje-acacios-22dic/` (único cambio: correo de la DITRA como "con copia" en el bloque del destinatario).
+- `index.md`: Correspondencia oficial 13/13 en esta rama, conteo sobre `main` sin los PR abiertos #24 a #39 (el PR #37 agrega el oficio 170681).
