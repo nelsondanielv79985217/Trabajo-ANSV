@@ -1200,3 +1200,10 @@ Con esto quedan cerrados todos los hallazgos de la pasada de LINT completa del 2
 - Conflictos solo en `index.md` y `log.md`: se conservaron todas las entradas. En `index.md` se ordenaron las notas de actualización y Correspondencia oficial quedó en 12/12. En este log, las entradas añadidas por las ramas se ordenaron por fecha (no se modificó su texto).
 - Conteo directo tras la fusión: 314 páginas de fuente (291 ingeridas + 23 incierto).
 - Nota: las entradas del 26-11 de este log que dicen "267 fuentes" o "265 fuentes" reflejan el conteo de cada rama antes de la fusión.
+
+## [2026-12-15] ingest | Resolución 0627 de 2006 (MAVDT) — norma nacional de emisión de ruido y ruido ambiental
+- Fuente nueva en la raíz: `Resolucion-0627-de-2006_antiruido.pdf` (29 páginas, 247 KB, texto seleccionable; no requirió compresión). Cargada por el usuario en el hilo del proyecto.
+- Lectura completa con `pdftotext -layout` página por página; la Tabla 1 (p. 4) se verificó sobre la imagen.
+- Página creada: `fuentes/resolucion-0627-de-2006-norma-nacional-ruido.md`, con cita por artículo y página de las 32 disposiciones, las tablas 1 y 2 y los cinco anexos. Actualizado: `index.md` (sección "Carga del 15 de diciembre de 2026"; 315 fuentes: 292 ingeridas + 23 incierto, conteo directo en esta rama).
+- Hallazgos útiles para peticiones sobre ruido (p. ej., Tausa, entrada 20266400013614): competencia de evaluación, control y sanción de las autoridades ambientales (arts. 28-29, p. 10); las vías se miden como ruido ambiental y no como emisión de fuentes móviles (art. 9 Par. 2.º, p. 4); la prueba estática en CDA es solo informativa mientras no haya estándares (art. 10 Par., p. 5).
+- `[INCIERTO]` Copia sin datos del Diario Oficial ni notas de vigencia; celdas nocturnas vacías en el sector D de la Tabla 1. La Ley 2450 de 2025 queda referida con su página prevista (`fuentes/ley-2450-de-2025-ley-antiruido.md`), sin enlace activo hasta que se cargue.
