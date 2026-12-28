@@ -3,7 +3,7 @@ title: "DCI — Dirección de Coordinación Interinstitucional (ANSV)"
 type: entidad
 tags: [dci, ansv, asistencia-tecnica, coordinacion-interinstitucional]
 status: ingerido
-last_updated: 2026-11-17
+last_updated: 2026-12-28
 ---
 
 
@@ -147,6 +147,7 @@ Instancia de coordinación territorial creada por la Resolución 007/2023, lider
   - **Recomendaciones previas al acta de inicio (06 a 12-11-2026):** técnica del CI 030 (Luz América Penagos, Grupo de Atención Integral a Víctimas); técnica del CI 031 (César Salcedo); legal del CI 031 (Mónica Sepúlveda y Diana Novoa, contratistas de apoyo jurídico DCI); concepto de Gestión Contractual sobre SECOP II del CI 030. Ver las síntesis de [CI 030](../sintesis/contrato-interadministrativo-ansv-030-2026-ruta-victimas.md) y [CI 031](../sintesis/contrato-interadministrativo-ansv-031-2026-gpc.md).
   - **Estructuradores del estudio previo del CI 031:** Gina Herrera, César Salcedo, Luis Romero, Silvia Arévalo, Yilver Zamudio, Julián Moreno, Diana Barrera, Mónica Sepúlveda y Diana Novoa ([respuesta de Higuita](../fuentes/ci-ansv-031-2026-respuesta-oscar-higuita.md), p. 1).
 - *(2026-11-24)* La DCI fue la dependencia solicitante del [contrato PA-730-2025](../sintesis/contrato-pa-730-2025-cinemometros-lasercam4.md) con Saravia Bravo S.A.S. (mantenimiento y calibración de 26 cinemómetros LASERCAM 4, $391.746.096). Paula Katerine Ramos Navarro firmó como Directora DCI el [estudio previo](../fuentes/pa-730-2025-estudio-previo.md) del 29-09-2025 (p. 45) y el [memorando de solicitud](../fuentes/pa-730-2025-memorando-20254000041793-solicitud.md) del 17-10-2025. Nelson Daniel Vega Samacá fue el supervisor desde el 24-12-2025 ([designación](../fuentes/pa-730-2025-designacion-supervision.md), p. 1).
+- *(2026-12-28)* Las actividades territoriales de 2026 reportadas a la DCI (7.821 registros en 592 municipios) están en el [Registro de información unificada ANSV 2026](../fuentes/registro-informacion-unificada-ansv-2026.md): asistencia técnica, control en vía, instancias y PPSA.
 
 ## Incertidumbres
 
