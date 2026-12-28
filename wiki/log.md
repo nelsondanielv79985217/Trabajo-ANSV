@@ -1200,3 +1200,9 @@ Con esto quedan cerrados todos los hallazgos de la pasada de LINT completa del 2
 - Conflictos solo en `index.md` y `log.md`: se conservaron todas las entradas. En `index.md` se ordenaron las notas de actualización y Correspondencia oficial quedó en 12/12. En este log, las entradas añadidas por las ramas se ordenaron por fecha (no se modificó su texto).
 - Conteo directo tras la fusión: 314 páginas de fuente (291 ingeridas + 23 incierto).
 - Nota: las entradas del 26-11 de este log que dicen "267 fuentes" o "265 fuentes" reflejan el conteo de cada rama antes de la fusión.
+
+## [2026-12-17] ingest | Oficio DCI 20264000171201 firmado (Norte de Santander, jornada Y de Cornejo y San Cayetano)
+- Fuente nueva en la raíz: `FINAL_firmado_Respuesta_Norte_Santander_jornada_Y_Cornejo_San_Cayetano_20266600109362_rad_20264000171201.pdf` (2 pp.), con firma digital de la Directora DCI (17-dic, 22:07:28) y de Nelson Vega (`pdfsig`: dos firmas válidas).
+- Página creada: `fuentes/oficio-20264000171201-respuesta-norte-santander-jornada-y-cornejo.md`, con la comparación frente al último borrador (la Dirección quitó la frase de los 10 días hábiles).
+- `index.md`: Correspondencia oficial 13/13 en esta rama, conteo sobre `main` sin los PR abiertos.
+- Enlaza las páginas del oficio 20264000170681 (PR #37) y de la Circular 0447 (PR #29), aún no en `main`.
