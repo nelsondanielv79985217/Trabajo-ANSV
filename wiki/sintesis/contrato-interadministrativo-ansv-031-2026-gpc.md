@@ -3,7 +3,7 @@ title: "CI ANSV-031-2026 (IUE, Grupos de Participación Ciudadana) — expedient
 type: sintesis
 tags: [contratacion, ci-ansv-031-2026, supervision, participacion-ciudadana, gpc, iue, dci, emr]
 status: incierto
-last_updated: 2026-11-17
+last_updated: 2026-12-01
 ---
 
 # CI ANSV-031-2026 — expediente y alertas para la supervisión
@@ -92,6 +92,13 @@ Ordenadas por urgencia (propio).
 - **Alerta 8 (cita PNSV):** las abogadas recomiendan una constancia aclaratoria en el expediente, sin otrosí (p. 6). Salcedo propone aclararlo en comité operativo con acta.
 - **Nueva, qué sí y qué no por acta de inicio (propio):** Moreno y las abogadas coinciden en que el acta de inicio y el plan de trabajo no modifican obligaciones ni productos ([Moreno](../fuentes/ci-ansv-031-2026-respuesta-julian-moreno.md), p. 2; [legal](../fuentes/ci-ansv-031-2026-recomendacion-legal-sepulveda-novoa.md), p. 7). Dos propuestas de Salcedo (informe adicional del Producto 2 en el tercer pago; quitar "conformación" del clausulado) cambiarían el contrato y requerirían otrosí.
 - **Trazabilidad de la estructuración:** Higuita da la lista de estructuradores por documento ([respuesta](../fuentes/ci-ansv-031-2026-respuesta-oscar-higuita.md), p. 1).
+
+### Memorando de recomendación previa al acta de inicio (2026-12-01)
+
+- Proyecto de memorando del supervisor a la Directora General, v2 del 01-12-2026: `entregables/recomendacion-previa-acta-inicio-ci-031/Recomendacion_previa_acta_inicio_CI_ANSV-031-2026_v2.docx` (7 p.). Primera versión: 18-11-2026, solo en la carpeta de entregables del proyecto.
+- Cambios de la v2: fecha [2026-12-__], línea "Revisó" a nombre del supervisor y conteo de días que faltan para el vencimiento del CDR 023-2026 (57 días al 01-12-2026, cálculo propio sobre [CDR](../fuentes/ci-ansv-031-2026-cdr-023-2026-fiduagraria.md), p. 2).
+- Entre el 18-11 y el 01-12-2026 no se cargó al repositorio ningún documento nuevo del CI 031 (última carga de la rama del contrato: 16-11-2026). Siguen sin respuesta en el corpus: aval de la DG, aprobación de garantías y contrato electrónico SECOP II, respuesta financiera, informe de empalme y verificación del gestor territorial 9.
+- No hay solicitud de terminación del CI 031 en el corpus (a diferencia del CI 030).
 
 ## Documentos que faltan en el corpus
 
