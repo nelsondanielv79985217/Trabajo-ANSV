@@ -1200,3 +1200,9 @@ Con esto quedan cerrados todos los hallazgos de la pasada de LINT completa del 2
 - Conflictos solo en `index.md` y `log.md`: se conservaron todas las entradas. En `index.md` se ordenaron las notas de actualización y Correspondencia oficial quedó en 12/12. En este log, las entradas añadidas por las ramas se ordenaron por fecha (no se modificó su texto).
 - Conteo directo tras la fusión: 314 páginas de fuente (291 ingeridas + 23 incierto).
 - Nota: las entradas del 26-11 de este log que dicen "267 fuentes" o "265 fuentes" reflejan el conteo de cada rama antes de la fusión.
+
+## [2026-12-07] ingest | Oficio ANSV 20264000166621 — respuesta a petición anónima (Villeta, Ruta 5008)
+- Fuente nueva en la raíz: `FINAL_firmado_Respuesta_Anonimo_Villeta_convenios_20266400013324_rad_20264000166621.pdf` (3 pp.; entrada 20266400013324; firmas digitales válidas de la Directora DCI, Mónica Marta y Nelson Vega, 07-12-2026).
+- Página creada: `fuentes/oficio-20264000166621-respuesta-anonimo-villeta-convenios.md`, con la comparación frente al borrador v5.
+- `index.md`: Correspondencia oficial 13/13.
+- `[INCIERTO]` El Radicado MT 20261131590951 de 2026, que la Dirección agregó al oficio, no está en el corpus.
